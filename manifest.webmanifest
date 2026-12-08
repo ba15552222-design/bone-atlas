@@ -1,7 +1,7 @@
 {
-  "name": "أطلس العظام · Bone Atlas",
-  "short_name": "أطلس العظام",
-  "description": "كل عظام الجسم البشري على هيكل ثلاثي الأبعاد: استكشاف وتعلّم واختبار. عربي وإنجليزي.",
+  "name": "أطالس الجسم · Body Atlases",
+  "short_name": "أطالس الجسم",
+  "description": "أربعة أطالس تشريح تفاعلية بالعربية على نماذج ثلاثية الأبعاد: العظام والعضلات والأعصاب والقلب. استكشاف وتعلّم واختبار، عربي وإنجليزي.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./index.html",
@@ -11,8 +11,23 @@
   "background_color": "#0a0f14",
   "theme_color": "#0a0f14",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
