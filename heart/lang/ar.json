@@ -1,0 +1,1809 @@
+{
+"ui": {
+"answer_aria": "إجابتك",
+"answered": "{a}/{t} تمت الإجابة ¦ {a}/{t} answered",
+"back": "الخلف ¦ Back",
+"best_here": "الأفضل هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_none": "لا نتيجة محفوظة لهذا الاختيار بعد. ¦ No saved result for this selection yet.",
+"best_test": "أفضل اختبار هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best test here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_test_none": "لم يُجرَّب اختبار هنا بعد. ¦ No test taken here yet.",
+"between": "Between:",
+"bones": "القلب",
+"bones_title": "القلب والأوعية",
+"both": "كلتاهما ¦ Both",
+"canvas_aria": "نموذج ثلاثي الأبعاد للقلب والأوعية. اسحب للتدوير، وقرّب بإصبعين، واضغط على جزء لتحديده.",
+"card_bottom": "أسفل ¦ Bottom",
+"card_card": "بطاقة ¦ Card",
+"card_close": "إغلاق ¦ Close",
+"card_flat": "تدرّج ¦ Gradient",
+"card_options": "العرض ¦ Display",
+"card_place": "الموضع ¦ Place",
+"card_size": "الحجم ¦ Size",
+"card_style": "النمط ¦ Style",
+"card_title": "بطاقة الاسم",
+"card_top": "أعلى ¦ Top",
+"clean": "عرض نقي ¦ Clean view",
+"cleared_meta": "لا شيء محدد ¦ Nothing selected",
+"clue": "تلميح ¦ Clue",
+"confirm_msg": "أجبت عن {a} من {n} ({sec}). {what} يُنهي هذا الاختبار، ولن يُحتسب في أفضل نتيجة. ¦ You’ve answered {a} of {n} ({sec}). {what} ends this test, and it won’t count toward your best score.",
+"confirm_no": "المتابعة ¦ Keep going",
+"confirm_title": "إنهاء هذا الاختبار؟ ¦ End this test?",
+"confirm_yes": "إنهِ الاختبار ¦ End test",
+"credit": "المجسّم: {za}، عن {bp} © The Database Center for Life Science، {cc}. من صنع @samplesize_1. ¦ 3D model: {za}, based on {bp} © The Database Center for Life Science, {cc}. Made by @samplesize_1.",
+"ctx_cns": "هذا هو {name}. ¦ That’s the {name}.",
+"ctx_organ": "That’s the {name}. It isn’t one of the vessels.",
+"ctx_other": "That isn’t one of the vessels.",
+"does": "وظيفته: ¦ What it does:",
+"done": "تم ¦ Done",
+"drains": "Drains:",
+"exit_clean": "الخروج من العرض النقي ¦ Exit clean view",
+"find": "بحث ¦ Find",
+"find_bone": "ابحث عن وعاء أو جزء",
+"find_the": "جِد ¦ Find the",
+"floor_ant": "أمامي ¦ ANTERIOR",
+"floor_l": "يسار ¦ L",
+"floor_r": "يمين ¦ R",
+"from": "المنشأ: ¦ From:",
+"front": "الأمام ¦ Front",
+"go_again": "مرة أخرى ¦ Go again",
+"help_aria": "ما الذي يفعله هذا",
+"hid": "أُخفي {name}. استخدم «إظهار المخفي» لإرجاعه. ¦ Hid the {name}. Use “Show hidden” to bring it back.",
+"hint_name_practice": "اكتب كل اسم؛ والأخطاء الإملائية البسيطة تُقبل. الاسم الجديد عليك يُعرض لتنسخه. وكلما عاد كان العون أقل: حرفه الأول وطوله، ثم طوله، ثم لا شيء. والتلميح يعطي أكثر قليلًا. والخطأ يعود مرتين. ¦ Type each name; close spellings count. A name that is new to you is shown to copy. Each time it comes back you get less help: its first letter and length, then its length, then nothing. A clue gives a little more. A miss comes back twice.",
+"hint_name_test": "كل اسم مرة واحدة، مع الوقت، وبلا تلميحات. تُحفظ أفضل نتيجة في هذا المتصفح. ¦ Every name once, timed, no clues. Your best score is saved in this browser.",
+"hint_practice": "Find each vessel. Misses come back a few questions later until you get them right. Small vessels are thin: you can click a little beside one and still hit it. Valves are inside the heart: use X-ray or the Valves layer.",
+"hint_study": "Go through each vessel with the arrows or click any one to see its name, where it comes from and what it supplies or drains. Esc clears the selection. No score.",
+"hint_test": "Every vessel once, timed, no help. Your best score is saved in this browser.",
+"hints": "التلميحات ¦ Hints",
+"hints_hint_off": "الأسماء العلمية وحدها، مثل “Patella” و“Distal phalanx of the 5th toe”. تُعدّ الأصابع من الإبهام وإبهام القدم بوصفهما 1st. ¦ Technical names only, like “Patella” and “Distal phalanx of the 5th toe”. Digits count from the thumb and big toe as 1st.",
+"hints_hint_on": "الأسماء تحمل مساعدات يومية، مثل “Patella (الرضفة)” و“5th metacarpal (الخنصر)”. ¦ Names include everyday helpers, like “Patella (kneecap)” and “5th metacarpal (little finger)”.",
+"hints_off": "التلميحات معطّلة ¦ Hints off",
+"hints_on": "التلميحات مفعّلة ¦ Hints on",
+"home_aria": "الصفحة الرئيسية لـ SampleSize_1",
+"injury": "سريريًا: ¦ Clinical:",
+"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>V</kbd> الأوامر الصوتية · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض ¦ <kbd>1</kbd>–<kbd>0</kbd> zoom (again for left, then right) · <kbd>Esc</kbd> clear selection, then zoom out · <kbd>V</kbd> voice commands · <kbd>H</kbd> hints · <kbd>X</kbd> x-ray · <kbd>C</kbd> clean view · <kbd>R</kbd> reset view",
+"keys_name_practice": "<kbd>Enter</kbd> تحقّق · <kbd>Enter</kbd> بلا كتابة: تلميح ¦ <kbd>Enter</kbd> check · <kbd>Enter</kbd> with nothing typed: a clue",
+"keys_name_test": "<kbd>Enter</kbd> تحقّق ¦ <kbd>Enter</kbd> check",
+"keys_quiz": "<kbd>S</kbd> أرِني / تخطٍّ ¦ <kbd>S</kbd> show me / skip",
+"keys_sound": "<kbd>M</kbd> الصوت ¦ <kbd>M</kbd> sound",
+"keys_study": "<kbd>←</kbd> <kbd>→</kbd> السابق / التالي ¦ <kbd>←</kbd> <kbd>→</kbd> previous / next",
+"keys_title": "المفاتيح",
+"keys_turn": "<kbd>Ctrl</kbd> أدر العرض 90° ¦ <kbd>Ctrl</kbd> turn the view 90°",
+"layer_1": "الكل ¦ All",
+"layer_1_title": "Arteries, veins and the heart",
+"layer_2": "Arteries",
+"layer_2_title": "Hide the veins: the arteries and the heart’s wall",
+"layer_3": "Valves",
+"layer_3_title": "Hide the vessels and the heart’s wall: the valves and papillary muscles inside",
+"layer_auto": "تغيّرت الطبقات لإظهار {name}. ¦ Layers changed to show the {name}.",
+"layer_toast": [
+"All: arteries, veins and the heart",
+"Arteries and the heart: veins hidden",
+"Valves: only the inside of the heart"
+],
+"layers": "الطبقات ¦ Layers",
+"learned": "{a}/{t} متعلَّم ¦ {a}/{t} learned",
+"left": "يسار ¦ Left",
+"loading_eyebrow": "جارٍ التحميل ¦ Loading",
+"loading_name": "القلب والدورة الدموية",
+"look_below": "أسفل ¦ Below",
+"look_from": "انظر من ¦ Look from",
+"look_left": "اليسار ¦ Left",
+"look_right": "اليمين ¦ Right",
+"look_top": "أعلى ¦ Top",
+"mode": "الوضع ¦ Mode",
+"mode_practice": "تعلّم ¦ Learn",
+"mode_study": "استكشاف ¦ Explore",
+"mode_test": "اختبار ¦ Test",
+"name_close": "صحيح. راجع الإملاء ¦ Correct. Check the spelling",
+"name_copy": "جديد: انسخه ¦ New: copy it",
+"name_eyebrow": "سمّه ¦ Name it",
+"name_not": "ليس «{text}». حاول مرة أخرى ¦ Not “{text}”. Try again",
+"name_right": "صحيح ¦ Correct",
+"name_verdict": "{name}: {verdict}",
+"name_wrong": "خطأ ¦ Missed",
+"next": "التالي ¦ Next →",
+"no_bones": "No vessels in this selection",
+"not_in_quiz": "{area}: هذه المنطقة ليست ضمن هذا الاختبار. ¦ {area}: that area isn’t part of this quiz.",
+"notes_off": "الملاحظات معطّلة ¦ Notes off",
+"notes_on": "الملاحظات مفعّلة ¦ Notes on",
+"notes_title": "الملاحظات",
+"nothing_to_study": "لا شيء لدراسته هنا ¦ Nothing to study here",
+"off": "معطّل ¦ Off",
+"on": "مفعّل ¦ On",
+"one_arm": "الذراع اليسرى",
+"one_ear": "الأذن اليسرى",
+"one_foot": "القدم اليسرى",
+"one_hand": "اليد اليسرى",
+"one_leg": "الساق اليسرى",
+"one_lowerleg": "أسفل الساق اليسرى",
+"one_shoulder": "الكتف الأيسر",
+"one_thigh": "الفخذ والورك الأيسر",
+"panel_aria": "الإعدادات",
+"pct": "{n}%",
+"peek_meta": "Not in the Main set: switch Vessels to All 250 to be quizzed on it · ← → back to the list",
+"peel": "وضع التقشير ¦ Peel mode",
+"peel_off": "وضع التقشير معطّل. ¦ Peel mode off.",
+"peel_on": "Peel mode on: clicking a vessel hides it.",
+"peel_title": "Click a vessel to hide it and see what runs under it. Shift-click does the same.",
+"practise_misses": "تدرّب على الأخطاء ¦ Practise the misses",
+"prefs": "التفضيلات ¦ Preferences",
+"prev": "السابق ¦ ← Previous",
+"progress": "تعرف {n} من {m} ¦ You know {n} of {m}",
+"quiz": "الأسئلة ¦ Questions",
+"quiz_find": "جِده ¦ Find it",
+"quiz_name": "سمّه ¦ Name it",
+"r_correct": {
+"one": "صحيح ¦ correct",
+"other": "صحيح ¦ correct"
+},
+"r_first": "من المحاولة الأولى ¦ first try",
+"r_help": "احتاج مساعدة ¦ needed help",
+"r_missed": {
+"one": "خطأ ¦ missed",
+"other": "أخطاء ¦ missed"
+},
+"rail_aria": "مناطق الجسم",
+"rail_title": "ادرس منطقة واحدة في كل مرة ¦ Study one region at a time",
+"receives": "Receives:",
+"reset": "إعادة العرض ¦ Reset view",
+"reset_title": "إعادة تأطير التكبير الحالي (R)",
+"restart": "إعادة البدء ¦ Restart",
+"result_best": "أفضل نتيجة جديدة ¦ New best",
+"result_save": "حفظ كصورة ¦ Save as a picture",
+"reveal_eyebrow": "Here it is. Click the glowing piece",
+"review_hint": "اضغط أي جزء لترى اسمه.",
+"review_meta": "دقة {acc}% · {time} · أفضل {s}/{t} ¦ {acc}% accuracy · {time} · best {s}/{t}",
+"right": "يمين ¦ Right",
+"rp_correct": "صحيح ¦ correct",
+"rp_first": "من المحاولة الأولى ¦ first try",
+"rp_help": "احتاج مساعدة ¦ needed help",
+"rp_missed": "خطأ ¦ missed",
+"search_ph": "مثل: الأبهر، التاجي، الوريد الأجوف",
+"sends": "Pumps to:",
+"set_all": "كل الأجزاء",
+"set_hint_all": "Every vessel, branch and valve leaflet in the model, 250 in all, asked one by one.",
+"set_hint_names": "The 81 parts anatomy courses teach by name: the chambers and valves, the great vessels, and the main arteries and veins of the head, trunk and limbs. Any branch of a vessel counts for it.",
+"set_learned": "تم تعلّم المجموعة ¦ Set learned",
+"set_names": "أشهر الأجزاء",
+"settings": "الإعدادات ¦ Settings",
+"show_hidden": {
+"one": "إظهار عظم مخفي واحد ¦ Show {n} hidden bone",
+"two": "إظهار عظمين مخفيين",
+"few": "إظهار {n} عظام مخفية",
+"other": "إظهار العظام المخفية ({n}) ¦ Show {n} hidden bones"
+},
+"show_me": "أرِني ¦ Show me",
+"show_title": "تحت الاسم ¦ Under the name",
+"side": "الجهة ¦ Side",
+"side_view": "{area}، الجهة اليسرى",
+"skip": "تخطٍّ ¦ Skip",
+"sound_off": "الصوت معطّل ¦ Sound off",
+"sound_on": "الصوت مفعّل ¦ Sound on",
+"sound_title": "الصوت",
+"start_foot": "يمكنك التبديل في أي وقت. ¦ You can switch at any time.",
+"start_q": "ماذا تريد أن تفعل؟ ¦ What would you like to do?",
+"stat_acc": "الدقة ¦ Accuracy",
+"stat_streak": "التتابع ¦ Streak",
+"stat_time": "الوقت ¦ Time",
+"study_eyebrow": "استكشاف · {sec} ¦ Explore · {sec}",
+"study_meta": "{i} of {n} · ← → to move, click any vessel, Esc to clear",
+"sub": "تعلّم القلب والأوعية الدموية",
+"supplies": "يغذّي: ¦ Supplies:",
+"test_complete": "اكتمل الاختبار ¦ Test complete",
+"test_finished": "انتهى الاختبار ¦ Test finished",
+"thats_the": "هذا هو {name}. ¦ That’s the {name}.",
+"thats_the_reveal": "That’s the {name}. Click the glowing piece.",
+"toast_hints_off": "التلميحات معطّلة: الأسماء العلمية وحدها ¦ Hints off: technical names only",
+"toast_hints_on": "التلميحات مفعّلة ¦ Hints on",
+"turn": "أدر 90° ¦ Turn 90°",
+"turn_title": "أدر العرض ربع دورة (Ctrl)",
+"view": "العرض ¦ View",
+"view_hint_narrow": "Zoom only moves the camera; the quiz carries on. X-ray lets you tap a vessel through anything in front. Peel mode hides the vessel you tap.",
+"voice": "الصوت ¦ Voice",
+"voice_did": "«{text}» ← {view} ¦ “{text}” → {view}",
+"voice_lang": "التعرّف على الكلام لا يدعم لغة هذا المتصفح. ¦ Speech recognition doesn’t support this browser’s language.",
+"voice_listening": "أستمع… قل “left foot” أو “spine” أو “whole body” (بالإنجليزية) ¦ Listening… say “left foot”, “spine”, “whole body”",
+"voice_need": "الأوامر الصوتية تحتاج Chrome أو Edge أو Safari. Firefox لا يدعم التعرّف على الكلام. ¦ Voice commands need Chrome, Edge or Safari. Firefox doesn’t support speech recognition.",
+"voice_network": "تعذّر الوصول إلى خدمة الكلام. إعادة المحاولة… ¦ Can’t reach the speech service. Retrying…",
+"voice_no_mic": "لم يُعثر على ميكروفون. وصّل واحدًا ثم أعد تفعيل الصوت. ¦ No microphone found. Plug one in, then turn Voice on again.",
+"voice_not_allowed": "الميكروفون محجوب. اسمح به من الأيقونة في شريط العنوان. ¦ Microphone blocked. Allow it from the icon in the address bar. On claude.ai links the microphone isn’t available, so run the page from your own site or computer.",
+"voice_not_cmd": "«{text}» ليس أمرًا ¦ “{text}” isn’t a command",
+"voice_not_in_quiz": "«{text}»: {area} ليست ضمن هذا الاختبار ¦ “{text}”: {area} isn’t part of this quiz",
+"voice_partial": "«{text}»… ¦ “{text}”…",
+"voice_service": "التعرّف على الكلام غير مسموح في هذه الصفحة. شغّل الصفحة من موقعك أو جهازك. ¦ Speech recognition isn’t allowed on this page. Run it from your own site or computer.",
+"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “left foot” أو “spine” أو “whole body”.",
+"what_all": "Switching to all 250",
+"what_leave": "مغادرة هذه الصفحة ¦ Leaving this page",
+"what_mode": "الانتقال إلى {mode} ¦ Switching to {mode}",
+"what_names": "الانتقال إلى الأسماء الـ60 ¦ Switching to the 60 names",
+"what_restart": "إعادة البدء ¦ Restarting",
+"what_section": "الانتقال إلى {sec} ¦ Switching to {sec}",
+"whole_body": "الجسم كله ¦ Whole body",
+"words_title": "معاني الكلمات ¦ Meanings",
+"x_of_y": "{a} من {b} ¦ {a} of {b}",
+"xray": "الأشعة السينية ¦ X-ray",
+"xray_title": "See through everything and click the vessel underneath (X)",
+"zoom_abdomen": "البطن ¦ Abdomen",
+"zoom_all": "الجسم كله ¦ Whole body",
+"zoom_arm": "الذراع ¦ Arm",
+"zoom_arms": "الذراعان ¦ Arms",
+"zoom_brain": "Brain",
+"zoom_cervical": "العمود الرقبي ¦ Cervical spine",
+"zoom_chest": "الصدر ¦ Chest",
+"zoom_ears": "الأذنان ¦ Ears",
+"zoom_face": "Face",
+"zoom_feet": "القدمان ¦ Feet",
+"zoom_foot": "القدم ¦ Foot",
+"zoom_hand": "اليد ¦ Hand",
+"zoom_hands": "اليدان ¦ Hands",
+"zoom_head": "الرأس",
+"zoom_heart": "القلب",
+"zoom_key1_title": "المفتاح 1. Esc يُعيد التصغير أيضًا.",
+"zoom_key_side_title": "المفتاح {k}. اضغطه مرة أخرى للجهتين، ثم اليسرى.",
+"zoom_key_title": "المفتاح {k}. اضغطه مرة أخرى للجهة اليسرى، ثم اليمنى.",
+"zoom_legs": "الساقان ¦ Legs",
+"zoom_lowerleg": "أسفل الساق ¦ Lower leg",
+"zoom_lumbar": "العمود القطني ¦ Lumbar spine",
+"zoom_neck": "الرقبة",
+"zoom_pelvis": "الحوض ¦ Pelvis",
+"zoom_ribcage": "القفص الصدري ¦ Rib cage",
+"zoom_ribs": "الأضلاع ¦ Ribs",
+"zoom_spine": "العمود الفقري ¦ Spine",
+"zoom_thigh": "Thigh",
+"zoom_thoracic": "العمود الصدري ¦ Thoracic spine",
+"zoom_to": "التكبير إلى ¦ Zoom to",
+"zoom_toast": "التكبير: {view} ¦ Zoom: {view}"
+},
+"units": {
+"ra": [
+"الأذين الأيمن (يستقبل الدم الأزرق من الجسم) ¦ Right atrium (receives blue blood from the body)",
+"الأذين الأيمن (يستقبل الدم الأزرق من الجسم)"
+],
+"rv": [
+"البطين الأيمن (يدفع الدم إلى الرئتين) ¦ Right ventricle (pumps to the lungs)",
+"البطين الأيمن (يدفع الدم إلى الرئتين)"
+],
+"la": [
+"الأذين الأيسر (يستقبل الدم الأحمر من الرئتين) ¦ Left atrium (receives red blood from the lungs)",
+"الأذين الأيسر (يستقبل الدم الأحمر من الرئتين)"
+],
+"lv": [
+"البطين الأيسر (يدفع الدم إلى الجسم كله؛ أسمك جدار) ¦ Left ventricle (pumps to the whole body; the thickest wall)",
+"البطين الأيسر (يدفع الدم إلى الجسم كله؛ أسمك جدار)"
+],
+"pap_ant_rv": [
+"العضلة الحلمية الأمامية للبطين الأيمن ¦ Anterior papillary muscle of the right ventricle",
+"العضلة الحلمية الأمامية للبطين الأيمن"
+],
+"pap_inf_rv": [
+"العضلة الحلمية السفلية للبطين الأيمن ¦ Inferior papillary muscle of the right ventricle",
+"العضلة الحلمية السفلية للبطين الأيمن"
+],
+"pap_sept_rv": [
+"العضلة الحلمية الحاجزية للبطين الأيمن ¦ Septal papillary muscle of the right ventricle",
+"العضلة الحلمية الحاجزية للبطين الأيمن"
+],
+"pap_inf_lv": [
+"العضلة الحلمية السفلية للبطين الأيسر ¦ Inferior papillary muscle of the left ventricle",
+"العضلة الحلمية السفلية للبطين الأيسر"
+],
+"leaflet_lc": [
+"الشرفة الإكليلية اليسرى للصمام الأبهري ¦ Left coronary leaflet of the aortic valve",
+"الشرفة الإكليلية اليسرى للصمام الأبهري"
+],
+"leaflet_rc": [
+"الشرفة الإكليلية اليمنى للصمام الأبهري ¦ Right coronary leaflet of the aortic valve",
+"الشرفة الإكليلية اليمنى للصمام الأبهري"
+],
+"leaflet_nc": [
+"الشرفة غير الإكليلية للصمام الأبهري (الخلفية) ¦ Non-coronary leaflet of the aortic valve (the back one)",
+"الشرفة غير الإكليلية للصمام الأبهري (الخلفية)"
+],
+"pv_ant": [
+"الشرفة الأمامية للصمام الرئوي ¦ Anterior leaflet of the pulmonary valve",
+"الشرفة الأمامية للصمام الرئوي"
+],
+"pv_left": [
+"الشرفة اليسرى للصمام الرئوي ¦ Left leaflet of the pulmonary valve",
+"الشرفة اليسرى للصمام الرئوي"
+],
+"pv_right": [
+"الشرفة اليمنى للصمام الرئوي ¦ Right leaflet of the pulmonary valve",
+"الشرفة اليمنى للصمام الرئوي"
+],
+"tri_septal": [
+"الشرفة الحاجزية للصمام ثلاثي الشرف ¦ Septal leaflet of the tricuspid valve",
+"الشرفة الحاجزية للصمام ثلاثي الشرف"
+],
+"tri_inf": [
+"الشرفة السفلية (الخلفية) للصمام ثلاثي الشرف ¦ Inferior (posterior) leaflet of the tricuspid valve",
+"الشرفة السفلية (الخلفية) للصمام ثلاثي الشرف"
+],
+"mitral_post": [
+"الشرفة الخلفية للصمام التاجي ¦ Posterior leaflet of the mitral valve",
+"الشرفة الخلفية للصمام التاجي"
+],
+"lca_main": [
+"الشريان الإكليلي الأيسر (الجذع الأيسر) ¦ Left coronary artery (the left main stem)",
+"الشريان الإكليلي الأيسر (الجذع الأيسر)"
+],
+"lad": [
+"الشريان بين البطينين الأمامي (الشريان القاتل) ¦ Anterior interventricular artery (LAD, the “widow-maker”)",
+"الشريان بين البطينين الأمامي (الشريان القاتل)"
+],
+"cx": [
+"الشريان المنعطف (يلتف حول الجانب الأيسر للقلب) ¦ Circumflex artery (wraps round the left side of the heart)",
+"الشريان المنعطف (يلتف حول الجانب الأيسر للقلب)"
+],
+"rca": [
+"الشريان الإكليلي الأيمن (الجانب الأيمن والسفلي؛ ناظم القلوية) ¦ Right coronary artery (right side and underside; the heart’s pacemaker)",
+"الشريان الإكليلي الأيمن (الجانب الأيمن والسفلي؛ ناظم القلوية)"
+],
+"coronary_sinus": [
+"الجيب الإكليلي (يجمع الدم الوريدي للقلب إلى الأذين الأيمن) ¦ Coronary sinus (collects the heart’s own venous blood into the right atrium)",
+"الجيب الإكليلي (يجمع الدم الوريدي للقلب إلى الأذين الأيمن)"
+],
+"great_cardiac_v": [
+"الوريد القلبي الكبير (يسير مع الشريان الأمامي بين البطينين) ¦ Great cardiac vein (runs with the LAD, then round to the back)",
+"الوريد القلبي الكبير (يسير مع الشريان الأمامي بين البطينين)"
+],
+"middle_cardiac_v": [
+"الوريد القلبي المتوسط (الأخدود الخلفي بين البطينين) ¦ Middle cardiac vein (the back groove between the ventricles)",
+"الوريد القلبي المتوسط (الأخدود الخلفي بين البطينين)"
+],
+"inf_lv_v": [
+"الوريد السفلي للبطين الأيسر (الوريد الخلفي) ¦ Inferior vein of the left ventricle (posterior vein)",
+"الوريد السفلي للبطين الأيسر (الوريد الخلفي)"
+],
+"asc_aorta": [
+"الأبهر الصاعد (أوله؛ يخرج منه الشريانان الإكليليان) ¦ Ascending aorta (first part; gives off the coronary arteries)",
+"الأبهر الصاعد (أوله؛ يخرج منه الشريانان الإكليليان)"
+],
+"aortic_arch": [
+"قوس الأبهر (يخرج منه الفروع الثلاثة إلى الرأس والذراعين) ¦ Aortic arch (gives off the three branches to the head and arms)",
+"قوس الأبهر (يخرج منه الفروع الثلاثة إلى الرأس والذراعين)"
+],
+"pulmonary_trunk": [
+"الجذع الرئوي (الدم الأزرق من البطين الأيمن؛ ينقسم يمينًا ويسارًا) ¦ Pulmonary trunk (blue blood from the right ventricle; splits left and right)",
+"الجذع الرئوي (الدم الأزرق من البطين الأيمن؛ ينقسم يمينًا ويسارًا)"
+],
+"pulm_artery": [
+"الشريان الرئوي (واحد لكل رئة) ¦ Pulmonary artery (one to each lung)",
+"الشريان الرئوي (واحد لكل رئة)"
+],
+"lobar_pa": [
+"الشرايين الفصية للرئة اليمنى (علوي، متوسط، سفلي) ¦ Lobar arteries of the right lung (superior, middle, inferior)",
+"الشرايين الفصية للرئة اليمنى (علوي، متوسط، سفلي)"
+],
+"segmental_pa": [
+"الشرايين الرئوية القطعية (واحد لكل قطعة رئوية) ¦ Segmental pulmonary arteries (one per lung segment)",
+"الشرايين الرئوية القطعية (واحد لكل قطعة رئوية)"
+],
+"sup_pv": [
+"الوريد الرئوي العلوي ¦ Superior pulmonary vein",
+"الوريد الرئوي العلوي"
+],
+"inf_pv": [
+"الوريد الرئوي السفلي ¦ Inferior pulmonary vein",
+"الوريد الرئوي السفلي"
+],
+"segmental_pv": [
+"فروع الأوردة الرئوية (واحد لكل قطعة رئوية) ¦ Branches of the pulmonary veins (one per lung segment)",
+"فروع الأوردة الرئوية (واحد لكل قطعة رئوية)"
+],
+"svc": [
+"الوريد الأجوف العلوي (يعيد الدم من الرأس والذراعين) ¦ Superior vena cava (returns blood from the head and arms)",
+"الوريد الأجوف العلوي (يعيد الدم من الرأس والذراعين)"
+],
+"ivc": [
+"الوريد الأجوف السفلي (يعيد الدم من أسفل الحجاب) ¦ Inferior vena cava (returns blood from below the diaphragm)",
+"الوريد الأجوف السفلي (يعيد الدم من أسفل الحجاب)"
+],
+"common_carotid": [
+"الشريان السباتي المشترك (نبض الرقبة) ¦ Common carotid artery (the pulse in the neck)",
+"الشريان السباتي المشترك (نبض الرقبة)"
+],
+"ext_carotid": [
+"الشريان السباتي الخارجي (الوجه وفروة الرأس والفك) ¦ External carotid artery (face, scalp, jaw)",
+"الشريان السباتي الخارجي (الوجه وفروة الرأس والفك)"
+],
+"int_carotid": [
+"الشريان السباتي الداخلي (إلى الدماغ والعين؛ بلا فروع في الرقبة) ¦ Internal carotid artery (to the brain and eye; no branches in the neck)",
+"الشريان السباتي الداخلي (إلى الدماغ والعين؛ بلا فروع في الرقبة)"
+],
+"vertebral_a": [
+"الشريان الفقري (يصعد عبر ثقوب فقرات الرقبة إلى الدماغ) ¦ Vertebral artery (up through holes in the neck vertebrae to the brain)",
+"الشريان الفقري (يصعد عبر ثقوب فقرات الرقبة إلى الدماغ)"
+],
+"asc_pharyngeal": [
+"الشريان البلعومي الصاعد (الحلق؛ أنحف فروع السباتي) ¦ Ascending pharyngeal artery (throat; the thinnest carotid branch)",
+"الشريان البلعومي الصاعد (الحلق؛ أنحف فروع السباتي)"
+],
+"thyrocervical_trunk": [
+"الجذع الدرقي الرقبي (جذع قصير من تحت الترقوة) ¦ Thyrocervical trunk (short stem off the subclavian)",
+"الجذع الدرقي الرقبي (جذع قصير من تحت الترقوة)"
+],
+"inferior_thyroid": [
+"الشريان الدرقي السفلي (الغدة الدرقية والجاردرقيات) ¦ Inferior thyroid artery (thyroid and parathyroids)",
+"الشريان الدرقي السفلي (الغدة الدرقية والجاردرقيات)"
+],
+"transverse_cervical": [
+"الشريان الرقبي المستعرض (عبر الرقبة إلى شبه المنحرفة) ¦ Transverse cervical artery (across the neck to the trapezius)",
+"الشريان الرقبي المستعرض (عبر الرقبة إلى شبه المنحرفة)"
+],
+"costocervical": [
+"الجذع الضلعي الرقبي (عضلات الرقبة العميقة وأول مسافتين ضلعيتين) ¦ Costocervical trunk (deep neck muscles and the top two rib spaces)",
+"الجذع الضلعي الرقبي (عضلات الرقبة العميقة وأول مسافتين ضلعيتين)"
+],
+"int_jugular": [
+"الوريد الوداجي الداخلي (المصرف الرئيسي للدماغ، بجانب السباتي) ¦ Internal jugular vein (the brain’s main drain, beside the carotid)",
+"الوريد الوداجي الداخلي (المصرف الرئيسي للدماغ، بجانب السباتي)"
+],
+"ext_jugular": [
+"الوريد الوداجي الخارجي (الظاهر على جانب الرقبة) ¦ External jugular vein (the one you can see on the side of the neck)",
+"الوريد الوداجي الخارجي (الظاهر على جانب الرقبة)"
+],
+"ant_jugular": [
+"الوريد الوداجي الأمامي (مقدمة الرقبة) ¦ Anterior jugular vein (front of the neck)",
+"الوريد الوداجي الأمامي (مقدمة الرقبة)"
+],
+"vertebral_v": [
+"الوريد الفقري (مع الشريان الفقري) ¦ Vertebral vein (with the vertebral artery)",
+"الوريد الفقري (مع الشريان الفقري)"
+],
+"sup_thyroid_v": [
+"الوريد الدرقي العلوي ¦ Superior thyroid vein",
+"الوريد الدرقي العلوي"
+],
+"lingual_v": [
+"الوريد اللساني (اللسان) ¦ Lingual vein (the tongue)",
+"الوريد اللساني (اللسان)"
+],
+"facial_a_trunk": [
+"الشريان الوجهي (يُجسّ على الفك أمام الماضغة) ¦ Facial artery (felt on the jaw in front of the masseter)",
+"الشريان الوجهي (يُجسّ على الفك أمام الماضغة)"
+],
+"labial_a": [
+"شرايين الشفتين ¦ Labial arteries (the lips)",
+"شرايين الشفتين"
+],
+"angular_a": [
+"الشريان الزاوي (نهاية الشريان الوجهي، قرب الأنف والعين) ¦ Angular artery (end of the facial artery, by the nose and eye)",
+"الشريان الزاوي (نهاية الشريان الوجهي، قرب الأنف والعين)"
+],
+"submental_a": [
+"الشريان تحت الذقن ¦ Submental artery (under the chin)",
+"الشريان تحت الذقن"
+],
+"stemporal_trunk": [
+"الشريان الصدغي السطحي (فوق الصدغ؛ يُجسّ أمام الأذن) ¦ Superficial temporal artery (over the temple; felt in front of the ear)",
+"الشريان الصدغي السطحي (فوق الصدغ؛ يُجسّ أمام الأذن)"
+],
+"frontal_branch": [
+"الفرع الجبهي للشريان الصدغي السطحي (الجبهة) ¦ Frontal branch of the superficial temporal artery (forehead)",
+"الفرع الجبهي للشريان الصدغي السطحي (الجبهة)"
+],
+"transverse_facial": [
+"الشريان الوجهي المستعرض (عبر الخد، تحت الوجنة) ¦ Transverse facial artery (across the cheek, below the cheekbone)",
+"الشريان الوجهي المستعرض (عبر الخد، تحت الوجنة)"
+],
+"occipital_a": [
+"الشريان القذالي (مؤخرة فروة الرأس) ¦ Occipital artery (back of the scalp)",
+"الشريان القذالي (مؤخرة فروة الرأس)"
+],
+"maxillary_trunk": [
+"الشريان الفكي (خلف مفصل الفك، إلى عمق الوجه) ¦ Maxillary artery (behind the jaw joint, into the deep face)",
+"الشريان الفكي (خلف مفصل الفك، إلى عمق الوجه)"
+],
+"inferior_alveolar": [
+"الشريان السنخي السفلي (عبر الفك إلى الأسنان السفلى والذقن) ¦ Inferior alveolar artery (through the jaw to the lower teeth and chin)",
+"الشريان السنخي السفلي (عبر الفك إلى الأسنان السفلى والذقن)"
+],
+"deep_temporal": [
+"الشرايين الصدغية العميقة (العضلة الصدغية) ¦ Deep temporal arteries (the temporalis muscle)",
+"الشرايين الصدغية العميقة (العضلة الصدغية)"
+],
+"buccal_a": [
+"الشريان الشدقي (الخد) ¦ Buccal artery (the cheek)",
+"الشريان الشدقي (الخد)"
+],
+"post_sup_alveolar": [
+"الشريان السنخي العلوي الخلفي (الأسنان الخلفية العليا) ¦ Posterior superior alveolar artery (upper back teeth)",
+"الشريان السنخي العلوي الخلفي (الأسنان الخلفية العليا)"
+],
+"infraorbital": [
+"الشريان تحت الحجاج (الخد والأسنان الأمامية العليا) ¦ Infra-orbital artery (cheek and upper front teeth)",
+"الشريان تحت الحجاج (الخد والأسنان الأمامية العليا)"
+],
+"palatine_a": [
+"شرايين الحنك (سقف الفم) ¦ Palatine arteries (the roof of the mouth)",
+"شرايين الحنك (سقف الفم)"
+],
+"sphenopalatine": [
+"الشريان الوتدي الحنكي (الأنف؛ شريان الرعاف) ¦ Sphenopalatine artery (the nose; the nosebleed artery)",
+"الشريان الوتدي الحنكي (الأنف؛ شريان الرعاف)"
+],
+"pterygoid_canal_a": [
+"شريان قناة الجناح ¦ Artery of the pterygoid canal",
+"شريان قناة الجناح"
+],
+"middle_meningeal": [
+"الشريان السحائي المتوسط (الأم الجافية؛ يتمزق في كسور الصدغ) ¦ Middle meningeal artery (the dura; torn in skull fractures at the temple)",
+"الشريان السحائي المتوسط (الأم الجافية؛ يتمزق في كسور الصدغ)"
+],
+"ophthalmic_trunk": [
+"الشريان العيني (أول فرع للسباتي الداخلي، إلى محجر العين) ¦ Ophthalmic artery (first branch of the internal carotid, into the eye socket)",
+"الشريان العيني (أول فرع للسباتي الداخلي، إلى محجر العين)"
+],
+"central_retinal": [
+"الشريان الشبكي المركزي (التغذية الوحيدة للشبكية) ¦ Central retinal artery (the retina’s only supply)",
+"الشريان الشبكي المركزي (التغذية الوحيدة للشبكية)"
+],
+"ciliary_a": [
+"الشرايين الهدبية (جدار كرة العين) ¦ Ciliary arteries (the eyeball’s wall)",
+"الشرايين الهدبية (جدار كرة العين)"
+],
+"lacrimal_a": [
+"الشريان الدمعي (الغدة الدمعية) ¦ Lacrimal artery (the tear gland)",
+"الشريان الدمعي (الغدة الدمعية)"
+],
+"ethmoidal_a": [
+"الشرايين الغربالية (سقف الأنف) ¦ Ethmoidal arteries (roof of the nose)",
+"الشرايين الغربالية (سقف الأنف)"
+],
+"supraorbital_a": [
+"الشريان فوق الحجاج (الجبهة، خارجًا فوق محجر العين) ¦ Supra-orbital artery (forehead, out over the eye socket)",
+"الشريان فوق الحجاج (الجبهة، خارجًا فوق محجر العين)"
+],
+"supratrochlear_a": [
+"الشريان فوق البكري (الجبهة، قرب الخط المتوسط) ¦ Supratrochlear artery (forehead, near the midline)",
+"الشريان فوق البكري (الجبهة، قرب الخط المتوسط)"
+],
+"facial_v_trunk": [
+"الوريد الوجهي (يتبع الشريان الوجهي، بلا صمامات) ¦ Facial vein (follows the facial artery, with no valves)",
+"الوريد الوجهي (يتبع الشريان الوجهي، بلا صمامات)"
+],
+"angular_v": [
+"الوريد الزاوي (الزاوية الإنسية للعين؛ يتصل بالجيب الكهفي) ¦ Angular vein (inner corner of the eye; links to the cavernous sinus)",
+"الوريد الزاوي (الزاوية الإنسية للعين؛ يتصل بالجيب الكهفي)"
+],
+"labial_v": [
+"أوردة الشفتين ¦ Labial veins (the lips)",
+"أوردة الشفتين"
+],
+"submental_v": [
+"الوريد تحت الذقن ¦ Submental vein (under the chin)",
+"الوريد تحت الذقن"
+],
+"retromandibular_v": [
+"الوريد خلف الفكي (خلف الفك، داخل الغدة النكفية) ¦ Retromandibular vein (behind the jaw, inside the parotid gland)",
+"الوريد خلف الفكي (خلف الفك، داخل الغدة النكفية)"
+],
+"stemporal_v": [
+"الأوردة الصدغية السطحية (الصدغ) ¦ Superficial temporal veins (the temple)",
+"الأوردة الصدغية السطحية (الصدغ)"
+],
+"maxillary_v": [
+"الأوردة الفكية (عمق الوجه) ¦ Maxillary veins (the deep face)",
+"الأوردة الفكية (عمق الوجه)"
+],
+"occipital_v": [
+"الوريد القذالي (مؤخرة فروة الرأس) ¦ Occipital vein (back of the scalp)",
+"الوريد القذالي (مؤخرة فروة الرأس)"
+],
+"post_auricular_v": [
+"الوريد الأذني الخلفي (خلف الأذن) ¦ Posterior auricular vein (behind the ear)",
+"الوريد الأذني الخلفي (خلف الأذن)"
+],
+"ophthalmic_v": [
+"الأوردة العينية (من المحجر إلى الجيب الكهفي) ¦ Ophthalmic veins (eye socket to the cavernous sinus)",
+"الأوردة العينية (من المحجر إلى الجيب الكهفي)"
+],
+"basilar": [
+"الشريان القاعدي (الفقريان الملتحمان، تحت الجسر) ¦ Basilar artery (the two vertebrals joined, running under the pons)",
+"الشريان القاعدي (الفقريان الملتحمان، تحت الجسر)"
+],
+"pontine_branches": [
+"الفروع الجسرية للشريان القاعدي (فروع صغيرة إلى الجسر) ¦ Pontine branches of the basilar artery (tiny twigs into the pons)",
+"الفروع الجسرية للشريان القاعدي (فروع صغيرة إلى الجسر)"
+],
+"aca_trunk": [
+"الشريان الدماغي الأمامي (أمامًا وأعلى بين نصفي الكرة) ¦ Anterior cerebral artery (forward and up between the hemispheres)",
+"الشريان الدماغي الأمامي (أمامًا وأعلى بين نصفي الكرة)"
+],
+"pericallosal": [
+"الشريان حول الجسم الثفني (على طول أعلى الجسم الثفني) ¦ Pericallosal artery (along the top of the corpus callosum)",
+"الشريان حول الجسم الثفني (على طول أعلى الجسم الثفني)"
+],
+"callosomarginal": [
+"الشريان الثفني الهامشي (السطح الإنسي للفص الجبهي) ¦ Callosomarginal artery (inner surface of the frontal lobe)",
+"الشريان الثفني الهامشي (السطح الإنسي للفص الجبهي)"
+],
+"orbitofrontal_a": [
+"الفروع الحجاجية الجبهية (أسفل الفص الجبهي) ¦ Orbitofrontal branches (underside of the frontal lobe)",
+"الفروع الحجاجية الجبهية (أسفل الفص الجبهي)"
+],
+"acom": [
+"الشريان الموصل الأمامي (وصلة قصيرة بين الشريانين الأماميين؛ أشيع موضع للأم الدم) ¦ Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)",
+"الشريان الموصل الأمامي (وصلة قصيرة بين الشريانين الأماميين؛ أشيع موضع للأم الدم)"
+],
+"mca_m1": [
+"الشريان الدماغي المتوسط، القطعة M1 (الجذع حتى الشق الجانبي) ¦ Middle cerebral artery, M1 segment (the stem, out to the sylvian fissure)",
+"الشريان الدماغي المتوسط، القطعة M1 (الجذع حتى الشق الجانبي)"
+],
+"mca_m2": [
+"الشريان الدماغي المتوسط، القطعة M2 (الفروع الجزيرية داخل الشق) ¦ Middle cerebral artery, M2 segment (insular branches, deep in the sylvian fissure)",
+"الشريان الدماغي المتوسط، القطعة M2 (الفروع الجزيرية داخل الشق)"
+],
+"mca_m3": [
+"الشريان الدماغي المتوسط، القطعة M3 (خارج الشق إلى السطح) ¦ Middle cerebral artery, M3 segment (out of the fissure onto the surface)",
+"الشريان الدماغي المتوسط، القطعة M3 (خارج الشق إلى السطح)"
+],
+"mca_cortical": [
+"الفروع القشرية للشريان الدماغي المتوسط (جبهية وجدارية وصدغية) ¦ Cortical branches of the middle cerebral artery (frontal, parietal and temporal)",
+"الفروع القشرية للشريان الدماغي المتوسط (جبهية وجدارية وصدغية)"
+],
+"striate": [
+"الشرايين العدسية المخططية (فروع عميقة صغيرة؛ التي تنزف في ارتفاع الضغط) ¦ Lenticulostriate arteries (tiny deep branches; the ones that bleed in high blood pressure)",
+"الشرايين العدسية المخططية (فروع عميقة صغيرة؛ التي تنزف في ارتفاع الضغط)"
+],
+"pca_trunk": [
+"الشريان الدماغي الخلفي (حول الدماغ المتوسط إلى خلف الدماغ) ¦ Posterior cerebral artery (round the midbrain to the back of the brain)",
+"الشريان الدماغي الخلفي (حول الدماغ المتوسط إلى خلف الدماغ)"
+],
+"pca_branches": [
+"الفروع القذالية للشريان الدماغي الخلفي (القشرة البصرية) ¦ Occipital branches of the posterior cerebral artery (the visual cortex)",
+"الفروع القذالية للشريان الدماغي الخلفي (القشرة البصرية)"
+],
+"pcom": [
+"الشريان الموصل الخلفي (يربط السباتي بالقاعدي) ¦ Posterior communicating artery (links the carotid and basilar systems)",
+"الشريان الموصل الخلفي (يربط السباتي بالقاعدي)"
+],
+"sca": [
+"الشريان المخيخي العلوي (أعلى المخيخ) ¦ Superior cerebellar artery (top of the cerebellum)",
+"الشريان المخيخي العلوي (أعلى المخيخ)"
+],
+"aica": [
+"الشريان المخيخي السفلي الأمامي (أسفل المخيخ الأمامي والأذن الداخلية) ¦ Anterior inferior cerebellar artery (AICA; front underside of the cerebellum, inner ear)",
+"الشريان المخيخي السفلي الأمامي (أسفل المخيخ الأمامي والأذن الداخلية)"
+],
+"pica": [
+"الشريان المخيخي السفلي الخلفي (خلف المخيخ وجانب البصلة) ¦ Posterior inferior cerebellar artery (PICA; back of the cerebellum and the side of the medulla)",
+"الشريان المخيخي السفلي الخلفي (خلف المخيخ وجانب البصلة)"
+],
+"ant_spinal": [
+"الشريان الشوكي الأمامي (نزولًا في مقدمة النخاع الشوكي) ¦ Anterior spinal artery (down the front of the spinal cord)",
+"الشريان الشوكي الأمامي (نزولًا في مقدمة النخاع الشوكي)"
+],
+"sss": [
+"الجيب السهمي العلوي (على طول أعلى الجمجمة من الأمام إلى الخلف) ¦ Superior sagittal sinus (along the top of the skull, front to back)",
+"الجيب السهمي العلوي (على طول أعلى الجمجمة من الأمام إلى الخلف)"
+],
+"iss": [
+"الجيب السهمي السفلي (أسفل حافة المنجل) ¦ Inferior sagittal sinus (lower edge of the falx)",
+"الجيب السهمي السفلي (أسفل حافة المنجل)"
+],
+"straight_sinus": [
+"الجيب المستقيم (يصل السهمي السفلي بمؤخرة الجمجمة) ¦ Straight sinus (joins the inferior sagittal to the back of the skull)",
+"الجيب المستقيم (يصل السهمي السفلي بمؤخرة الجمجمة)"
+],
+"transverse_sinus": [
+"الجيب المستعرض (جانبيًا على مؤخرة الجمجمة) ¦ Transverse sinus (sideways along the back of the skull)",
+"الجيب المستعرض (جانبيًا على مؤخرة الجمجمة)"
+],
+"sigmoid_sinus": [
+"الجيب السيني (انحناء إلى الوريد الوداجي الداخلي) ¦ Sigmoid sinus (S-bend down to the internal jugular vein)",
+"الجيب السيني (انحناء إلى الوريد الوداجي الداخلي)"
+],
+"cavernous_sinus": [
+"الجيب الكهفي (بجانب الغدة النخامية؛ يمر به السباتي وأعصاب العين) ¦ Cavernous sinus (beside the pituitary; the carotid and eye nerves run through it)",
+"الجيب الكهفي (بجانب الغدة النخامية؛ يمر به السباتي وأعصاب العين)"
+],
+"intercavernous": [
+"الجيوب بين الكهفية (تربط الجيبين الكهفيين حول النخامية) ¦ Intercavernous sinuses (link the two cavernous sinuses round the pituitary)",
+"الجيوب بين الكهفية (تربط الجيبين الكهفيين حول النخامية)"
+],
+"petrosal_sinuses": [
+"الجيوب الصخرية (على طول العظم الصخري) ¦ Petrosal sinuses (along the petrous bone)",
+"الجيوب الصخرية (على طول العظم الصخري)"
+],
+"occipital_sinus": [
+"الجيب القذالي (صغير، في مؤخرة أرضية الجمجمة) ¦ Occipital sinus (small, at the back of the skull’s floor)",
+"الجيب القذالي (صغير، في مؤخرة أرضية الجمجمة)"
+],
+"basilar_plexus": [
+"الضفيرة الوريدية القاعدية (شبكة على المنحدر) ¦ Basilar venous plexus (network on the clivus)",
+"الضفيرة الوريدية القاعدية (شبكة على المنحدر)"
+],
+"brachiocephalic_trunk": [
+"الجذع العضدي الرأسي (أول فرع للقوس؛ إلى الذراع اليمنى وجانب الرأس الأيمن) ¦ Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)",
+"الجذع العضدي الرأسي (أول فرع للقوس؛ إلى الذراع اليمنى وجانب الرأس الأيمن)"
+],
+"subclavian_a": [
+"الشريان تحت الترقوة (تحت الترقوة في طريقه إلى الذراع) ¦ Subclavian artery (under the collarbone, on its way to the arm)",
+"الشريان تحت الترقوة (تحت الترقوة في طريقه إلى الذراع)"
+],
+"thoracic_aorta": [
+"الأبهر الصدري (الأبهر النازل في الصدر، يسار العمود الفقري) ¦ Thoracic aorta (the descending aorta in the chest, left of the spine)",
+"الأبهر الصدري (الأبهر النازل في الصدر، يسار العمود الفقري)"
+],
+"post_intercostal_a": [
+"الشرايين الوربية الخلفية (من الأبهر، واحد تحت كل ضلع) ¦ Posterior intercostal arteries (from the aorta, one under each rib)",
+"الشرايين الوربية الخلفية (من الأبهر، واحد تحت كل ضلع)"
+],
+"sup_phrenic_a": [
+"الشرايين الحجابية العلوية (أعلى الحجاب) ¦ Superior phrenic arteries (top of the diaphragm)",
+"الشرايين الحجابية العلوية (أعلى الحجاب)"
+],
+"int_thoracic_trunk": [
+"الشريان الصدري الداخلي (نزولًا داخل جدار الصدر بجانب القص) ¦ Internal thoracic artery (down the inside of the chest wall beside the sternum)",
+"الشريان الصدري الداخلي (نزولًا داخل جدار الصدر بجانب القص)"
+],
+"sup_epigastric_a": [
+"الشريان الشرسوفي العلوي (إلى غمد المستقيم) ¦ Superior epigastric artery (into the rectus sheath)",
+"الشريان الشرسوفي العلوي (إلى غمد المستقيم)"
+],
+"musculophrenic_a": [
+"الشريان العضلي الحجابي (على طول حافة الضلع إلى الحجاب) ¦ Musculophrenic artery (along the rib margin to the diaphragm)",
+"الشريان العضلي الحجابي (على طول حافة الضلع إلى الحجاب)"
+],
+"brachiocephalic_v": [
+"الوريد العضدي الرأسي (الوداجي مع تحت الترقوة؛ يلتقيان لتكوين الأجوف العلوي) ¦ Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)",
+"الوريد العضدي الرأسي (الوداجي مع تحت الترقوة؛ يلتقيان لتكوين الأجوف العلوي)"
+],
+"subclavian_v": [
+"الوريد تحت الترقوة (دم الذراع، تحت الترقوة) ¦ Subclavian vein (the arm’s blood, under the collarbone)",
+"الوريد تحت الترقوة (دم الذراع، تحت الترقوة)"
+],
+"azygos_v": [
+"الوريد الفردي (يصعد يمين العمود الفقري إلى الأجوف العلوي) ¦ Azygos vein (up the right side of the spine into the SVC)",
+"الوريد الفردي (يصعد يمين العمود الفقري إلى الأجوف العلوي)"
+],
+"hemiazygos_v": [
+"الوريد شبه الفردي (الجانب الأيسر، أسفل الصدر) ¦ Hemi-azygos vein (left side, lower chest)",
+"الوريد شبه الفردي (الجانب الأيسر، أسفل الصدر)"
+],
+"acc_hemiazygos_v": [
+"الوريد شبه الفردي الإضافي (الجانب الأيسر، أعلى الصدر) ¦ Accessory hemi-azygos vein (left side, upper chest)",
+"الوريد شبه الفردي الإضافي (الجانب الأيسر، أعلى الصدر)"
+],
+"sup_intercostal_v": [
+"الوريد الوربي العلوي (أولى المسافات الضلعية) ¦ Superior intercostal vein (the top rib spaces)",
+"الوريد الوربي العلوي (أولى المسافات الضلعية)"
+],
+"subcostal_v": [
+"الوريد تحت الضلع (أسفل الضلع الأخير) ¦ Subcostal vein (below the last rib)",
+"الوريد تحت الضلع (أسفل الضلع الأخير)"
+],
+"asc_lumbar_v": [
+"الوريد القطني الصاعد (يربط الأوردة القطنية بالجهاز الفردي) ¦ Ascending lumbar vein (links the lumbar veins to the azygos system)",
+"الوريد القطني الصاعد (يربط الأوردة القطنية بالجهاز الفردي)"
+],
+"int_thoracic_v": [
+"الأوردة الصدرية الداخلية (مع الشريان، إلى العضدي الرأسي) ¦ Internal thoracic veins (with the artery, into the brachiocephalic)",
+"الأوردة الصدرية الداخلية (مع الشريان، إلى العضدي الرأسي)"
+],
+"sup_phrenic_v": [
+"الوريد الحجابي العلوي الأيمن ¦ Right superior phrenic vein",
+"الوريد الحجابي العلوي الأيمن"
+],
+"abdominal_aorta": [
+"الأبهر البطني (من الحجاب إلى انقسامه عند L4) ¦ Abdominal aorta (from the diaphragm to its split at L4)",
+"الأبهر البطني (من الحجاب إلى انقسامه عند L4)"
+],
+"celiac_trunk": [
+"الجذع الزلاقي (قصير عريض؛ أول فرع غير مزدوج، عند T12) ¦ Coeliac trunk (short, wide; first unpaired branch, at T12)",
+"الجذع الزلاقي (قصير عريض؛ أول فرع غير مزدوج، عند T12)"
+],
+"left_gastric": [
+"الشريان المعدي الأيسر (الانحناء الصغير للمعدة) ¦ Left gastric artery (the stomach’s lesser curve)",
+"الشريان المعدي الأيسر (الانحناء الصغير للمعدة)"
+],
+"splenic_a": [
+"الشريان الطحالي (يلتف على البنكرياس إلى الطحال) ¦ Splenic artery (winds along the pancreas to the spleen)",
+"الشريان الطحالي (يلتف على البنكرياس إلى الطحال)"
+],
+"hepatic_a": [
+"الشريان الكبدي المشترك والخاص (الكبد) ¦ Common and proper hepatic arteries (the liver)",
+"الشريان الكبدي المشترك والخاص (الكبد)"
+],
+"gastroduodenal": [
+"الشريان المعدي الاثني عشري (خلف الاثني عشر؛ تنخره القرحة) ¦ Gastroduodenal artery (behind the duodenum; eroded by ulcers)",
+"الشريان المعدي الاثني عشري (خلف الاثني عشر؛ تنخره القرحة)"
+],
+"sma_trunk": [
+"الشريان المساريقي العلوي (عند L1، يتفرع في المساريقا) ¦ Superior mesenteric artery (at L1, fanning into the mesentery)",
+"الشريان المساريقي العلوي (عند L1، يتفرع في المساريقا)"
+],
+"ileocolic": [
+"الشريان اللفائفي القولوني (الأعور، الزائدة، نهاية اللفائفي) ¦ Ileocolic artery (caecum, appendix, end of the ileum)",
+"الشريان اللفائفي القولوني (الأعور، الزائدة، نهاية اللفائفي)"
+],
+"right_colic": [
+"الشريان القولوني الأيمن (القولون الصاعد) ¦ Right colic artery (ascending colon)",
+"الشريان القولوني الأيمن (القولون الصاعد)"
+],
+"middle_colic": [
+"الشريان القولوني الأوسط (القولون المستعرض) ¦ Middle colic artery (transverse colon)",
+"الشريان القولوني الأوسط (القولون المستعرض)"
+],
+"inf_pancreaticoduodenal": [
+"الشرايين البنكرياسية الاثنا عشرية السفلية (رأس البنكرياس والاثنا عشر) ¦ Inferior pancreaticoduodenal arteries (head of the pancreas and duodenum)",
+"الشرايين البنكرياسية الاثنا عشرية السفلية (رأس البنكرياس والاثنا عشر)"
+],
+"ima_trunk": [
+"الشريان المساريقي السفلي (عند L3، إلى القولون الأيسر) ¦ Inferior mesenteric artery (at L3, to the left colon)",
+"الشريان المساريقي السفلي (عند L3، إلى القولون الأيسر)"
+],
+"left_colic": [
+"الشريان القولوني الأيسر (القولون النازل) ¦ Left colic artery (descending colon)",
+"الشريان القولوني الأيسر (القولون النازل)"
+],
+"sigmoid_a": [
+"الشرايين السينية (القولون السيني) ¦ Sigmoid arteries (sigmoid colon)",
+"الشرايين السينية (القولون السيني)"
+],
+"sup_rectal": [
+"الشريان المستقيمي العلوي (نهاية المساريقي السفلي؛ المستقيم) ¦ Superior rectal artery (the IMA’s end; the rectum)",
+"الشريان المستقيمي العلوي (نهاية المساريقي السفلي؛ المستقيم)"
+],
+"marginal_a": [
+"الشريان الهامشي (دروموند؛ يربط شرايين القولون على طوله) ¦ Marginal artery (of Drummond; links all the colic arteries along the colon)",
+"الشريان الهامشي (دروموند؛ يربط شرايين القولون على طوله)"
+],
+"renal_a_trunk": [
+"الشريان الكلوي (الأيمن يمر خلف الأجوف السفلي) ¦ Renal artery (the right one passes behind the IVC)",
+"الشريان الكلوي (الأيمن يمر خلف الأجوف السفلي)"
+],
+"renal_divisions": [
+"الفروع الأمامية والخلفية للشريان الكلوي ¦ Anterior and posterior branches of the renal artery",
+"الفروع الأمامية والخلفية للشريان الكلوي"
+],
+"intrarenal_a": [
+"الشرايين داخل الكلية (القطعية والفصية داخل الكلية) ¦ Intrarenal arteries (segmental and interlobar, inside the kidney)",
+"الشرايين داخل الكلية (القطعية والفصية داخل الكلية)"
+],
+"gonadal_a": [
+"الشريان المنوي (الغونادي؛ طويل، من الأبهر مباشرة) ¦ Testicular artery (gonadal artery; long, from the aorta itself)",
+"الشريان المنوي (الغونادي؛ طويل، من الأبهر مباشرة)"
+],
+"inf_suprarenal": [
+"الشريان الكظري السفلي (الغدة الكظرية، من الشريان الكلوي) ¦ Inferior suprarenal artery (adrenal gland, from the renal artery)",
+"الشريان الكظري السفلي (الغدة الكظرية، من الشريان الكلوي)"
+],
+"inf_phrenic_a": [
+"الشريان الحجابي السفلي (أسفل الحجاب) ¦ Inferior phrenic artery (underside of the diaphragm)",
+"الشريان الحجابي السفلي (أسفل الحجاب)"
+],
+"lumbar_a": [
+"الشرايين القطنية (أربعة أزواج من خلف الأبهر) ¦ Lumbar arteries (four pairs off the back of the aorta)",
+"الشرايين القطنية (أربعة أزواج من خلف الأبهر)"
+],
+"renal_v": [
+"الوريد الكلوي (الأيسر طويل ويعبر تحت الشريان المساريقي العلوي) ¦ Renal vein (the left one is long and crosses under the SMA)",
+"الوريد الكلوي (الأيسر طويل ويعبر تحت الشريان المساريقي العلوي)"
+],
+"intrarenal_v": [
+"الأوردة داخل الكلية ¦ Intrarenal veins (inside the kidney)",
+"الأوردة داخل الكلية"
+],
+"hepatic_v": [
+"الأوردة الكبدية (من الكبد إلى الأجوف السفلي، تحت الحجاب) ¦ Hepatic veins (the liver into the IVC, just under the diaphragm)",
+"الأوردة الكبدية (من الكبد إلى الأجوف السفلي، تحت الحجاب)"
+],
+"gonadal_v": [
+"الوريد المنوي (الأيسر يصب في الوريد الكلوي) ¦ Testicular vein (gonadal vein; the left one drains into the renal vein)",
+"الوريد المنوي (الأيسر يصب في الوريد الكلوي)"
+],
+"lumbar_v": [
+"الأوردة القطنية (إلى الأجوف السفلي) ¦ Lumbar veins (into the IVC)",
+"الأوردة القطنية (إلى الأجوف السفلي)"
+],
+"portal_v": [
+"الوريد البابي الكبدي (كل دم الأمعاء إلى الكبد) ¦ Hepatic portal vein (all the gut’s blood, into the liver)",
+"الوريد البابي الكبدي (كل دم الأمعاء إلى الكبد)"
+],
+"smv": [
+"الوريد المساريقي العلوي (الأمعاء الدقيقة والقولون الأيمن) ¦ Superior mesenteric vein (small bowel and right colon)",
+"الوريد المساريقي العلوي (الأمعاء الدقيقة والقولون الأيمن)"
+],
+"splenic_v": [
+"الوريد الطحالي (خلف البنكرياس، يلتحم مع المساريقي لتكوين البابي) ¦ Splenic vein (behind the pancreas, joins the SMV to form the portal vein)",
+"الوريد الطحالي (خلف البنكرياس، يلتحم مع المساريقي لتكوين البابي)"
+],
+"imv": [
+"الوريد المساريقي السفلي (القولون الأيسر، إلى الطحالي) ¦ Inferior mesenteric vein (left colon, into the splenic vein)",
+"الوريد المساريقي السفلي (القولون الأيسر، إلى الطحالي)"
+],
+"portal_tribs": [
+"فروع الجهاز البابي (القولونية والسينية والمعدية الثربية) ¦ Tributaries of the portal system (colic, sigmoid and gastro-omental veins)",
+"فروع الجهاز البابي (القولونية والسينية والمعدية الثربية)"
+],
+"common_iliac_a": [
+"الشريان الحرقفي المشترك (فرعا الأبهر النهائيان) ¦ Common iliac artery (the aorta’s two end branches)",
+"الشريان الحرقفي المشترك (فرعا الأبهر النهائيان)"
+],
+"external_iliac_a": [
+"الشريان الحرقفي الخارجي (على حافة الحوض؛ يصبح الفخذي) ¦ External iliac artery (along the pelvic brim; becomes the femoral)",
+"الشريان الحرقفي الخارجي (على حافة الحوض؛ يصبح الفخذي)"
+],
+"int_iliac_trunk": [
+"الشريان الحرقفي الداخلي (إلى الحوض؛ قسمان أمامي وخلفي) ¦ Internal iliac artery (into the pelvis; anterior and posterior divisions)",
+"الشريان الحرقفي الداخلي (إلى الحوض؛ قسمان أمامي وخلفي)"
+],
+"sup_gluteal_a": [
+"الشريان الألوي العلوي (عبر الثقبة الوركية الكبرى إلى المؤخرة) ¦ Superior gluteal artery (out through the greater sciatic notch to the buttock)",
+"الشريان الألوي العلوي (عبر الثقبة الوركية الكبرى إلى المؤخرة)"
+],
+"inf_gluteal_a": [
+"الشريان الألوي السفلي (أسفل المؤخرة) ¦ Inferior gluteal artery (lower buttock)",
+"الشريان الألوي السفلي (أسفل المؤخرة)"
+],
+"obturator_a": [
+"الشريان السدادي (عبر قناة السداد إلى الفخذ الداخلي) ¦ Obturator artery (through the obturator canal to the inner thigh)",
+"الشريان السدادي (عبر قناة السداد إلى الفخذ الداخلي)"
+],
+"int_pudendal_a": [
+"الشريان الفرجي الداخلي (العجان والأعضاء التناسلية) ¦ Internal pudendal artery (the perineum and genitals)",
+"الشريان الفرجي الداخلي (العجان والأعضاء التناسلية)"
+],
+"iliolumbar_a": [
+"الشريان الحرقفي القطني (عائدًا إلى الحفرة الحرقفية وأسفل الظهر) ¦ Iliolumbar artery (back up to the iliac fossa and lower back)",
+"الشريان الحرقفي القطني (عائدًا إلى الحفرة الحرقفية وأسفل الظهر)"
+],
+"penile_a": [
+"شرايين القضيب (الظهري والعميق) ¦ Arteries of the penis (dorsal and deep)",
+"شرايين القضيب (الظهري والعميق)"
+],
+"inf_epigastric_a": [
+"الشريان الشرسوفي السفلي (صاعدًا خلف المستقيم؛ علامة الفتق) ¦ Inferior epigastric artery (up behind the rectus; the hernia landmark)",
+"الشريان الشرسوفي السفلي (صاعدًا خلف المستقيم؛ علامة الفتق)"
+],
+"median_sacral": [
+"الشريان العجزي المتوسط (ذيل الأبهر، نزولًا في العجز) ¦ Median sacral artery (the aorta’s tail, down the sacrum)",
+"الشريان العجزي المتوسط (ذيل الأبهر، نزولًا في العجز)"
+],
+"common_iliac_v": [
+"الوريد الحرقفي المشترك (يلتقيان عند L5 لتكوين الأجوف السفلي) ¦ Common iliac vein (the two join at L5 to form the IVC)",
+"الوريد الحرقفي المشترك (يلتقيان عند L5 لتكوين الأجوف السفلي)"
+],
+"external_iliac_v": [
+"الوريد الحرقفي الخارجي (الوريد الفخذي ممتدًا في الحوض) ¦ External iliac vein (the femoral vein, continued into the pelvis)",
+"الوريد الحرقفي الخارجي (الوريد الفخذي ممتدًا في الحوض)"
+],
+"int_iliac_v_trunk": [
+"الوريد الحرقفي الداخلي (يصرّف الحوض) ¦ Internal iliac vein (drains the pelvis)",
+"الوريد الحرقفي الداخلي (يصرّف الحوض)"
+],
+"gluteal_v": [
+"الأوردة الألوية (المؤخرة) ¦ Gluteal veins (the buttock)",
+"الأوردة الألوية (المؤخرة)"
+],
+"int_pudendal_v": [
+"الوريد الفرجي الداخلي (العجان) ¦ Internal pudendal vein (the perineum)",
+"الوريد الفرجي الداخلي (العجان)"
+],
+"lateral_sacral_v": [
+"الأوردة العجزية الوحشية (مقدمة العجز) ¦ Lateral sacral veins (front of the sacrum)",
+"الأوردة العجزية الوحشية (مقدمة العجز)"
+],
+"iliolumbar_v": [
+"الوريد الحرقفي القطني ¦ Iliolumbar vein",
+"الوريد الحرقفي القطني"
+],
+"penile_v": [
+"الأوردة الظهرية للقضيب (العميقة والسطحية) ¦ Dorsal veins of the penis (deep and superficial)",
+"الأوردة الظهرية للقضيب (العميقة والسطحية)"
+],
+"inf_epigastric_v": [
+"الوريد الشرسوفي السفلي ¦ Inferior epigastric vein",
+"الوريد الشرسوفي السفلي"
+],
+"axillary_trunk": [
+"الشريان الإبطي (تحت الترقوة بعد الضلع الأول، عبر الإبط) ¦ Axillary artery (the subclavian renamed at the first rib, through the armpit)",
+"الشريان الإبطي (تحت الترقوة بعد الضلع الأول، عبر الإبط)"
+],
+"thoracoacromial": [
+"الشريان الصدري الأخرمي (جذع قصير إلى عضلات الصدر والكتف) ¦ Thoraco-acromial artery (short stem to the chest and shoulder muscles)",
+"الشريان الصدري الأخرمي (جذع قصير إلى عضلات الصدر والكتف)"
+],
+"lateral_thoracic_a": [
+"الشريان الصدري الوحشي (نزولًا على جانب الصدر؛ الثدي) ¦ Lateral thoracic artery (down the side of the chest; the breast)",
+"الشريان الصدري الوحشي (نزولًا على جانب الصدر؛ الثدي)"
+],
+"subscapular_a": [
+"الشريان تحت الكتفية (مع فروعه المنعطفة الكتفية والظهرية الصدرية) ¦ Subscapular artery (with its circumflex scapular and thoracodorsal branches)",
+"الشريان تحت الكتفية (مع فروعه المنعطفة الكتفية والظهرية الصدرية)"
+],
+"circumflex_humeral": [
+"الشرايين المنعطفة العضدية (حول عنق العضد) ¦ Circumflex humeral arteries (round the neck of the humerus)",
+"الشرايين المنعطفة العضدية (حول عنق العضد)"
+],
+"suprascapular_a": [
+"الشريان فوق الكتفية (عبر ثلمة الكتف إلى عضلات لوح الكتف) ¦ Suprascapular artery (over the scapular notch to the shoulder blade muscles)",
+"الشريان فوق الكتفية (عبر ثلمة الكتف إلى عضلات لوح الكتف)"
+],
+"brachial_trunk": [
+"الشريان العضدي (الذراع الداخلي، يُجسّ عند ثنية المرفق) ¦ Brachial artery (inner upper arm, felt at the elbow crease)",
+"الشريان العضدي (الذراع الداخلي، يُجسّ عند ثنية المرفق)"
+],
+"deep_brachial": [
+"الشريان العضدي العميق (يلتف خلفيًا مع العصب الكعبري) ¦ Deep brachial artery (profunda brachii; spirals round the back with the radial nerve)",
+"الشريان العضدي العميق (يلتف خلفيًا مع العصب الكعبري)"
+],
+"collateral_a": [
+"الشرايين الجانبية للمرفق (الشبكة حول المفصل) ¦ Collateral arteries of the elbow (the network round the joint)",
+"الشرايين الجانبية للمرفق (الشبكة حول المفصل)"
+],
+"cephalic_v": [
+"الوريد الرأسي (الذراع الخارجي، صاعدًا إلى الكتف) ¦ Cephalic vein (outer arm, up the groove to the shoulder)",
+"الوريد الرأسي (الذراع الخارجي، صاعدًا إلى الكتف)"
+],
+"basilic_v": [
+"الوريد القاعدي (الذراع الداخلي؛ يصبح الإبطي) ¦ Basilic vein (inner arm; becomes the axillary vein)",
+"الوريد القاعدي (الذراع الداخلي؛ يصبح الإبطي)"
+],
+"median_cubital": [
+"الوريد المتوسط المرفقي (وريد سحب الدم عند المرفق) ¦ Median cubital vein (the blood-test vein at the elbow)",
+"الوريد المتوسط المرفقي (وريد سحب الدم عند المرفق)"
+],
+"axillary_v": [
+"الوريد الإبطي (الإبط؛ يصبح تحت الترقوة) ¦ Axillary vein (the armpit; becomes the subclavian)",
+"الوريد الإبطي (الإبط؛ يصبح تحت الترقوة)"
+],
+"brachial_v": [
+"الأوردة العضدية (مزدوجة على جانبي الشريان) ¦ Brachial veins (paired, either side of the artery)",
+"الأوردة العضدية (مزدوجة على جانبي الشريان)"
+],
+"circumflex_humeral_v": [
+"الأوردة المنعطفة العضدية ¦ Circumflex humeral veins",
+"الأوردة المنعطفة العضدية"
+],
+"subscapular_v": [
+"الوريد تحت الكتفية (مع المنعطف الكتفي والصدري الظهري) ¦ Subscapular vein (with circumflex scapular and thoracodorsal)",
+"الوريد تحت الكتفية (مع المنعطف الكتفي والصدري الظهري)"
+],
+"lateral_thoracic_v": [
+"الوريد الصدري الوحشي ¦ Lateral thoracic vein",
+"الوريد الصدري الوحشي"
+],
+"suprascapular_v": [
+"الوريد فوق الكتفية (فوق لوح الكتف) ¦ Suprascapular vein (over the shoulder blade)",
+"الوريد فوق الكتفية (فوق لوح الكتف)"
+],
+"radial_trunk": [
+"الشريان الكعبري (جانب الإبهام من الساعد؛ يُجسّ عند الرسغ) ¦ Radial artery (thumb side of the forearm; felt at the wrist)",
+"الشريان الكعبري (جانب الإبهام من الساعد؛ يُجسّ عند الرسغ)"
+],
+"palmar_carpal_r": [
+"الفرع الراحي الرسغي للشريان الكعبري ¦ Palmar carpal branch of the radial artery",
+"الفرع الراحي الرسغي للشريان الكعبري"
+],
+"dorsal_carpal_arch": [
+"القوس الرسغي الظهري (شبكة على ظهر الرسغ) ¦ Dorsal carpal arch (network on the back of the wrist)",
+"القوس الرسغي الظهري (شبكة على ظهر الرسغ)"
+],
+"deep_palmar_arch": [
+"القوس الراحي العميق (أساسًا من الكعبري، تحت الأوتار) ¦ Deep palmar arch (mainly from the radial artery, under the tendons)",
+"القوس الراحي العميق (أساسًا من الكعبري، تحت الأوتار)"
+],
+"ulnar_trunk": [
+"الشريان الزندي (جانب الخنصر من الساعد) ¦ Ulnar artery (little-finger side of the forearm)",
+"الشريان الزندي (جانب الخنصر من الساعد)"
+],
+"ulnar_recurrent": [
+"الشرايين الزندية الراجعة (عائدة إلى المرفق) ¦ Ulnar recurrent arteries (back up to the elbow)",
+"الشرايين الزندية الراجعة (عائدة إلى المرفق)"
+],
+"common_interosseous": [
+"الشريان بين العظمي المشترك (قصير، من الزندي) ¦ Common interosseous artery (short, from the ulnar)",
+"الشريان بين العظمي المشترك (قصير، من الزندي)"
+],
+"post_interosseous": [
+"الشريان بين العظمي الخلفي (ظهر الساعد) ¦ Posterior interosseous artery (back of the forearm)",
+"الشريان بين العظمي الخلفي (ظهر الساعد)"
+],
+"dorsal_carpal_u": [
+"الفرع الرسغي الظهري للشريان الزندي ¦ Dorsal carpal branch of the ulnar artery",
+"الفرع الرسغي الظهري للشريان الزندي"
+],
+"superficial_palmar_arch": [
+"القوس الراحي السطحي (أساسًا من الزندي، تحت الراحة) ¦ Superficial palmar arch (mainly from the ulnar artery, just under the palm)",
+"القوس الراحي السطحي (أساسًا من الزندي، تحت الراحة)"
+],
+"digital_a_hand": [
+"الشرايين الرقمية لليد (على جانبي كل إصبع) ¦ Digital arteries of the hand (along each side of each finger)",
+"الشرايين الرقمية لليد (على جانبي كل إصبع)"
+],
+"forearm_deep_v": [
+"الأوردة الكعبرية والزندية (عميقة، مزدوجة مع الشرايين) ¦ Radial and ulnar veins (deep, paired, with the arteries)",
+"الأوردة الكعبرية والزندية (عميقة، مزدوجة مع الشرايين)"
+],
+"median_antebrachial_v": [
+"الوريد المتوسط الساعدي (وسط مقدمة الساعد) ¦ Median antebrachial vein (middle of the front of the forearm)",
+"الوريد المتوسط الساعدي (وسط مقدمة الساعد)"
+],
+"dorsal_venous_network": [
+"الشبكة الوريدية الظهرية لليد (بداية الرأسي والقاعدي) ¦ Dorsal venous network of the hand (where the cephalic and basilic veins begin)",
+"الشبكة الوريدية الظهرية لليد (بداية الرأسي والقاعدي)"
+],
+"palmar_venous": [
+"الأقواس الوريدية الراحية (مع الأقواس الشريانية) ¦ Palmar venous arches (with the arterial arches)",
+"الأقواس الوريدية الراحية (مع الأقواس الشريانية)"
+],
+"femoral_trunk": [
+"الشريان الفخذي (الحرقفي الخارجي بعد الرباط الأربي) ¦ Femoral artery (the external iliac renamed under the inguinal ligament)",
+"الشريان الفخذي (الحرقفي الخارجي بعد الرباط الأربي)"
+],
+"deep_femoral": [
+"الشريان الفخذي العميق (معظم عضلات الفخذ) ¦ Deep femoral artery (profunda femoris; most of the thigh muscles)",
+"الشريان الفخذي العميق (معظم عضلات الفخذ)"
+],
+"circumflex_femoral": [
+"الشرايين المنعطفة الفخذية (حول عنق الفخذ؛ الإنسي يغذي رأس الفخذ) ¦ Circumflex femoral arteries (round the neck of the femur; the medial one feeds the femoral head)",
+"الشرايين المنعطفة الفخذية (حول عنق الفخذ؛ الإنسي يغذي رأس الفخذ)"
+],
+"perforating_a": [
+"الشرايين الثاقبة (عبر الضامة الكبرى إلى المأبضيات) ¦ Perforating arteries (through the adductor magnus to the hamstrings)",
+"الشرايين الثاقبة (عبر الضامة الكبرى إلى المأبضيات)"
+],
+"superficial_femoral_br": [
+"الفروع السطحية للشريان الفخذي (الشرسوفي والفرجي الخارجي) ¦ Superficial branches of the femoral artery (epigastric and external pudendal)",
+"الفروع السطحية للشريان الفخذي (الشرسوفي والفرجي الخارجي)"
+],
+"femoral_v": [
+"الوريد الفخذي (داخل الشريان الفخذي عند الأربية) ¦ Femoral vein (inside the femoral artery at the groin)",
+"الوريد الفخذي (داخل الشريان الفخذي عند الأربية)"
+],
+"deep_femoral_v": [
+"الوريد الفخذي العميق ¦ Deep femoral vein (profunda femoris vein)",
+"الوريد الفخذي العميق"
+],
+"great_saphenous": [
+"الوريد الصافن الكبير (الساق الداخلية من الكاحل إلى الأربية؛ أطول وريد، يُستخدم للترقيع) ¦ Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)",
+"الوريد الصافن الكبير (الساق الداخلية من الكاحل إلى الأربية؛ أطول وريد، يُستخدم للترقيع)"
+],
+"circumflex_femoral_v": [
+"الأوردة المنعطفة الفخذية ¦ Circumflex femoral veins",
+"الأوردة المنعطفة الفخذية"
+],
+"external_pudendal_v": [
+"الأوردة الفرجية الخارجية (إلى الصافن الكبير) ¦ External pudendal veins (into the great saphenous)",
+"الأوردة الفرجية الخارجية (إلى الصافن الكبير)"
+],
+"superficial_epigastric_v": [
+"الوريد الشرسوفي السطحي (جلد أسفل البطن، إلى الصافن الكبير) ¦ Superficial epigastric vein (lower belly skin, into the great saphenous)",
+"الوريد الشرسوفي السطحي (جلد أسفل البطن، إلى الصافن الكبير)"
+],
+"perforating_v": [
+"الأوردة الثاقبة (تربط الأوردة السطحية بالعميقة) ¦ Perforating veins (link the superficial veins to the deep ones)",
+"الأوردة الثاقبة (تربط الأوردة السطحية بالعميقة)"
+],
+"popliteal_a": [
+"الشريان المأبضي (خلف الركبة؛ أعمق شيء في الحفرة) ¦ Popliteal artery (behind the knee; deepest thing in the fossa)",
+"الشريان المأبضي (خلف الركبة؛ أعمق شيء في الحفرة)"
+],
+"genicular_a": [
+"الشرايين الركبية (الشبكة حول الركبة) ¦ Genicular arteries (the network round the knee)",
+"الشرايين الركبية (الشبكة حول الركبة)"
+],
+"anterior_tibial": [
+"الشريان الظنبوبي الأمامي (عبر الغشاء بين العظمي، نزولًا في مقدمة الساق) ¦ Anterior tibial artery (through the interosseous membrane, down the front of the shin)",
+"الشريان الظنبوبي الأمامي (عبر الغشاء بين العظمي، نزولًا في مقدمة الساق)"
+],
+"post_tibial_trunk": [
+"الشريان الظنبوبي الخلفي (خلف السمانة، خلف الكاحل الإنسي) ¦ Posterior tibial artery (down the back of the calf, behind the inner ankle bone)",
+"الشريان الظنبوبي الخلفي (خلف السمانة، خلف الكاحل الإنسي)"
+],
+"calcaneal_pt": [
+"الفروع العقبية للشريان الظنبوبي الخلفي (الكعب) ¦ Calcaneal branches of the posterior tibial artery (the heel)",
+"الفروع العقبية للشريان الظنبوبي الخلفي (الكعب)"
+],
+"fibular_a": [
+"الشريان الشظوي (نزولًا في السمانة الخارجية بجانب الشظية) ¦ Fibular artery (peroneal; down the outer calf beside the fibula)",
+"الشريان الشظوي (نزولًا في السمانة الخارجية بجانب الشظية)"
+],
+"dp_trunk": [
+"شريان ظهر القدم (امتداد الظنبوبي الأمامي فوق ظهر القدم) ¦ Dorsalis pedis artery (the anterior tibial continued over the top of the foot)",
+"شريان ظهر القدم (امتداد الظنبوبي الأمامي فوق ظهر القدم)"
+],
+"lateral_tarsal": [
+"الشريان الرسغي الوحشي (عبر ظهر القدم) ¦ Lateral tarsal artery (across the top of the foot)",
+"الشريان الرسغي الوحشي (عبر ظهر القدم)"
+],
+"arcuate_a": [
+"الشريان المقوس وشرايين المشط الظهرية (ظهر القدم إلى الأصابع) ¦ Arcuate artery and dorsal metatarsal arteries (top of the foot to the toes)",
+"الشريان المقوس وشرايين المشط الظهرية (ظهر القدم إلى الأصابع)"
+],
+"deep_plantar_a": [
+"الشريان الأخمصي العميق (يغوص بين أول مشطين لإكمال القوس الأخمصي) ¦ Deep plantar artery (dives between the first two metatarsals to complete the plantar arch)",
+"الشريان الأخمصي العميق (يغوص بين أول مشطين لإكمال القوس الأخمصي)"
+],
+"medial_plantar_a": [
+"الشريان الأخمصي الإنسي (باطن القدم الداخلي) ¦ Medial plantar artery (inner sole)",
+"الشريان الأخمصي الإنسي (باطن القدم الداخلي)"
+],
+"lateral_plantar_a": [
+"الشريان الأخمصي الوحشي (باطن القدم الخارجي ثم يعبر كقوس أخمصي) ¦ Lateral plantar artery (outer sole, then curving across as the plantar arch)",
+"الشريان الأخمصي الوحشي (باطن القدم الخارجي ثم يعبر كقوس أخمصي)"
+],
+"plantar_arch": [
+"القوس الأخمصي والشرايين الرقمية (عميقًا في الباطن إلى الأصابع) ¦ Plantar arch and digital arteries (deep in the sole, out to the toes)",
+"القوس الأخمصي والشرايين الرقمية (عميقًا في الباطن إلى الأصابع)"
+],
+"popliteal_v": [
+"الوريد المأبضي (خلف الركبة، بين الشريان والعصب) ¦ Popliteal vein (behind the knee, between the artery and the nerve)",
+"الوريد المأبضي (خلف الركبة، بين الشريان والعصب)"
+],
+"small_saphenous": [
+"الوريد الصافن الصغير (صاعدًا خلف السمانة إلى المأبضي) ¦ Small saphenous vein (up the back of the calf into the popliteal vein)",
+"الوريد الصافن الصغير (صاعدًا خلف السمانة إلى المأبضي)"
+],
+"deep_leg_v": [
+"الأوردة العميقة للساق (الظنبوبية والشظوية مع الشرايين؛ حيث تبدأ الخثارات) ¦ Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)",
+"الأوردة العميقة للساق (الظنبوبية والشظوية مع الشرايين؛ حيث تبدأ الخثارات)"
+],
+"genicular_v": [
+"الأوردة الركبية (حول الركبة) ¦ Genicular veins (round the knee)",
+"الأوردة الركبية (حول الركبة)"
+],
+"dorsal_venous_arch": [
+"القوس الوريدي الظهري للقدم (بداية الصافن الكبير والصغير) ¦ Dorsal venous arch of the foot (where the great and small saphenous veins begin)",
+"القوس الوريدي الظهري للقدم (بداية الصافن الكبير والصغير)"
+],
+"plantar_v": [
+"الأوردة الأخمصية (مضخة الباطن، تُعصر مع كل خطوة) ¦ Plantar veins (the sole’s pump, squeezed with each step)",
+"الأوردة الأخمصية (مضخة الباطن، تُعصر مع كل خطوة)"
+]
+},
+"groups": {
+"ra": [
+"الأذين الأيمن (يستقبل الدم الأزرق من الجسم) ¦ Right atrium (receives blue blood from the body)",
+"الأذين الأيمن (يستقبل الدم الأزرق من الجسم)"
+],
+"rv": [
+"البطين الأيمن (يدفع الدم إلى الرئتين) ¦ Right ventricle (pumps to the lungs)",
+"البطين الأيمن (يدفع الدم إلى الرئتين)"
+],
+"la": [
+"الأذين الأيسر (يستقبل الدم الأحمر من الرئتين) ¦ Left atrium (receives red blood from the lungs)",
+"الأذين الأيسر (يستقبل الدم الأحمر من الرئتين)"
+],
+"lv": [
+"البطين الأيسر (يدفع الدم إلى الجسم كله؛ أسمك جدار) ¦ Left ventricle (pumps to the whole body; the thickest wall)",
+"البطين الأيسر (يدفع الدم إلى الجسم كله؛ أسمك جدار)"
+],
+"papillary": [
+"العضلة الحلمية الأمامية للبطين الأيمن ¦ Papillary muscles (hold the valve flaps shut by their cords)",
+"العضلة الحلمية الأمامية للبطين الأيمن"
+],
+"aortic_valve": [
+"الشرفة الإكليلية اليسرى للصمام الأبهري ¦ Aortic valve (three leaflets, left ventricle to aorta)",
+"الشرفة الإكليلية اليسرى للصمام الأبهري"
+],
+"pulmonary_valve": [
+"الشرفة الأمامية للصمام الرئوي ¦ Pulmonary valve (three leaflets, right ventricle to pulmonary trunk)",
+"الشرفة الأمامية للصمام الرئوي"
+],
+"tricuspid": [
+"الشرفة الحاجزية للصمام ثلاثي الشرف ¦ Tricuspid valve (right atrioventricular valve)",
+"الشرفة الحاجزية للصمام ثلاثي الشرف"
+],
+"mitral": [
+"الشرفة الخلفية للصمام التاجي ¦ Mitral valve (left atrioventricular valve, bicuspid)",
+"الشرفة الخلفية للصمام التاجي"
+],
+"lca": [
+"الشريان الإكليلي الأيسر (الجذع الأيسر) ¦ Left coronary artery (most of the left ventricle)",
+"الشريان الإكليلي الأيسر (الجذع الأيسر)"
+],
+"rca": [
+"الشريان الإكليلي الأيمن (الجانب الأيمن والسفلي؛ ناظم القلوية) ¦ Right coronary artery (right side and underside; the heart’s pacemaker)",
+"الشريان الإكليلي الأيمن (الجانب الأيمن والسفلي؛ ناظم القلوية)"
+],
+"coronary_sinus": [
+"الجيب الإكليلي (يجمع الدم الوريدي للقلب إلى الأذين الأيمن) ¦ Coronary sinus (collects the heart’s own venous blood into the right atrium)",
+"الجيب الإكليلي (يجمع الدم الوريدي للقلب إلى الأذين الأيمن)"
+],
+"cardiac_veins": [
+"الوريد القلبي الكبير (يسير مع الشريان الأمامي بين البطينين) ¦ Cardiac veins (great, middle and inferior)",
+"الوريد القلبي الكبير (يسير مع الشريان الأمامي بين البطينين)"
+],
+"asc_aorta": [
+"الأبهر الصاعد (أوله؛ يخرج منه الشريانان الإكليليان) ¦ Ascending aorta (first part; gives off the coronary arteries)",
+"الأبهر الصاعد (أوله؛ يخرج منه الشريانان الإكليليان)"
+],
+"aortic_arch": [
+"قوس الأبهر (يخرج منه الفروع الثلاثة إلى الرأس والذراعين) ¦ Aortic arch (gives off the three branches to the head and arms)",
+"قوس الأبهر (يخرج منه الفروع الثلاثة إلى الرأس والذراعين)"
+],
+"pulmonary_trunk": [
+"الجذع الرئوي (الدم الأزرق من البطين الأيمن؛ ينقسم يمينًا ويسارًا) ¦ Pulmonary trunk (blue blood from the right ventricle; splits left and right)",
+"الجذع الرئوي (الدم الأزرق من البطين الأيمن؛ ينقسم يمينًا ويسارًا)"
+],
+"pulmonary_arteries": [
+"الشريان الرئوي (واحد لكل رئة) ¦ Pulmonary arteries (blue blood to the lungs)",
+"الشريان الرئوي (واحد لكل رئة)"
+],
+"pulmonary_veins": [
+"الوريد الرئوي العلوي ¦ Pulmonary veins (four, red blood back to the left atrium)",
+"الوريد الرئوي العلوي"
+],
+"svc": [
+"الوريد الأجوف العلوي (يعيد الدم من الرأس والذراعين) ¦ Superior vena cava (returns blood from the head and arms)",
+"الوريد الأجوف العلوي (يعيد الدم من الرأس والذراعين)"
+],
+"ivc": [
+"الوريد الأجوف السفلي (يعيد الدم من أسفل الحجاب) ¦ Inferior vena cava (returns blood from below the diaphragm)",
+"الوريد الأجوف السفلي (يعيد الدم من أسفل الحجاب)"
+],
+"common_carotid": [
+"الشريان السباتي المشترك (نبض الرقبة) ¦ Common carotid artery (the pulse in the neck)",
+"الشريان السباتي المشترك (نبض الرقبة)"
+],
+"ext_carotid": [
+"الشريان السباتي الخارجي (الوجه وفروة الرأس والفك) ¦ External carotid artery (face, scalp, jaw)",
+"الشريان السباتي الخارجي (الوجه وفروة الرأس والفك)"
+],
+"int_carotid": [
+"الشريان السباتي الداخلي (إلى الدماغ والعين؛ بلا فروع في الرقبة) ¦ Internal carotid artery (to the brain and eye; no branches in the neck)",
+"الشريان السباتي الداخلي (إلى الدماغ والعين؛ بلا فروع في الرقبة)"
+],
+"vertebral_a": [
+"الشريان الفقري (يصعد عبر ثقوب فقرات الرقبة إلى الدماغ) ¦ Vertebral artery (up through holes in the neck vertebrae to the brain)",
+"الشريان الفقري (يصعد عبر ثقوب فقرات الرقبة إلى الدماغ)"
+],
+"asc_pharyngeal": [
+"الشريان البلعومي الصاعد (الحلق؛ أنحف فروع السباتي) ¦ Ascending pharyngeal artery (throat; the thinnest carotid branch)",
+"الشريان البلعومي الصاعد (الحلق؛ أنحف فروع السباتي)"
+],
+"thyrocervical": [
+"الجذع الدرقي الرقبي (جذع قصير من تحت الترقوة) ¦ Thyrocervical trunk and its branches",
+"الجذع الدرقي الرقبي (جذع قصير من تحت الترقوة)"
+],
+"costocervical": [
+"الجذع الضلعي الرقبي (عضلات الرقبة العميقة وأول مسافتين ضلعيتين) ¦ Costocervical trunk (deep neck muscles and the top two rib spaces)",
+"الجذع الضلعي الرقبي (عضلات الرقبة العميقة وأول مسافتين ضلعيتين)"
+],
+"int_jugular": [
+"الوريد الوداجي الداخلي (المصرف الرئيسي للدماغ، بجانب السباتي) ¦ Internal jugular vein (the brain’s main drain, beside the carotid)",
+"الوريد الوداجي الداخلي (المصرف الرئيسي للدماغ، بجانب السباتي)"
+],
+"ext_jugular": [
+"الوريد الوداجي الخارجي (الظاهر على جانب الرقبة) ¦ External jugular vein (the one you can see on the side of the neck)",
+"الوريد الوداجي الخارجي (الظاهر على جانب الرقبة)"
+],
+"ant_jugular": [
+"الوريد الوداجي الأمامي (مقدمة الرقبة) ¦ Anterior jugular vein (front of the neck)",
+"الوريد الوداجي الأمامي (مقدمة الرقبة)"
+],
+"vertebral_v": [
+"الوريد الفقري (مع الشريان الفقري) ¦ Vertebral vein (with the vertebral artery)",
+"الوريد الفقري (مع الشريان الفقري)"
+],
+"sup_thyroid_v": [
+"الوريد الدرقي العلوي ¦ Superior thyroid vein",
+"الوريد الدرقي العلوي"
+],
+"lingual_v": [
+"الوريد اللساني (اللسان) ¦ Lingual vein (the tongue)",
+"الوريد اللساني (اللسان)"
+],
+"facial_a": [
+"الشريان الوجهي (يُجسّ على الفك أمام الماضغة) ¦ Facial artery (winds over the jaw to the corner of the eye)",
+"الشريان الوجهي (يُجسّ على الفك أمام الماضغة)"
+],
+"sup_temporal": [
+"الشريان الصدغي السطحي (فوق الصدغ؛ يُجسّ أمام الأذن) ¦ Superficial temporal artery (the pulse in front of the ear)",
+"الشريان الصدغي السطحي (فوق الصدغ؛ يُجسّ أمام الأذن)"
+],
+"occipital_a": [
+"الشريان القذالي (مؤخرة فروة الرأس) ¦ Occipital artery (back of the scalp)",
+"الشريان القذالي (مؤخرة فروة الرأس)"
+],
+"maxillary": [
+"الشريان الفكي (خلف مفصل الفك، إلى عمق الوجه) ¦ Maxillary artery (deep face: jaw, teeth, nose, palate)",
+"الشريان الفكي (خلف مفصل الفك، إلى عمق الوجه)"
+],
+"middle_meningeal": [
+"الشريان السحائي المتوسط (الأم الجافية؛ يتمزق في كسور الصدغ) ¦ Middle meningeal artery (the dura; torn in skull fractures at the temple)",
+"الشريان السحائي المتوسط (الأم الجافية؛ يتمزق في كسور الصدغ)"
+],
+"ophthalmic": [
+"الشريان العيني (أول فرع للسباتي الداخلي، إلى محجر العين) ¦ Ophthalmic artery (the eye and the forehead)",
+"الشريان العيني (أول فرع للسباتي الداخلي، إلى محجر العين)"
+],
+"facial_v": [
+"الوريد الوجهي (يتبع الشريان الوجهي، بلا صمامات) ¦ Facial vein (drains the face into the internal jugular)",
+"الوريد الوجهي (يتبع الشريان الوجهي، بلا صمامات)"
+],
+"retromandibular_v": [
+"الوريد خلف الفكي (خلف الفك، داخل الغدة النكفية) ¦ Retromandibular vein (behind the jaw, inside the parotid gland)",
+"الوريد خلف الفكي (خلف الفك، داخل الغدة النكفية)"
+],
+"stemporal_v": [
+"الأوردة الصدغية السطحية (الصدغ) ¦ Superficial temporal veins (the temple)",
+"الأوردة الصدغية السطحية (الصدغ)"
+],
+"maxillary_v": [
+"الأوردة الفكية (عمق الوجه) ¦ Maxillary veins (the deep face)",
+"الأوردة الفكية (عمق الوجه)"
+],
+"occipital_v": [
+"الوريد القذالي (مؤخرة فروة الرأس) ¦ Occipital vein (back of the scalp)",
+"الوريد القذالي (مؤخرة فروة الرأس)"
+],
+"post_auricular_v": [
+"الوريد الأذني الخلفي (خلف الأذن) ¦ Posterior auricular vein (behind the ear)",
+"الوريد الأذني الخلفي (خلف الأذن)"
+],
+"ophthalmic_v": [
+"الأوردة العينية (من المحجر إلى الجيب الكهفي) ¦ Ophthalmic veins (eye socket to the cavernous sinus)",
+"الأوردة العينية (من المحجر إلى الجيب الكهفي)"
+],
+"basilar": [
+"الشريان القاعدي (الفقريان الملتحمان، تحت الجسر) ¦ Basilar artery (the two vertebrals joined, running under the pons)",
+"الشريان القاعدي (الفقريان الملتحمان، تحت الجسر)"
+],
+"pontine_branches": [
+"الفروع الجسرية للشريان القاعدي (فروع صغيرة إلى الجسر) ¦ Pontine branches of the basilar artery (tiny twigs into the pons)",
+"الفروع الجسرية للشريان القاعدي (فروع صغيرة إلى الجسر)"
+],
+"aca": [
+"الشريان الدماغي الأمامي (أمامًا وأعلى بين نصفي الكرة) ¦ Anterior cerebral artery (inner side of the frontal lobe; legs)",
+"الشريان الدماغي الأمامي (أمامًا وأعلى بين نصفي الكرة)"
+],
+"acom": [
+"الشريان الموصل الأمامي (وصلة قصيرة بين الشريانين الأماميين؛ أشيع موضع للأم الدم) ¦ Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)",
+"الشريان الموصل الأمامي (وصلة قصيرة بين الشريانين الأماميين؛ أشيع موضع للأم الدم)"
+],
+"mca": [
+"الشريان الدماغي المتوسط، القطعة M1 (الجذع حتى الشق الجانبي) ¦ Middle cerebral artery (outer surface of the brain; the common stroke artery)",
+"الشريان الدماغي المتوسط، القطعة M1 (الجذع حتى الشق الجانبي)"
+],
+"pca": [
+"الشريان الدماغي الخلفي (حول الدماغ المتوسط إلى خلف الدماغ) ¦ Posterior cerebral artery (occipital lobe; vision)",
+"الشريان الدماغي الخلفي (حول الدماغ المتوسط إلى خلف الدماغ)"
+],
+"pcom": [
+"الشريان الموصل الخلفي (يربط السباتي بالقاعدي) ¦ Posterior communicating artery (links the carotid and basilar systems)",
+"الشريان الموصل الخلفي (يربط السباتي بالقاعدي)"
+],
+"cerebellar": [
+"الشريان المخيخي العلوي (أعلى المخيخ) ¦ Cerebellar arteries (superior, anterior inferior, posterior inferior)",
+"الشريان المخيخي العلوي (أعلى المخيخ)"
+],
+"ant_spinal": [
+"الشريان الشوكي الأمامي (نزولًا في مقدمة النخاع الشوكي) ¦ Anterior spinal artery (down the front of the spinal cord)",
+"الشريان الشوكي الأمامي (نزولًا في مقدمة النخاع الشوكي)"
+],
+"dural_sinuses": [
+"الجيب السهمي العلوي (على طول أعلى الجمجمة من الأمام إلى الخلف) ¦ Dural venous sinuses (the brain’s drainage channels)",
+"الجيب السهمي العلوي (على طول أعلى الجمجمة من الأمام إلى الخلف)"
+],
+"brachiocephalic_trunk": [
+"الجذع العضدي الرأسي (أول فرع للقوس؛ إلى الذراع اليمنى وجانب الرأس الأيمن) ¦ Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)",
+"الجذع العضدي الرأسي (أول فرع للقوس؛ إلى الذراع اليمنى وجانب الرأس الأيمن)"
+],
+"subclavian_a": [
+"الشريان تحت الترقوة (تحت الترقوة في طريقه إلى الذراع) ¦ Subclavian artery (under the collarbone, on its way to the arm)",
+"الشريان تحت الترقوة (تحت الترقوة في طريقه إلى الذراع)"
+],
+"thoracic_aorta": [
+"الأبهر الصدري (الأبهر النازل في الصدر، يسار العمود الفقري) ¦ Thoracic aorta (the descending aorta in the chest, left of the spine)",
+"الأبهر الصدري (الأبهر النازل في الصدر، يسار العمود الفقري)"
+],
+"post_intercostal_a": [
+"الشرايين الوربية الخلفية (من الأبهر، واحد تحت كل ضلع) ¦ Posterior intercostal arteries (from the aorta, one under each rib)",
+"الشرايين الوربية الخلفية (من الأبهر، واحد تحت كل ضلع)"
+],
+"sup_phrenic_a": [
+"الشرايين الحجابية العلوية (أعلى الحجاب) ¦ Superior phrenic arteries (top of the diaphragm)",
+"الشرايين الحجابية العلوية (أعلى الحجاب)"
+],
+"internal_thoracic": [
+"الشريان الصدري الداخلي (نزولًا داخل جدار الصدر بجانب القص) ¦ Internal thoracic artery (behind the breastbone; the bypass-graft artery)",
+"الشريان الصدري الداخلي (نزولًا داخل جدار الصدر بجانب القص)"
+],
+"brachiocephalic_v": [
+"الوريد العضدي الرأسي (الوداجي مع تحت الترقوة؛ يلتقيان لتكوين الأجوف العلوي) ¦ Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)",
+"الوريد العضدي الرأسي (الوداجي مع تحت الترقوة؛ يلتقيان لتكوين الأجوف العلوي)"
+],
+"subclavian_v": [
+"الوريد تحت الترقوة (دم الذراع، تحت الترقوة) ¦ Subclavian vein (the arm’s blood, under the collarbone)",
+"الوريد تحت الترقوة (دم الذراع، تحت الترقوة)"
+],
+"azygos": [
+"الوريد الفردي (يصعد يمين العمود الفقري إلى الأجوف العلوي) ¦ Azygos system (drains the chest wall into the superior vena cava)",
+"الوريد الفردي (يصعد يمين العمود الفقري إلى الأجوف العلوي)"
+],
+"int_thoracic_v": [
+"الأوردة الصدرية الداخلية (مع الشريان، إلى العضدي الرأسي) ¦ Internal thoracic veins (with the artery, into the brachiocephalic)",
+"الأوردة الصدرية الداخلية (مع الشريان، إلى العضدي الرأسي)"
+],
+"sup_phrenic_v": [
+"الوريد الحجابي العلوي الأيمن ¦ Right superior phrenic vein",
+"الوريد الحجابي العلوي الأيمن"
+],
+"abdominal_aorta": [
+"الأبهر البطني (من الحجاب إلى انقسامه عند L4) ¦ Abdominal aorta (from the diaphragm to its split at L4)",
+"الأبهر البطني (من الحجاب إلى انقسامه عند L4)"
+],
+"celiac": [
+"الجذع الزلاقي (قصير عريض؛ أول فرع غير مزدوج، عند T12) ¦ Coeliac trunk (stomach, liver, spleen, pancreas)",
+"الجذع الزلاقي (قصير عريض؛ أول فرع غير مزدوج، عند T12)"
+],
+"sma": [
+"الشريان المساريقي العلوي (عند L1، يتفرع في المساريقا) ¦ Superior mesenteric artery (small bowel and right colon)",
+"الشريان المساريقي العلوي (عند L1، يتفرع في المساريقا)"
+],
+"ima": [
+"الشريان المساريقي السفلي (عند L3، إلى القولون الأيسر) ¦ Inferior mesenteric artery (left colon and rectum)",
+"الشريان المساريقي السفلي (عند L3، إلى القولون الأيسر)"
+],
+"renal_a": [
+"الشريان الكلوي (الأيمن يمر خلف الأجوف السفلي) ¦ Renal artery (one per kidney; a fifth of the heart’s output each)",
+"الشريان الكلوي (الأيمن يمر خلف الأجوف السفلي)"
+],
+"gonadal_a": [
+"الشريان المنوي (الغونادي؛ طويل، من الأبهر مباشرة) ¦ Testicular artery (gonadal artery; long, from the aorta itself)",
+"الشريان المنوي (الغونادي؛ طويل، من الأبهر مباشرة)"
+],
+"inf_suprarenal": [
+"الشريان الكظري السفلي (الغدة الكظرية، من الشريان الكلوي) ¦ Inferior suprarenal artery (adrenal gland, from the renal artery)",
+"الشريان الكظري السفلي (الغدة الكظرية، من الشريان الكلوي)"
+],
+"inf_phrenic_a": [
+"الشريان الحجابي السفلي (أسفل الحجاب) ¦ Inferior phrenic artery (underside of the diaphragm)",
+"الشريان الحجابي السفلي (أسفل الحجاب)"
+],
+"lumbar_a": [
+"الشرايين القطنية (أربعة أزواج من خلف الأبهر) ¦ Lumbar arteries (four pairs off the back of the aorta)",
+"الشرايين القطنية (أربعة أزواج من خلف الأبهر)"
+],
+"renal_v": [
+"الوريد الكلوي (الأيسر طويل ويعبر تحت الشريان المساريقي العلوي) ¦ Renal vein (the left one is long and crosses under the SMA)",
+"الوريد الكلوي (الأيسر طويل ويعبر تحت الشريان المساريقي العلوي)"
+],
+"intrarenal_v": [
+"الأوردة داخل الكلية ¦ Intrarenal veins (inside the kidney)",
+"الأوردة داخل الكلية"
+],
+"hepatic_v": [
+"الأوردة الكبدية (من الكبد إلى الأجوف السفلي، تحت الحجاب) ¦ Hepatic veins (the liver into the IVC, just under the diaphragm)",
+"الأوردة الكبدية (من الكبد إلى الأجوف السفلي، تحت الحجاب)"
+],
+"gonadal_v": [
+"الوريد المنوي (الأيسر يصب في الوريد الكلوي) ¦ Testicular vein (gonadal vein; the left one drains into the renal vein)",
+"الوريد المنوي (الأيسر يصب في الوريد الكلوي)"
+],
+"lumbar_v": [
+"الأوردة القطنية (إلى الأجوف السفلي) ¦ Lumbar veins (into the IVC)",
+"الأوردة القطنية (إلى الأجوف السفلي)"
+],
+"portal": [
+"الوريد البابي الكبدي (كل دم الأمعاء إلى الكبد) ¦ Hepatic portal system (gut blood to the liver)",
+"الوريد البابي الكبدي (كل دم الأمعاء إلى الكبد)"
+],
+"common_iliac_a": [
+"الشريان الحرقفي المشترك (فرعا الأبهر النهائيان) ¦ Common iliac artery (the aorta’s two end branches)",
+"الشريان الحرقفي المشترك (فرعا الأبهر النهائيان)"
+],
+"external_iliac_a": [
+"الشريان الحرقفي الخارجي (على حافة الحوض؛ يصبح الفخذي) ¦ External iliac artery (along the pelvic brim; becomes the femoral)",
+"الشريان الحرقفي الخارجي (على حافة الحوض؛ يصبح الفخذي)"
+],
+"internal_iliac": [
+"الشريان الحرقفي الداخلي (إلى الحوض؛ قسمان أمامي وخلفي) ¦ Internal iliac artery (pelvic organs and buttock)",
+"الشريان الحرقفي الداخلي (إلى الحوض؛ قسمان أمامي وخلفي)"
+],
+"inf_epigastric_a": [
+"الشريان الشرسوفي السفلي (صاعدًا خلف المستقيم؛ علامة الفتق) ¦ Inferior epigastric artery (up behind the rectus; the hernia landmark)",
+"الشريان الشرسوفي السفلي (صاعدًا خلف المستقيم؛ علامة الفتق)"
+],
+"median_sacral": [
+"الشريان العجزي المتوسط (ذيل الأبهر، نزولًا في العجز) ¦ Median sacral artery (the aorta’s tail, down the sacrum)",
+"الشريان العجزي المتوسط (ذيل الأبهر، نزولًا في العجز)"
+],
+"common_iliac_v": [
+"الوريد الحرقفي المشترك (يلتقيان عند L5 لتكوين الأجوف السفلي) ¦ Common iliac vein (the two join at L5 to form the IVC)",
+"الوريد الحرقفي المشترك (يلتقيان عند L5 لتكوين الأجوف السفلي)"
+],
+"external_iliac_v": [
+"الوريد الحرقفي الخارجي (الوريد الفخذي ممتدًا في الحوض) ¦ External iliac vein (the femoral vein, continued into the pelvis)",
+"الوريد الحرقفي الخارجي (الوريد الفخذي ممتدًا في الحوض)"
+],
+"internal_iliac_v": [
+"الوريد الحرقفي الداخلي (يصرّف الحوض) ¦ Internal iliac vein (and its tributaries)",
+"الوريد الحرقفي الداخلي (يصرّف الحوض)"
+],
+"penile_v": [
+"الأوردة الظهرية للقضيب (العميقة والسطحية) ¦ Dorsal veins of the penis (deep and superficial)",
+"الأوردة الظهرية للقضيب (العميقة والسطحية)"
+],
+"inf_epigastric_v": [
+"الوريد الشرسوفي السفلي ¦ Inferior epigastric vein",
+"الوريد الشرسوفي السفلي"
+],
+"axillary": [
+"الشريان الإبطي (تحت الترقوة بعد الضلع الأول، عبر الإبط) ¦ Axillary artery (through the armpit)",
+"الشريان الإبطي (تحت الترقوة بعد الضلع الأول، عبر الإبط)"
+],
+"brachial": [
+"الشريان العضدي (الذراع الداخلي، يُجسّ عند ثنية المرفق) ¦ Brachial artery (the blood-pressure cuff artery)",
+"الشريان العضدي (الذراع الداخلي، يُجسّ عند ثنية المرفق)"
+],
+"cephalic_v": [
+"الوريد الرأسي (الذراع الخارجي، صاعدًا إلى الكتف) ¦ Cephalic vein (outer arm, up the groove to the shoulder)",
+"الوريد الرأسي (الذراع الخارجي، صاعدًا إلى الكتف)"
+],
+"basilic_v": [
+"الوريد القاعدي (الذراع الداخلي؛ يصبح الإبطي) ¦ Basilic vein (inner arm; becomes the axillary vein)",
+"الوريد القاعدي (الذراع الداخلي؛ يصبح الإبطي)"
+],
+"median_cubital": [
+"الوريد المتوسط المرفقي (وريد سحب الدم عند المرفق) ¦ Median cubital vein (the blood-test vein at the elbow)",
+"الوريد المتوسط المرفقي (وريد سحب الدم عند المرفق)"
+],
+"axillary_v": [
+"الوريد الإبطي (الإبط؛ يصبح تحت الترقوة) ¦ Axillary vein (the armpit; becomes the subclavian)",
+"الوريد الإبطي (الإبط؛ يصبح تحت الترقوة)"
+],
+"brachial_v": [
+"الأوردة العضدية (مزدوجة على جانبي الشريان) ¦ Brachial veins (paired, either side of the artery)",
+"الأوردة العضدية (مزدوجة على جانبي الشريان)"
+],
+"circumflex_humeral_v": [
+"الأوردة المنعطفة العضدية ¦ Circumflex humeral veins",
+"الأوردة المنعطفة العضدية"
+],
+"subscapular_v": [
+"الوريد تحت الكتفية (مع المنعطف الكتفي والصدري الظهري) ¦ Subscapular vein (with circumflex scapular and thoracodorsal)",
+"الوريد تحت الكتفية (مع المنعطف الكتفي والصدري الظهري)"
+],
+"lateral_thoracic_v": [
+"الوريد الصدري الوحشي ¦ Lateral thoracic vein",
+"الوريد الصدري الوحشي"
+],
+"suprascapular_v": [
+"الوريد فوق الكتفية (فوق لوح الكتف) ¦ Suprascapular vein (over the shoulder blade)",
+"الوريد فوق الكتفية (فوق لوح الكتف)"
+],
+"radial": [
+"الشريان الكعبري (جانب الإبهام من الساعد؛ يُجسّ عند الرسغ) ¦ Radial artery (the wrist pulse)",
+"الشريان الكعبري (جانب الإبهام من الساعد؛ يُجسّ عند الرسغ)"
+],
+"ulnar": [
+"الشريان الزندي (جانب الخنصر من الساعد) ¦ Ulnar artery (inner forearm; most of the palm)",
+"الشريان الزندي (جانب الخنصر من الساعد)"
+],
+"digital_a_hand": [
+"الشرايين الرقمية لليد (على جانبي كل إصبع) ¦ Digital arteries of the hand (along each side of each finger)",
+"الشرايين الرقمية لليد (على جانبي كل إصبع)"
+],
+"forearm_deep_v": [
+"الأوردة الكعبرية والزندية (عميقة، مزدوجة مع الشرايين) ¦ Radial and ulnar veins (deep, paired, with the arteries)",
+"الأوردة الكعبرية والزندية (عميقة، مزدوجة مع الشرايين)"
+],
+"median_antebrachial_v": [
+"الوريد المتوسط الساعدي (وسط مقدمة الساعد) ¦ Median antebrachial vein (middle of the front of the forearm)",
+"الوريد المتوسط الساعدي (وسط مقدمة الساعد)"
+],
+"dorsal_venous_network": [
+"الشبكة الوريدية الظهرية لليد (بداية الرأسي والقاعدي) ¦ Dorsal venous network of the hand (where the cephalic and basilic veins begin)",
+"الشبكة الوريدية الظهرية لليد (بداية الرأسي والقاعدي)"
+],
+"palmar_venous": [
+"الأقواس الوريدية الراحية (مع الأقواس الشريانية) ¦ Palmar venous arches (with the arterial arches)",
+"الأقواس الوريدية الراحية (مع الأقواس الشريانية)"
+],
+"femoral": [
+"الشريان الفخذي (الحرقفي الخارجي بعد الرباط الأربي) ¦ Femoral artery (the groin pulse)",
+"الشريان الفخذي (الحرقفي الخارجي بعد الرباط الأربي)"
+],
+"femoral_v": [
+"الوريد الفخذي (داخل الشريان الفخذي عند الأربية) ¦ Femoral vein (inside the femoral artery at the groin)",
+"الوريد الفخذي (داخل الشريان الفخذي عند الأربية)"
+],
+"deep_femoral_v": [
+"الوريد الفخذي العميق ¦ Deep femoral vein (profunda femoris vein)",
+"الوريد الفخذي العميق"
+],
+"great_saphenous": [
+"الوريد الصافن الكبير (الساق الداخلية من الكاحل إلى الأربية؛ أطول وريد، يُستخدم للترقيع) ¦ Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)",
+"الوريد الصافن الكبير (الساق الداخلية من الكاحل إلى الأربية؛ أطول وريد، يُستخدم للترقيع)"
+],
+"circumflex_femoral_v": [
+"الأوردة المنعطفة الفخذية ¦ Circumflex femoral veins",
+"الأوردة المنعطفة الفخذية"
+],
+"external_pudendal_v": [
+"الأوردة الفرجية الخارجية (إلى الصافن الكبير) ¦ External pudendal veins (into the great saphenous)",
+"الأوردة الفرجية الخارجية (إلى الصافن الكبير)"
+],
+"superficial_epigastric_v": [
+"الوريد الشرسوفي السطحي (جلد أسفل البطن، إلى الصافن الكبير) ¦ Superficial epigastric vein (lower belly skin, into the great saphenous)",
+"الوريد الشرسوفي السطحي (جلد أسفل البطن، إلى الصافن الكبير)"
+],
+"perforating_v": [
+"الأوردة الثاقبة (تربط الأوردة السطحية بالعميقة) ¦ Perforating veins (link the superficial veins to the deep ones)",
+"الأوردة الثاقبة (تربط الأوردة السطحية بالعميقة)"
+],
+"popliteal_a": [
+"الشريان المأبضي (خلف الركبة؛ أعمق شيء في الحفرة) ¦ Popliteal artery (behind the knee; deepest thing in the fossa)",
+"الشريان المأبضي (خلف الركبة؛ أعمق شيء في الحفرة)"
+],
+"genicular_a": [
+"الشرايين الركبية (الشبكة حول الركبة) ¦ Genicular arteries (the network round the knee)",
+"الشرايين الركبية (الشبكة حول الركبة)"
+],
+"anterior_tibial": [
+"الشريان الظنبوبي الأمامي (عبر الغشاء بين العظمي، نزولًا في مقدمة الساق) ¦ Anterior tibial artery (through the interosseous membrane, down the front of the shin)",
+"الشريان الظنبوبي الأمامي (عبر الغشاء بين العظمي، نزولًا في مقدمة الساق)"
+],
+"post_tibial": [
+"الشريان الظنبوبي الخلفي (خلف السمانة، خلف الكاحل الإنسي) ¦ Posterior tibial artery (behind the inner ankle)",
+"الشريان الظنبوبي الخلفي (خلف السمانة، خلف الكاحل الإنسي)"
+],
+"fibular_a": [
+"الشريان الشظوي (نزولًا في السمانة الخارجية بجانب الشظية) ¦ Fibular artery (peroneal; down the outer calf beside the fibula)",
+"الشريان الشظوي (نزولًا في السمانة الخارجية بجانب الشظية)"
+],
+"dorsalis_pedis": [
+"شريان ظهر القدم (امتداد الظنبوبي الأمامي فوق ظهر القدم) ¦ Dorsalis pedis artery (the pulse on top of the foot)",
+"شريان ظهر القدم (امتداد الظنبوبي الأمامي فوق ظهر القدم)"
+],
+"plantar": [
+"الشريان الأخمصي الإنسي (باطن القدم الداخلي) ¦ Plantar arteries (the sole: medial and lateral plantar, plantar arch)",
+"الشريان الأخمصي الإنسي (باطن القدم الداخلي)"
+],
+"popliteal_v": [
+"الوريد المأبضي (خلف الركبة، بين الشريان والعصب) ¦ Popliteal vein (behind the knee, between the artery and the nerve)",
+"الوريد المأبضي (خلف الركبة، بين الشريان والعصب)"
+],
+"small_saphenous": [
+"الوريد الصافن الصغير (صاعدًا خلف السمانة إلى المأبضي) ¦ Small saphenous vein (up the back of the calf into the popliteal vein)",
+"الوريد الصافن الصغير (صاعدًا خلف السمانة إلى المأبضي)"
+],
+"deep_leg_v": [
+"الأوردة العميقة للساق (الظنبوبية والشظوية مع الشرايين؛ حيث تبدأ الخثارات) ¦ Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)",
+"الأوردة العميقة للساق (الظنبوبية والشظوية مع الشرايين؛ حيث تبدأ الخثارات)"
+],
+"genicular_v": [
+"الأوردة الركبية (حول الركبة) ¦ Genicular veins (round the knee)",
+"الأوردة الركبية (حول الركبة)"
+],
+"dorsal_venous_arch": [
+"القوس الوريدي الظهري للقدم (بداية الصافن الكبير والصغير) ¦ Dorsal venous arch of the foot (where the great and small saphenous veins begin)",
+"القوس الوريدي الظهري للقدم (بداية الصافن الكبير والصغير)"
+],
+"plantar_v": [
+"الأوردة الأخمصية (مضخة الباطن، تُعصر مع كل خطوة) ¦ Plantar veins (the sole’s pump, squeezed with each step)",
+"الأوردة الأخمصية (مضخة الباطن، تُعصر مع كل خطوة)"
+]
+},
+"regions": {
+"heart": "القلب ¦ Heart",
+"head": "الرأس والرقبة ¦ Head & neck",
+"torso": "الجذع ¦ Torso",
+"arm": "الذراع ¦ Arm",
+"leg": "الساق ¦ Leg"
+},
+"subs": {
+"chambers": "الحجرات ¦ Chambers",
+"valves": "الصمامات ¦ Valves",
+"coronary": "الأوعية الإكليلية ¦ Coronary vessels",
+"great": "الأوعية الكبرى ¦ Great vessels",
+"neck": "الرقبة ¦ Neck",
+"face": "الوجه وفروة الرأس ¦ Face & scalp",
+"brain": "الدماغ ¦ Brain",
+"chest": "الصدر ¦ Chest",
+"abdomen": "البطن ¦ Abdomen",
+"pelvis": "الحوض ¦ Pelvis",
+"shoulder": "الكتف والذراع ¦ Shoulder & arm",
+"forearm": "الساعد واليد ¦ Forearm & hand",
+"thigh": "الورك والفخذ ¦ Hip & thigh",
+"lowerleg": "أسفل الساق والقدم ¦ Lower leg & foot"
+},
+"tips": {}
+}
