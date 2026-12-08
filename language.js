@@ -335,7 +335,7 @@
 			if (og) og.content = text;
 		};
 		if (code === 'en' || !translated(code)) return put(meta.getAttribute('data-en'));
-		metaFile = metaFile || w.fetch('/tools/meta.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+		metaFile = metaFile || w.fetch('tools/meta.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
 		metaFile.then(function (all) {
 			var own = all[config.tool] && all[config.tool][code];
 			if (own && api.code === code) put(own);
