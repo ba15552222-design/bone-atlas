@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en" data-atlas="nerve">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0f14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nerve Atlas">
+<meta property="og:description" content="Learn the nerves of the human body on a 3D model: the cranial nerves, the plexuses and every nerve of the limbs. Study, practice and timed tests, with what each nerve supplies. Free, by SampleSize_1.">
+<meta property="og:url" content="https://samplesize1.com/tools/nerve-atlas/">
+<meta property="og:image" content="https://samplesize1.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Nerve Atlas</title>
+<meta name="description" content="Learn the nerves of the human body on a 3D model: the cranial nerves, the plexuses and every nerve of the limbs. Study, practice and timed tests, with what each nerve supplies. Free, by SampleSize_1.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="shell.css">
+<link rel="stylesheet" href="bi.css">
+<link rel="stylesheet" href="atlas.css">
+<!-- Languages for the tools on this site (picking one, the menu, saving the choice) -->
+<script>try{if(!localStorage.getItem("ss1.site.lang"))localStorage.setItem("ss1.site.lang","ar")}catch(e){}</script>
+<script src="language.js"></script>
+<script src="bi.js" defer></script>
+<link rel="modulepreload" href="atlas.js">
+<link rel="modulepreload" href="three-bundle.js">
+<link rel="modulepreload" href="data.js">
+
+<!-- Visible text is English here and is replaced with the chosen language at start-up. data-i18n="key" sets the text,
+     data-i18n-title / -aria / -ph set the tooltip, aria-label and placeholder. The strings live in build/ui_text.py. -->
+<div id="stage"><canvas id="c" tabindex="0" aria-label="3D nerves. Drag to rotate, scroll or pinch to zoom, click a nerve to select it." data-i18n-aria="canvas_aria"></canvas></div>
+<svg id="leader" aria-hidden="true"><line id="leaderLine" x1="0" y1="0" x2="0" y2="0"></line><circle id="leaderDot" r="3.5" cx="0" cy="0"></circle></svg>
+<div class="callout" id="callout" hidden></div>
+
+<div class="ui">
+  <div class="brand">
+    <div class="lockup">
+      <!-- the SampleSize_1 logo (the [1] mark), drawn in this tool's blue; links back to the main site -->
+      <a class="home" id="homeLink" href="https://samplesize1.com/" aria-label="SampleSize_1 home page" data-i18n-aria="home_aria">
+        <svg class="logo-mark" viewBox="516 555 968 888" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M516 555H772V670H663V1328H772V1443H516Z"></path>
+          <path d="M1484 555H1227V670H1335V1328H1227V1443H1484Z"></path>
+          <path d="M864 733L1092 698V1320H964V823L864 840Z"></path>
+        </svg>
+      </a>
+      <div class="mark" id="toolName">NERVE <span>ATLAS</span></div>
+    </div>
+    <div class="sub" data-i18n="sub">Learn every nerve in the body</div>
+  </div>
+
+  <div class="prompt" id="prompt" aria-live="polite">
+    <button class="flank prev" id="prevBtn" type="button" aria-label="Previous" data-i18n-aria="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <button class="flank next" id="nextBtn" type="button" aria-label="Next" data-i18n-aria="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="eyebrow" id="pEyebrow" data-i18n="loading_eyebrow">Loading</div>
+    <div class="pname" id="pName" data-i18n="loading_name">Nerves</div>
+    <div class="phint" id="pHint" hidden></div>
+    <!-- Name it questions: the answer is typed here, in the name's place -->
+    <form class="answer" id="answer" hidden>
+      <div class="answer-line" id="answerLine">
+        <div class="slots" id="answerSlots" aria-hidden="true"></div>
+        <input id="answerBox" type="text" aria-label="Your answer" data-i18n-aria="answer_aria" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      </div>
+      <div class="answer-gloss" id="answerGloss" hidden></div>
+      <button class="btn answer-help" id="answerHelp" type="button" data-i18n="clue">Clue</button>
+    </form>
+    <div class="ptip" id="pTip" hidden></div>
+    <div class="pfoot"><div class="pbar" id="pBarWrap"><i id="pBar"></i></div><div class="pmeta" id="pMeta">&nbsp;</div></div>
+    <!-- The result of a round, in the name's place (the engine fills it in): the model stays in view, coloured by how it went -->
+    <span class="pill" id="rBest" data-i18n="result_best" hidden>New best</span>
+    <div class="review" id="review" hidden>
+      <div class="res-main">
+        <div class="res-score"><b id="rScore">0</b><span id="rTotal">/ 0</span></div>
+        <div class="res-tiles">
+          <div><b id="rTime">0:00</b><span data-i18n="stat_time">Time</span></div>
+          <div><b id="rAcc">0%</b><span data-i18n="stat_acc">Accuracy</span></div>
+          <div><b id="rStreak">0</b><span data-i18n="stat_streak">Streak</span></div>
+        </div>
+      </div>
+      <div class="res-actions">
+        <button class="btn primary" id="rAgain" type="button" data-i18n="go_again">Go again</button>
+        <button class="btn" id="rPractice" type="button" data-i18n="practise_misses">Practise the misses</button>
+      </div>
+      <div class="res-foot">
+        <span class="key ok"><i></i><b id="rOk">0</b> <span id="rOkLabel">correct</span></span>
+        <span class="key bad"><i></i><b id="rBad">0</b> <span id="rBadLabel">missed</span></span>
+        <span class="rhint" data-i18n="review_hint">Click any nerve to see its name.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats" id="stats">
+    <div class="stat"><small data-i18n="stat_acc">Accuracy</small><b id="sAcc">–</b></div>
+    <div class="stat"><small data-i18n="stat_time">Time</small><b id="sTime">0:00</b></div>
+    <div class="stat"><small data-i18n="stat_streak">Streak</small><b id="sStreak">0</b></div>
+  </div>
+
+  <div class="leftcol">
+    <nav class="rail" id="rail" aria-label="Body regions" data-i18n-aria="rail_aria"></nav>
+
+    <!-- One place for everything that changes the viewpoint, and for finding a piece by name. Always open on a
+         desktop, so the 1–0 keys are in view; on phones it is a sheet opened from the View button. -->
+    <section class="viewcard" id="viewCard" aria-label="View" data-i18n-aria="view">
+      <div class="vc-head">
+        <h3 data-i18n="view">View</h3>
+        <div class="vc-head-actions">
+          <button class="voice-btn" id="voiceBtn" type="button" aria-pressed="false" title="Voice commands (V). Say an area, like “left arm”, “head”, “spine” or “whole body”." data-i18n-title="voice_title"><i></i><span data-i18n="voice">Voice</span></button>
+          <button class="btn close-sheet" id="closeView" type="button" data-i18n="done">Done</button>
+        </div>
+      </div>
+      <p class="voice-heard" id="voiceHeard" aria-live="polite" hidden></p>
+      <div class="vc-sec">
+        <h4 data-i18n="zoom_to">Zoom to</h4>
+        <div class="zp-grid" id="zoomGrid"></div>
+      </div>
+      <div class="vc-sec" hidden>   <!-- nerves have no layers; the control stays in the markup for the shared engine -->
+        <h4 data-i18n="layers">Layers</h4>
+        <div class="seg" id="layerSeg">
+          <button type="button" data-v="1" data-i18n="layer_1" data-i18n-title="layer_1_title">All</button>
+          <button type="button" data-v="2" data-i18n="layer_2" data-i18n-title="layer_2_title">Ligaments</button>
+          <button type="button" data-v="3" data-i18n="layer_3" data-i18n-title="layer_3_title">Deep</button>
+        </div>
+      </div>
+      <div class="vc-sec">
+        <h4 data-i18n="side">Side</h4>
+        <div class="seg" id="viewSideSeg">
+          <button type="button" data-v="both" data-i18n="both">Both</button>
+          <button type="button" data-v="left" title="The body’s own left" data-i18n="left" data-i18n-title="left_title">Left</button>
+          <button type="button" data-v="right" title="The body’s own right" data-i18n="right" data-i18n-title="right_title">Right</button>
+        </div>
+      </div>
+      <div class="vc-tools">
+        <button class="btn" id="xrayBtn" type="button" aria-pressed="false" title="See through everything and click the nerve underneath (X)" data-i18n="xray" data-i18n-title="xray_title">X-ray</button>
+        <button class="btn" id="peelBtn" type="button" aria-pressed="false" title="Click a nerve to hide it and see what runs under it. Shift-click does the same." data-i18n="peel" data-i18n-title="peel_title">Peel mode</button>
+        <button class="btn" id="bonesBtn" type="button" aria-pressed="true" title="Show or hide the skeleton, brain and organs the nerves run through (B)" data-i18n="bones_btn" data-i18n-title="bones_title">Bones</button>
+        <button class="btn" id="resetBtn" type="button" data-i18n="reset" title="Re-frame the current zoom (R)" data-i18n-title="reset_title">Reset view</button>
+        <button class="btn" id="unhideBtn" type="button" hidden>Show hidden</button>
+      </div>
+      <!-- Finding a piece by name (Explore) -->
+      <div class="vc-sec" id="searchBox">
+        <h4 data-i18n="find_bone">Find a nerve</h4>
+        <input id="search" type="search" placeholder="e.g. vagus, sciatic, median" data-i18n-ph="search_ph" autocomplete="off">
+        <ul class="results-list" id="searchList"></ul>
+      </div>
+      <p class="hint narrow-only" data-i18n="view_hint_narrow">Zoom only moves the camera; the quiz carries on. X-ray lets you tap a nerve through anything in front. Peel mode hides the nerve you tap.</p>
+    </section>
+  </div>
+
+  <aside class="panel" id="panel" aria-label="Settings" data-i18n-aria="panel_aria">
+    <button class="btn close-sheet" id="closeSheet" type="button" data-i18n="done">Done</button>
+    <!-- The same rows in the same order in every mode, so nothing moves: a row that doesn't apply is greyed out.
+         What each row does is behind its "?" (the engine fills it in). -->
+    <section id="langBox">
+      <div class="sec-h"><h3><label for="langSel" data-i18n="lang_title">Language</label></h3></div>
+      <span class="lang-pick">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
+        <select id="langSel"></select>
+      </span>
+      <p class="hint" id="langNote" style="margin-top:7px" hidden></p>
+    </section>
+    <section>
+      <div class="sec-h"><h3 data-i18n="mode">Mode</h3><button class="help" type="button" data-help="mode" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
+      <div class="seg" id="modeSeg">
+        <button type="button" data-v="study" data-i18n="mode_study">Explore</button>
+        <button type="button" data-v="practice" data-i18n="mode_practice">Learn</button>
+        <button type="button" data-v="test" data-i18n="mode_test">Test</button>
+      </div>
+    </section>
+    <section id="quizBox">
+      <div class="sec-h"><h3 data-i18n="quiz">Questions</h3><button class="help" type="button" data-help="quiz" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
+      <div class="seg" id="quizSeg">
+        <button type="button" data-v="find" data-i18n="quiz_find">Find it</button>
+        <button type="button" data-v="name" data-i18n="quiz_name">Name it</button>
+      </div>
+    </section>
+    <section>
+      <div class="sec-h"><h3 data-i18n="bones">Nerves</h3><button class="help" type="button" data-help="set" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
+      <div class="seg" id="setSeg">
+        <button type="button" data-v="names" data-i18n="set_names">Main</button>
+        <button type="button" data-v="all" data-i18n="set_all">All</button>
+      </div>
+    </section>
+    <section class="sw" id="showBox">
+      <div class="sec-h"><h3 data-i18n="show_title">Under the name</h3><button class="help" type="button" data-help="show" aria-label="What this does" data-i18n-aria="help_aria">i</button></div>
+      <div class="seg multi" id="showChips"><button type="button" data-v="words" data-i18n="words_title">Meanings</button><button type="button" data-v="hints" data-i18n="hints">Hints</button><button type="button" data-v="notes" data-i18n="notes_title">Notes</button></div>
+    </section>
+    <section>
+      <div class="row">
+        <button class="btn primary" id="restartBtn" type="button" data-i18n="restart">Restart</button>
+        <button class="btn" id="cleanBtn" type="button" data-i18n="clean">Clean view</button>
+      </div>
+      <div class="best" id="best"></div>
+      <div class="know" id="know"></div>
+    </section>
+    <div class="panel-foot">
+      <button class="linkbtn" id="prefsBtn" type="button" data-i18n="prefs">Preferences</button>
+      <button class="linkbtn wide-only" id="keysBtn" type="button" data-i18n="keys_title">Keys</button>
+    </div>
+    <p class="credit" id="credit" data-i18n-html="credit">
+      3D model: <a data-i18n-link="za" href="https://github.com/Z-Anatomy/The-blend" target="_blank" rel="noopener">Z-Anatomy</a>, based on
+      <a data-i18n-link="bp" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noopener">BodyParts3D</a> © The Database Center for Life Science,
+      <a data-i18n-link="cc" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Made by @samplesize_1.
+    </p>
+    <p class="credit" id="licence">
+      <span>الكود: MIT · النموذج ثلاثي الأبعاد: CC BY-SA 4.0 ¦ Code: MIT · 3D model: CC BY-SA 4.0</span>
+      <a href="NOTICE.md" target="_blank" rel="noopener">التراخيص ¦ Licences</a>
+    </p>
+    <p class="credit"><a href="../index.html">أطلس العظام ¦ Bone Atlas</a> · <a href="../muscles/">أطلس العضلات ¦ Muscle Atlas</a></p>
+
+  </aside>
+
+  <div class="dock">
+    <div class="dock-row">
+      <button class="btn" id="skipBtn" type="button">Show me</button>
+      <button class="btn" id="viewBtn" type="button" aria-controls="viewCard" data-i18n="view">View</button>
+      <button class="btn" id="settingsBtn" type="button" aria-controls="panel" data-i18n="settings">Settings</button>
+      <button class="btn" id="cleanExit" type="button" data-i18n="exit_clean">Exit clean view</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<div class="overlay" id="confirm" hidden role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMsg">
+  <div class="card">
+    <h2 id="confirmTitle" data-i18n="confirm_title">End this test?</h2>
+    <p id="confirmMsg"></p>
+    <div class="row confirm-actions">
+      <button class="btn danger" id="confirmYes" type="button" data-i18n="confirm_yes">End test</button>
+      <button class="btn primary" id="confirmNo" type="button" data-i18n="confirm_no">Keep going</button>
+    </div>
+  </div>
+</div>
+
+<!-- Preferences: set once, kept in this browser. The name card's size and place hold for every atlas, the sound
+     for every tool on the site. -->
+<div class="overlay" id="prefs" hidden role="dialog" aria-modal="true" aria-labelledby="prefsTitle">
+  <div class="card dlg">
+    <div class="dlg-head"><h2 id="prefsTitle" data-i18n="prefs">Preferences</h2><button class="card-x" id="prefsClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <section>
+      <h3 data-i18n="card_title">Name card</h3>
+      <label class="card-row"><span data-i18n="card_size">Size</span><input id="cardSize" type="range" min="60" max="200" step="5" value="100"><output id="cardSizeOut">100%</output></label>
+      <div class="card-row wide-only" id="placeRow"><span data-i18n="card_place">Place</span><div class="seg" id="placeSeg"><button type="button" data-v="top" data-i18n="card_top">Top</button><button type="button" data-v="bottom" data-i18n="card_bottom">Bottom</button></div></div>
+      <div class="card-row" id="styleRow"><span data-i18n="card_style">Style</span><div class="seg" id="styleSeg"><button type="button" data-v="card" data-i18n="card_card">Card</button><button type="button" data-v="flat" data-i18n="card_flat">Gradient</button></div></div>
+    </section>
+    <section id="soundBox">
+      <div class="card-row"><span data-i18n="sound_title">Sound</span><div class="seg" id="soundSeg"><button type="button" data-v="on" data-i18n="on">On</button><button type="button" data-v="off" data-i18n="off">Off</button></div></div>
+    </section>
+  </div>
+</div>
+
+<!-- The keys, for the mode in use (the engine fills the list in) -->
+<div class="overlay" id="keys" hidden role="dialog" aria-modal="true" aria-labelledby="keysTitle">
+  <div class="card dlg">
+    <div class="dlg-head"><h2 id="keysTitle" data-i18n="keys_title">Keys</h2><button class="card-x" id="keysClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <ul class="keys-list" id="keysList"></ul>
+  </div>
+</div>
+
+<!-- First visit: the three modes, one line each (the engine fills the lines in and shows it once) -->
+<div class="overlay" id="start" hidden role="dialog" aria-modal="true" aria-labelledby="startTitle">
+  <div class="card dlg start">
+    <div class="dlg-head"><div class="eyebrow" id="startName"></div><button class="card-x" id="startClose" type="button" aria-label="Close" data-i18n-aria="card_close">×</button></div>
+    <h2 id="startTitle" data-i18n="start_q">What would you like to do?</h2>
+    <div class="start-modes" id="startModes">
+      <button type="button" data-mode="study"><b data-i18n="mode_study">Explore</b><span></span></button>
+      <button type="button" data-mode="practice"><b data-i18n="mode_practice">Learn</b><span></span></button>
+      <button type="button" data-mode="test"><b data-i18n="mode_test">Test</b><span></span></button>
+    </div>
+    <p class="hint" data-i18n="start_foot">You can switch at any time.</p>
+  </div>
+</div>
+
+
+<div class="overlay" id="loading">
+  <div class="card">
+    <h2>Nerve Atlas</h2>
+    <p id="loadMsg" data-i18n-boot="loading">Loading the 3D nerves…</p>
+    <progress id="loadBar" max="1" value="0"></progress>
+  </div>
+</div>
+
+<!-- Saved progress (scores, settings) for the tools on this site: stays in this browser -->
+<script src="progress.js"></script>
+<!-- The site's sounds, made in the browser: on or off for every tool (the Sound switch, or M) -->
+<script src="sound.js"></script>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+} }
+</script>
+
+<script>
+/* The language (/js/language.js): a ?lang= link, then the one picked on this page before, then the one picked last
+   on the site, then the browser's, then English. Picked before the app runs, so the loading card is in it too. */
+SiteLanguage.start({
+  tool: 'nerve-atlas',
+  langs: ['ar', 'en'],
+  namesOnly: ['la'],   // names in that language, the rest of the page in English
+  legacy: ['nerveatlas.lang'],   // where the choice was saved before the site-wide helper
+  // start-up text, shown before the atlas's code runs ({err} is filled in)
+  boot: {"en": {"loading": "Loading the 3D nerves…", "start_fail": "Nerve Atlas couldn’t start ({err}). Try reloading. If it keeps happening in this browser only, an extension or privacy setting is probably blocking part of the page.", "engine_fail": "The 3D engine didn’t load. A content blocker, DNS filter or strict privacy setting may be blocking this page’s scripts.", "webgl_fail": "This browser has 3D graphics (WebGL) switched off or unavailable, so the nerves can’t be drawn. In Firefox, check that webgl.disabled is false in about:config and that hardware acceleration is on.", "model_fail": "The nerve model didn’t load. Check your connection and reload the page.", "unknown": "unknown error"},
+    "ar": {"loading": "جارٍ تحميل الأعصاب ثلاثية الأبعاد…", "start_fail": "تعذّر تشغيل Nerve Atlas ({err}). أعد تحميل الصفحة. إن حدث هذا في هذا المتصفح وحده، فربما تحجب إضافة أو إعداد خصوصية جزءًا من الصفحة.", "engine_fail": "لم يُحمَّل محرك الرسوم ثلاثية الأبعاد. قد يحجب مانع محتوى أو مرشّح DNS أو إعداد خصوصية صارم نصوص هذه الصفحة البرمجية.", "webgl_fail": "الرسوم ثلاثية الأبعاد (WebGL) معطّلة أو غير متاحة في هذا المتصفح، فلا يمكن رسم النموذج. في Firefox، تحقق من أن webgl.disabled في about:config قيمته false وأن تسريع العتاد مفعّل.", "model_fail": "لم يُحمَّل نموذج الأعصاب. تحقق من اتصالك وأعد تحميل الصفحة.", "unknown": "خطأ غير معروف"},
+    "bn": {"loading": "স্নায়ু 3D-তে লোড হচ্ছে…", "start_fail": "Nerve Atlas চালু করা যায়নি ({err})। পাতাটি রিলোড করে দেখুন। শুধু এই ব্রাউজারেই বারবার এমন হলে সম্ভবত কোনো এক্সটেনশন বা গোপনীয়তার সেটিং পাতার একটি অংশ আটকে দিচ্ছে।", "engine_fail": "3D ইঞ্জিন লোড হয়নি। কোনো কনটেন্ট ব্লকার, DNS ফিল্টার বা কড়া গোপনীয়তার সেটিং পাতার স্ক্রিপ্ট আটকে দিতে পারে।", "webgl_fail": "এই ব্রাউজারে 3D গ্রাফিক্স (WebGL) বন্ধ বা পাওয়া যাচ্ছে না, তাই মডেলটি আঁকা যাচ্ছে না। Firefox-এ: about:config-এ দেখুন webgl.disabled false আছে আর হার্ডওয়্যার অ্যাক্সিলারেশন চালু আছে।", "model_fail": "স্নায়ুর মডেল লোড হয়নি। সংযোগ দেখে পাতাটি রিলোড করুন।", "unknown": "অজানা ত্রুটি"},
+    "de": {"loading": "Die 3D-Nerven werden geladen …", "start_fail": "Nerve Atlas konnte nicht starten ({err}). Lade die Seite neu. Wenn das nur in diesem Browser passiert, blockiert wahrscheinlich eine Erweiterung oder Datenschutzeinstellung einen Teil der Seite.", "engine_fail": "Die 3D-Engine wurde nicht geladen. Ein Inhaltsblocker, DNS-Filter oder eine strenge Datenschutzeinstellung blockiert möglicherweise die Skripte dieser Seite.", "webgl_fail": "In diesem Browser ist 3D-Grafik (WebGL) ausgeschaltet oder nicht verfügbar, daher kann das Modell nicht gezeichnet werden. Prüfe in Firefox, ob webgl.disabled in about:config auf false steht und die Hardwarebeschleunigung aktiv ist.", "model_fail": "Das Nervenmodell wurde nicht geladen. Prüfe deine Verbindung und lade die Seite neu.", "unknown": "unbekannter Fehler"},
+    "el": {"loading": "Φόρτωση των νεύρων σε 3D…", "start_fail": "Το Nerve Atlas δεν μπόρεσε να ξεκινήσει ({err}). Δοκιμάστε να φορτώσετε ξανά τη σελίδα. Αν συμβαίνει μόνο σε αυτόν τον φυλλομετρητή, μάλλον κάποια επέκταση ή ρύθμιση απορρήτου μπλοκάρει μέρος της σελίδας.", "engine_fail": "Η μηχανή 3D δεν φορτώθηκε. Κάποιο πρόγραμμα αποκλεισμού περιεχομένου, φίλτρο DNS ή αυστηρή ρύθμιση απορρήτου ίσως μπλοκάρει τα σενάρια της σελίδας.", "webgl_fail": "Σε αυτόν τον φυλλομετρητή τα γραφικά 3D (WebGL) είναι απενεργοποιημένα ή μη διαθέσιμα, οπότε το μοντέλο δεν μπορεί να σχεδιαστεί. Στον Firefox: ελέγξτε ότι στο about:config το webgl.disabled είναι false και ότι η επιτάχυνση υλικού είναι ενεργή.", "model_fail": "Το μοντέλο των νεύρων δεν φορτώθηκε. Ελέγξτε τη σύνδεσή σας και φορτώστε ξανά τη σελίδα.", "unknown": "άγνωστο σφάλμα"},
+    "es": {"loading": "Cargando los nervios en 3D…", "start_fail": "Nerve Atlas no pudo iniciarse ({err}). Prueba a recargar. Si solo ocurre en este navegador, probablemente una extensión o un ajuste de privacidad esté bloqueando parte de la página.", "engine_fail": "El motor 3D no se cargó. Puede que un bloqueador de contenido, un filtro DNS o un ajuste de privacidad estricto esté bloqueando los scripts de esta página.", "webgl_fail": "Este navegador tiene los gráficos 3D (WebGL) desactivados o no disponibles, así que no se puede dibujar el modelo. En Firefox, comprueba que webgl.disabled sea false en about:config y que la aceleración por hardware esté activada.", "model_fail": "El modelo de los nervios no se cargó. Comprueba tu conexión y recarga la página.", "unknown": "error desconocido"},
+    "fa": {"loading": "در حال بارگذاری اعصاب سه‌بعدی…", "start_fail": "Nerve Atlas راه‌اندازی نشد ({err}). صفحه را دوباره بارگذاری کنید. اگر فقط در این مرورگر رخ می‌دهد، احتمالاً یک افزونه یا تنظیم حریم خصوصی بخشی از صفحه را مسدود کرده است.", "engine_fail": "موتور سه‌بعدی بارگذاری نشد. ممکن است یک مسدودکنندهٔ محتوا، فیلتر DNS یا تنظیم سخت‌گیرانهٔ حریم خصوصی اسکریپت‌های این صفحه را مسدود کرده باشد.", "webgl_fail": "گرافیک سه‌بعدی (WebGL) در این مرورگر خاموش یا در دسترس نیست، پس مدل کشیده نمی‌شود. در Firefox بررسی کنید که webgl.disabled در about:config برابر false باشد و شتاب‌دهی سخت‌افزاری روشن باشد.", "model_fail": "مدل اعصاب بارگذاری نشد. اتصالتان را بررسی کنید و صفحه را دوباره بارگذاری کنید.", "unknown": "خطای ناشناخته"},
+    "fr": {"loading": "Chargement des nerfs en 3D…", "start_fail": "Nerve Atlas n’a pas pu démarrer ({err}). Rechargez la page. Si cela ne se produit que dans ce navigateur, une extension ou un paramètre de confidentialité bloque probablement une partie de la page.", "engine_fail": "Le moteur 3D ne s’est pas chargé. Un bloqueur de contenu, un filtre DNS ou un paramètre de confidentialité strict bloque peut-être les scripts de cette page.", "webgl_fail": "Les graphismes 3D (WebGL) sont désactivés ou indisponibles dans ce navigateur : le modèle ne peut donc pas s’afficher. Dans Firefox, vérifiez que webgl.disabled vaut false dans about:config et que l’accélération matérielle est activée.", "model_fail": "Le modèle des nerfs ne s’est pas chargé. Vérifiez votre connexion et rechargez la page.", "unknown": "erreur inconnue"},
+    "he": {"loading": "טוען את העצבים בתלת־ממד…", "start_fail": "לא ניתן היה להפעיל את Nerve Atlas ({err}). טענו מחדש את הדף. אם זה קורה רק בדפדפן הזה, כנראה שתוסף או הגדרת פרטיות חוסמים חלק מהדף.", "engine_fail": "מנוע התלת־ממד לא נטען. ייתכן שחוסם תוכן, מסנן DNS או הגדרת פרטיות מחמירה חוסמים את הסקריפטים של הדף.", "webgl_fail": "גרפיקת תלת־ממד (WebGL) כבויה או לא זמינה בדפדפן הזה, ולכן אי אפשר לצייר את המודל. ב־Firefox, בדקו ש־webgl.disabled ב־about:config מוגדר ל־false ושהאצת החומרה פועלת.", "model_fail": "מודל העצבים לא נטען. בדקו את החיבור וטענו מחדש את הדף.", "unknown": "שגיאה לא ידועה"},
+    "hi": {"loading": "तंत्रिकाएँ 3D में लोड हो रही हैं…", "start_fail": "Nerve Atlas शुरू नहीं हो सका ({err})। पेज फिर से लोड करके देखें। अगर यह सिर्फ़ इसी ब्राउज़र में होता रहे, तो शायद कोई एक्सटेंशन या प्राइवेसी सेटिंग पेज का कोई हिस्सा रोक रही है।", "engine_fail": "3D इंजन लोड नहीं हुआ। कोई कंटेंट ब्लॉकर, DNS फ़िल्टर या सख़्त प्राइवेसी सेटिंग पेज की स्क्रिप्ट रोक रही हो सकती है।", "webgl_fail": "इस ब्राउज़र में 3D ग्राफ़िक्स (WebGL) बंद हैं या उपलब्ध नहीं हैं, इसलिए मॉडल नहीं बन सकता। Firefox में: about:config में देखें कि webgl.disabled false है और हार्डवेयर एक्सेलरेशन चालू है।", "model_fail": "तंत्रिकाओं का मॉडल लोड नहीं हुआ। अपना कनेक्शन जाँचें और पेज फिर से लोड करें।", "unknown": "अज्ञात त्रुटि"},
+    "hu": {"loading": "Az idegek betöltése 3D-ben…", "start_fail": "Nem sikerült elindítani: Nerve Atlas ({err}). Próbáld újratölteni. Ha csak ebben a böngészőben fordul elő, valószínűleg egy bővítmény vagy egy adatvédelmi beállítás blokkolja az oldal egy részét.", "engine_fail": "A 3D-motor nem töltődött be. Egy tartalomblokkoló, DNS-szűrő vagy szigorú adatvédelmi beállítás blokkolhatja az oldal szkriptjeit.", "webgl_fail": "Ebben a böngészőben a 3D-grafika (WebGL) ki van kapcsolva vagy nem érhető el, így a modell nem rajzolható ki. Firefoxban: az about:config oldalon a webgl.disabled legyen false, és legyen bekapcsolva a hardveres gyorsítás.", "model_fail": "Az idegmodell nem töltődött be. Ellenőrizd a kapcsolatot, és töltsd újra az oldalt.", "unknown": "ismeretlen hiba"},
+    "id": {"loading": "Memuat saraf 3D…", "start_fail": "Nerve Atlas gagal dimulai ({err}). Coba muat ulang. Kalau terus terjadi hanya di browser ini, kemungkinan ekstensi atau pengaturan privasi memblokir sebagian halaman.", "engine_fail": "Mesin 3D tidak termuat. Pemblokir konten, filter DNS, atau pengaturan privasi yang ketat mungkin memblokir skrip halaman ini.", "webgl_fail": "Browser ini mematikan grafis 3D (WebGL) atau tidak mendukungnya, jadi modelnya tidak bisa digambar. Di Firefox, pastikan webgl.disabled di about:config bernilai false dan akselerasi perangkat keras menyala.", "model_fail": "Model saraf tidak termuat. Periksa koneksimu lalu muat ulang halaman.", "unknown": "galat tidak diketahui"},
+    "it": {"loading": "Caricamento dei nervi in 3D…", "start_fail": "Nerve Atlas non è riuscito ad avviarsi ({err}). Prova a ricaricare. Se succede solo in questo browser, probabilmente un’estensione o un’impostazione della privacy blocca parte della pagina.", "engine_fail": "Il motore 3D non si è caricato. Un blocco dei contenuti, un filtro DNS o un’impostazione della privacy severa potrebbe bloccare gli script di questa pagina.", "webgl_fail": "In questo browser la grafica 3D (WebGL) è disattivata o non disponibile, quindi il modello non può essere disegnato. In Firefox, controlla che webgl.disabled sia false in about:config e che l’accelerazione hardware sia attiva.", "model_fail": "Il modello dei nervi non si è caricato. Controlla la connessione e ricarica la pagina.", "unknown": "errore sconosciuto"},
+    "ja": {"loading": "3D の神経を読み込んでいます…", "start_fail": "Nerve Atlas を起動できませんでした（{err}）。再読み込みしてみてください。このブラウザでだけ繰り返し起きる場合は、拡張機能かプライバシー設定がページの一部をブロックしている可能性があります。", "engine_fail": "3D エンジンが読み込まれませんでした。コンテンツブロッカー、DNS フィルター、または厳しいプライバシー設定がこのページのスクリプトをブロックしている可能性があります。", "webgl_fail": "このブラウザでは 3D グラフィック（WebGL）がオフか使えないため、モデルを描けません。Firefox では about:config の webgl.disabled が false で、ハードウェアアクセラレーションがオンになっているか確認してください。", "model_fail": "神経のモデルが読み込まれませんでした。接続を確認して、ページを再読み込みしてください。", "unknown": "不明なエラー"},
+    "ko": {"loading": "3D 신경을 불러오는 중…", "start_fail": "Nerve Atlas를 시작하지 못했어요({err}). 새로고침해 보세요. 이 브라우저에서만 계속 그렇다면 확장 프로그램이나 개인 정보 보호 설정이 페이지 일부를 막고 있을 가능성이 커요.", "engine_fail": "3D 엔진이 로드되지 않았어요. 콘텐츠 차단기, DNS 필터, 엄격한 개인 정보 보호 설정이 이 페이지의 스크립트를 막고 있을 수 있어요.", "webgl_fail": "이 브라우저는 3D 그래픽(WebGL)이 꺼져 있거나 쓸 수 없어서 모델을 그릴 수 없어요. Firefox라면 about:config에서 webgl.disabled가 false이고 하드웨어 가속이 켜져 있는지 확인하세요.", "model_fail": "신경 모델이 로드되지 않았어요. 연결을 확인하고 페이지를 새로고침하세요.", "unknown": "알 수 없는 오류"},
+    "nl": {"loading": "De 3D-zenuwen worden geladen…", "start_fail": "Nerve Atlas kon niet starten ({err}). Laad de pagina opnieuw. Gebeurt het alleen in deze browser, dan blokkeert waarschijnlijk een extensie of privacyinstelling een deel van de pagina.", "engine_fail": "De 3D-engine is niet geladen. Een contentblocker, DNS-filter of strenge privacyinstelling blokkeert misschien de scripts van deze pagina.", "webgl_fail": "In deze browser staat 3D-graphics (WebGL) uit of is het niet beschikbaar, dus het model kan niet getekend worden. Controleer in Firefox of webgl.disabled op false staat in about:config en of hardwareversnelling aan staat.", "model_fail": "Het zenuwmodel is niet geladen. Controleer je verbinding en laad de pagina opnieuw.", "unknown": "onbekende fout"},
+    "pl": {"loading": "Wczytywanie nerwów 3D…", "start_fail": "Nerve Atlas nie mógł się uruchomić ({err}). Odśwież stronę. Jeśli dzieje się tak tylko w tej przeglądarce, część strony blokuje pewnie rozszerzenie lub ustawienie prywatności.", "engine_fail": "Silnik 3D się nie wczytał. Skrypty tej strony może blokować bloker treści, filtr DNS lub surowe ustawienie prywatności.", "webgl_fail": "Ta przeglądarka ma wyłączoną lub niedostępną grafikę 3D (WebGL), więc modelu nie da się narysować. W Firefoksie sprawdź, czy webgl.disabled ma wartość false w about:config i czy przyspieszanie sprzętowe jest włączone.", "model_fail": "Model nerwów się nie wczytał. Sprawdź połączenie i odśwież stronę.", "unknown": "nieznany błąd"},
+    "pt": {"loading": "Carregando os nervos em 3D…", "start_fail": "O Nerve Atlas não conseguiu iniciar ({err}). Tente recarregar. Se isso só acontece neste navegador, provavelmente uma extensão ou configuração de privacidade está bloqueando parte da página.", "engine_fail": "O motor 3D não carregou. Um bloqueador de conteúdo, filtro de DNS ou configuração de privacidade rígida pode estar bloqueando os scripts desta página.", "webgl_fail": "Este navegador está com os gráficos 3D (WebGL) desativados ou indisponíveis, então o modelo não pode ser desenhado. No Firefox, verifique se webgl.disabled está como false em about:config e se a aceleração de hardware está ativada.", "model_fail": "O modelo dos nervos não carregou. Verifique sua conexão e recarregue a página.", "unknown": "erro desconhecido"},
+    "ru": {"loading": "Загружаются 3D-нервы…", "start_fail": "Nerve Atlas не удалось запустить ({err}). Обновите страницу. Если это происходит только в этом браузере, часть страницы, вероятно, блокирует расширение или настройка конфиденциальности.", "engine_fail": "3D-движок не загрузился. Скрипты этой страницы может блокировать блокировщик контента, DNS-фильтр или строгая настройка конфиденциальности.", "webgl_fail": "В этом браузере 3D-графика (WebGL) выключена или недоступна, поэтому модель не может отобразиться. В Firefox проверьте, что webgl.disabled имеет значение false в about:config и что аппаратное ускорение включено.", "model_fail": "Модель нервов не загрузилась. Проверьте подключение и обновите страницу.", "unknown": "неизвестная ошибка"},
+    "sv": {"loading": "Laddar nerverna i 3D…", "start_fail": "Nerve Atlas kunde inte starta ({err}). Prova att ladda om. Om det fortsätter bara i den här webbläsaren blockerar troligen ett tillägg eller en sekretessinställning en del av sidan.", "engine_fail": "3D-motorn laddades inte. En innehållsblockerare, ett DNS-filter eller en sträng sekretessinställning kan blockera sidans skript.", "webgl_fail": "Den här webbläsaren har 3D-grafik (WebGL) avstängd eller otillgänglig, så modellen kan inte ritas. I Firefox: kontrollera att webgl.disabled är false i about:config och att hårdvaruacceleration är på.", "model_fail": "Nervmodellen laddades inte. Kontrollera anslutningen och ladda om sidan.", "unknown": "okänt fel"},
+    "tr": {"loading": "3D sinirler yükleniyor…", "start_fail": "Nerve Atlas başlatılamadı ({err}). Sayfayı yeniden yüklemeyi deneyin. Bu yalnızca bu tarayıcıda tekrarlanıyorsa, büyük olasılıkla bir uzantı ya da gizlilik ayarı sayfanın bir kısmını engelliyordur.", "engine_fail": "3D motoru yüklenmedi. Bir içerik engelleyici, DNS filtresi ya da katı bir gizlilik ayarı bu sayfanın betiklerini engelliyor olabilir.", "webgl_fail": "Bu tarayıcıda 3D grafikler (WebGL) kapalı ya da kullanılamıyor, bu yüzden model çizilemiyor. Firefox'ta about:config içinde webgl.disabled değerinin false olduğunu ve donanım hızlandırmanın açık olduğunu kontrol edin.", "model_fail": "Sinir modeli yüklenmedi. Bağlantınızı kontrol edip sayfayı yeniden yükleyin.", "unknown": "bilinmeyen hata"},
+    "uk": {"loading": "Завантажуються 3D-нерви…", "start_fail": "Nerve Atlas не вдалося запустити ({err}). Оновіть сторінку. Якщо це стається лише в цьому браузері, частину сторінки, імовірно, блокує розширення або налаштування приватності.", "engine_fail": "3D-рушій не завантажився. Скрипти цієї сторінки може блокувати блокувальник вмісту, DNS-фільтр або суворе налаштування приватності.", "webgl_fail": "У цьому браузері 3D-графіку (WebGL) вимкнено або вона недоступна, тож модель не може відобразитися. У Firefox перевірте, що webgl.disabled має значення false в about:config і що апаратне прискорення ввімкнено.", "model_fail": "Модель нервів не завантажилася. Перевірте з’єднання й оновіть сторінку.", "unknown": "невідома помилка"},
+    "ur": {"loading": "اعصاب 3D میں لوڈ ہو رہے ہیں…", "start_fail": "Nerve Atlas شروع نہیں ہو سکا ({err})۔ صفحہ دوبارہ لوڈ کر کے دیکھیں۔ اگر یہ صرف اسی براؤزر میں بار بار ہو تو شاید کوئی ایکسٹینشن یا رازداری کی ترتیب صفحے کا کچھ حصہ روک رہی ہے۔", "engine_fail": "3D انجن لوڈ نہیں ہوا۔ کوئی کنٹینٹ بلاکر، DNS فلٹر یا سخت رازداری کی ترتیب صفحے کی اسکرپٹس روک سکتی ہے۔", "webgl_fail": "اس براؤزر میں 3D گرافکس (WebGL) بند یا دستیاب نہیں، اس لیے ماڈل نہیں بن سکتا۔ Firefox میں: about:config میں دیکھیں کہ webgl.disabled کی قدر false ہو اور ہارڈویئر ایکسیلیریشن آن ہو۔", "model_fail": "اعصاب کا ماڈل لوڈ نہیں ہوا۔ اپنا کنکشن دیکھ کر صفحہ دوبارہ لوڈ کریں۔", "unknown": "نامعلوم خرابی"},
+    "vi": {"loading": "Đang tải dây thần kinh 3D…", "start_fail": "Nerve Atlas không khởi động được ({err}). Hãy thử tải lại trang. Nếu chuyện này cứ lặp lại chỉ trong trình duyệt này, có lẽ một tiện ích mở rộng hoặc cài đặt quyền riêng tư đang chặn một phần trang.", "engine_fail": "Công cụ 3D không tải được. Có thể trình chặn nội dung, bộ lọc DNS hoặc cài đặt quyền riêng tư nghiêm ngặt đang chặn các tập lệnh của trang này.", "webgl_fail": "Trình duyệt này đã tắt hoặc không có đồ họa 3D (WebGL), nên không vẽ được mô hình. Trong Firefox, hãy kiểm tra webgl.disabled trong about:config là false và tăng tốc phần cứng đang bật.", "model_fail": "Mô hình thần kinh không tải được. Hãy kiểm tra kết nối rồi tải lại trang.", "unknown": "lỗi không xác định"},
+    "zh": {"loading": "正在加载 3D 神经…", "start_fail": "Nerve Atlas 无法启动（{err}）。请尝试重新加载。如果只在这个浏览器里反复出现，可能是某个扩展或隐私设置拦截了页面的一部分。", "engine_fail": "3D 引擎没有加载。可能是内容拦截器、DNS 过滤器或严格的隐私设置拦截了本页的脚本。", "webgl_fail": "这个浏览器关闭了 3D 图形（WebGL）或无法使用，因此无法绘制模型。在 Firefox 中，请检查 about:config 里的 webgl.disabled 是否为 false，并确认硬件加速已开启。", "model_fail": "神经模型没有加载。请检查网络连接后重新加载页面。", "unknown": "未知错误"},
+    "zht": {"loading": "正在載入 3D 神經…", "start_fail": "Nerve Atlas 無法啟動（{err}）。請嘗試重新載入。如果只在這個瀏覽器裡反覆出現，可能是某個擴充功能或隱私設定攔截了頁面的一部分。", "engine_fail": "3D 引擎沒有載入。可能是內容攔截器、DNS 過濾器或嚴格的隱私設定攔截了本頁的指令碼。", "webgl_fail": "這個瀏覽器關閉了 3D 圖形（WebGL）或無法使用，因此無法繪製模型。在 Firefox 中，請檢查 about:config 裡的 webgl.disabled 是否為 false，並確認硬體加速已開啟。", "model_fail": "神經模型沒有載入。請檢查網路連線後重新載入頁面。", "unknown": "未知錯誤"}},
+});
+</script>
+
+<script>
+/* Start-up watchdog (plain script, so it runs even if the 3D code is blocked): if anything stops the app
+   from starting, say what happened on the loading card instead of leaving it spinning. */
+(function () {
+  var boot = function (key, vars) { return window.SiteLanguage ? SiteLanguage.bootText(key, vars) : 'This page couldn’t start. Try reloading.'; };
+  function say(msg) {
+    var card = document.getElementById('loading'), m = document.getElementById('loadMsg');
+    if (!card || !m || window.__atlas || window.__atlasFatal) return;
+    card.hidden = false; m.textContent = msg;
+  }
+  function onErr(text) {
+    if (window.__atlas || /ResizeObserver/.test(text || '')) return;
+    say(boot('start_fail', { err: text || boot('unknown') }));
+  }
+  window.addEventListener('error', function (e) { onErr(e.message); });
+  window.addEventListener('unhandledrejection', function (e) { onErr(e.reason && (e.reason.message || String(e.reason))); });
+  setTimeout(function () {
+    if (!window.__atlasStarted) say(boot('engine_fail'));
+  }, 15000);
+})();
+</script>
+
+<script type="module">
+// Nerve Atlas is the shared atlas engine (../atlas-engine/atlas.js) with this page's markup, the data in data.js
+// and the settings below. What each setting does is explained in atlas.js, where it is read.
+import DATA from './data.js';
+import { startAtlas, subIn } from './atlas.js';
+
+await startAtlas({
+  id: 'nerve-atlas',          // progress is saved in this browser under this name
+  words: true,               // what the words of each name mean, under it (words.js, from Anatomy Words' build)
+  savedAs: 'nerveatlas.',    // (where it was saved before the site-wide helper, and still is when this page is opened on its own)
+  data: DATA,
+  model: 'nerves.glb', modelBytes: 5758548,
+
+  // Nerves textbook yellow, ganglia a deeper orange. The frame they run through (skeleton, brain, dural sac, eyeballs,
+  // inner ear) is a ghost: see-through enough that a nerve behind a bone still reads. A wrong click flashes red, a right one green.
+  colors: {
+    nerve: 0xf3d55b, ganglion: 0xe8a84a,
+  },
+  tint: 'nerve',
+  context: {
+    bone: { color: 0xcfc3a8, roughness: 0.7, opacity: 0.26 },
+    tooth: { color: 0xe6dfd0, roughness: 0.35, opacity: 0.26 },   // (the Joint Atlas's teeth: tools-src/nerve-atlas/build/add_teeth.mjs)
+    cns: { color: 0xd9b7b4, roughness: 0.6, opacity: 0.42, outlined: true },   // (one layer, not every fold behind it: see the engine)
+    organ: { color: 0xe6e0d8, roughness: 0.5, opacity: 0.35 },
+  },
+
+  zooms: [
+    { key: 'all', sec: 'all', label: 'Whole body' },
+    { key: 'head', sec: 'head', label: 'Head & neck', lateral: true },
+    { key: 'spine', sec: 'torso/spine', label: 'Spine', dir: 'back' },
+    { key: 'trunk', sec: 'torso', match: subIn('chest', 'pelvis'), label: 'Chest & abdomen' },
+    { key: 'plexus', sec: 'arm/plexus', label: 'Brachial plexus', one: 'plexus' },
+    { key: 'arm', sec: 'arm/upperarm', label: 'Arm', one: 'arm' },
+    { key: 'hand', sec: 'arm/hand', label: 'Forearm & hand', one: 'hand' },
+    { key: 'thigh', sec: 'leg/thigh', label: 'Hip & thigh', one: 'thigh' },
+    { key: 'lowerleg', sec: 'leg/lowerleg', label: 'Lower leg', one: 'lowerleg' },
+    { key: 'foot', sec: 'leg/foot', label: 'Foot', one: 'foot', top: true },
+  ],
+  voiceZooms: [
+    { key: 'face', sec: 'head/face', label: 'Face & jaw', parent: 'head', lateral: true },
+    { key: 'pelvis', sec: 'torso/pelvis', label: 'Pelvis', parent: 'trunk' },
+  ],
+  viewFrom: {
+    // look down on the foot
+    // the roots and cauda equina from behind
+    sub: { foot: 'top', spine: 'back' },
+    // the cranial nerves from the side
+    region: { head: 'left' },
+  },
+
+  voiceAreas: {
+    all: ['whole body', 'full body', 'body', 'everything', 'zoom out', 'reset view', 'all nerves'],
+    head: ['head', 'head and neck', 'skull', 'neck', 'cranial nerves', 'brain'],
+    face: ['face', 'face and jaw', 'jaw', 'mouth', 'trigeminal'],
+    spine: ['spine', 'back', 'spinal cord', 'spinal column', 'vertebral column', 'roots', 'nerve roots'],
+    trunk: ['chest', 'chest and abdomen', 'torso', 'trunk', 'abdomen', 'belly', 'ribs', 'thorax'],
+    pelvis: ['pelvis', 'pelvic', 'groin', 'perineum'],
+    plexus: ['brachial plexus', 'plexus', 'shoulder', 'shoulders', 'armpit'],
+    arm: ['arm', 'arms', 'upper arm', 'shoulder and arm'],
+    hand: ['hand', 'hands', 'forearm', 'forearm and hand', 'wrist', 'finger', 'fingers', 'palm'],
+    thigh: ['thigh', 'thighs', 'hip', 'hips', 'hip and thigh', 'buttock', 'glute'],
+    lowerleg: ['lower leg', 'leg', 'legs', 'shin', 'calf', 'calves', 'knee'],
+    foot: ['foot', 'feet', 'ankle', 'ankles', 'toe', 'toes', 'sole'],
+  },
+  // Sound-alikes trusted only next to "left" / "right": on their own they're ordinary words
+  voiceSidedOnly: { foot: ['food', 'feat'], hand: ['and'], arm: ['alarm'], lowerleg: ['lag'] },
+
+  // Practice and Test can ask for the name to be typed: the nerve on the ghost skeleton, the other nerves all but gone
+  nameIt: { rest: 0.04, filler: ['the', 'nerve', 'nerves', 'nervus', 'nervi', 'nerv', 'nerven', 'nervio', 'nervios', 'nerf', 'nerfs', 'nervo', 'zenuw', 'zenuwen', 'nerw', 'nerwy', 'nervos', 'нерв', 'нервы', 'нерви', 'saraf', 'nerver', 'sinir', 'siniri', 'sinirler', 'sinirleri', 'than', 'kinh', 'ideg', 'idegek', 'νευρο', 'νευρα'] },
+
+  noteRows: ['from', 'supplies', 'injury'],
+});
+</script>
+<script>
+if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('../sw.js').catch(function () {}); });
+</script>
