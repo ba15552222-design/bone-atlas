@@ -2541,6 +2541,16 @@ export async function startAtlas(settings) {
     let ly = p.y - 46 - bh / 2;
     lx = Math.max(layout.left + 6, Math.min(lx, layout.w - layout.right - bw - 6));
     ly = Math.max(layout.top + 6, Math.min(ly, layout.h - layout.bottom - bh - 6));
+    // At a phone's width the body regions sit over the model, inside the free area, so a label can land on them.
+    // Keep it clear of them (the card at the top already carries the name), and drop the box where there is no room.
+    const railEl = $('rail');
+    if (railEl && railEl.offsetParent !== null) {
+      const rr = railEl.getBoundingClientRect();
+      const hits = () => ly < rr.bottom && ly + bh > rr.top && lx < rr.right && lx + bw > rr.left;
+      if (hits()) ly = Math.min(Math.max(rr.bottom + 8, layout.top + 6), layout.h - layout.bottom - bh - 6);   // below it
+      if (hits()) ly = Math.max(layout.top + 6, rr.top - bh - 8);                                              // else above it
+      if (hits()) { box.hidden = true; line.setAttribute('x2', p.x.toFixed(1)); line.setAttribute('y2', p.y.toFixed(1)); }
+    }
     box.style.transform = `translate(${lx.toFixed(1)}px, ${ly.toFixed(1)}px)`;
     // the line meets the box's side; where a long label that wraps (settings.calloutWraps) had to sit right over the piece, its top or bottom edge
     let ex = dir < 0 ? lx + bw : lx, ey = ly + bh / 2;
