@@ -1,0 +1,1003 @@
+{
+"ui": {
+"answer_aria": "إجابتك",
+"bones": "الأعصاب",
+"bones_title": "الأعصاب",
+"both": "كلتاهما ¦ Both",
+"canvas_aria": "نموذج ثلاثي الأبعاد للأعصاب. اسحب للتدوير، وقرّب بإصبعين، واضغط على عصب لتحديده.",
+"card_bottom": "أسفل ¦ Bottom",
+"card_card": "بطاقة ¦ Card",
+"card_close": "إغلاق ¦ Close",
+"card_flat": "تدرّج ¦ Gradient",
+"card_place": "الموضع ¦ Place",
+"card_size": "الحجم ¦ Size",
+"card_style": "النمط ¦ Style",
+"card_title": "بطاقة الاسم",
+"card_top": "أعلى ¦ Top",
+"clean": "عرض نقي ¦ Clean view",
+"clue": "تلميح ¦ Clue",
+"confirm_no": "المتابعة ¦ Keep going",
+"confirm_title": "إنهاء هذا الاختبار؟ ¦ End this test?",
+"confirm_yes": "إنهِ الاختبار ¦ End test",
+"credit": "المجسّم: {za}، عن {bp} © The Database Center for Life Science، {cc}. من صنع @samplesize_1. ¦ 3D model: {za}, based on {bp} © The Database Center for Life Science, {cc}. Made by @samplesize_1.",
+"ctx_cns": "الجهاز العصبي المركزي",
+"ctx_organ": "عضو",
+"ctx_other": "جزء آخر",
+"done": "تم ¦ Done",
+"exit_clean": "الخروج من العرض النقي ¦ Exit clean view",
+"find_bone": "ابحث عن عصب",
+"go_again": "مرة أخرى ¦ Go again",
+"help_aria": "ما الذي يفعله هذا",
+"hint_practice": "Find each nerve. Misses come back a few questions later until you get them right. Nerves are thin: you can click a little beside one and still hit it.",
+"hint_study": "Go through each nerve with the arrows or click any one to see its name, where it comes from and what it supplies. Esc clears the selection. No score.",
+"hint_test": "Every nerve once, timed, no help. Your best score is saved in this browser.",
+"hints": "التلميحات ¦ Hints",
+"hints_hint_off": "الأسماء العلمية وحدها، مثل “Patella” و“Distal phalanx of the 5th toe”. تُعدّ الأصابع من الإبهام وإبهام القدم بوصفهما 1st. ¦ Technical names only, like “Patella” and “Distal phalanx of the 5th toe”. Digits count from the thumb and big toe as 1st.",
+"hints_hint_on": "الأسماء تحمل مساعدات يومية، مثل “Patella (الرضفة)” و“5th metacarpal (الخنصر)”. ¦ Names include everyday helpers, like “Patella (kneecap)” and “5th metacarpal (little finger)”.",
+"home_aria": "الصفحة الرئيسية لـ SampleSize_1",
+"injury": "الإصابة",
+"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>V</kbd> الأوامر الصوتية · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض ¦ <kbd>1</kbd>–<kbd>0</kbd> zoom (again for left, then right) · <kbd>Esc</kbd> clear selection, then zoom out · <kbd>V</kbd> voice commands · <kbd>H</kbd> hints · <kbd>X</kbd> x-ray · <kbd>C</kbd> clean view · <kbd>R</kbd> reset view",
+"keys_title": "المفاتيح",
+"layer_1": "الكل ¦ All",
+"layer_2": "All",
+"layer_3": "All",
+"layer_toast": [
+"",
+"",
+""
+],
+"layers": "الطبقات ¦ Layers",
+"left": "يسار ¦ Left",
+"loading_eyebrow": "جارٍ التحميل ¦ Loading",
+"loading_name": "الأعصاب",
+"mode": "الوضع ¦ Mode",
+"mode_practice": "تعلّم ¦ Learn",
+"mode_study": "استكشاف ¦ Explore",
+"mode_test": "اختبار ¦ Test",
+"next": "التالي ¦ Next →",
+"no_bones": "No nerves in this selection",
+"notes_title": "الملاحظات",
+"off": "معطّل ¦ Off",
+"on": "مفعّل ¦ On",
+"one_plexus": "ضفيرة واحدة",
+"panel_aria": "الإعدادات",
+"peek_meta": "نظرة",
+"peel": "وضع التقشير ¦ Peel mode",
+"peel_on": "Peel mode on: clicking a nerve hides it.",
+"peel_title": "Click a nerve to hide it and see what runs under it. Shift-click does the same.",
+"practise_misses": "تدرّب على الأخطاء ¦ Practise the misses",
+"prefs": "التفضيلات ¦ Preferences",
+"prev": "السابق ¦ ← Previous",
+"quiz": "الأسئلة ¦ Questions",
+"quiz_find": "جِده ¦ Find it",
+"quiz_name": "سمّه ¦ Name it",
+"rail_aria": "مناطق الجسم",
+"rail_title": "ادرس منطقة واحدة في كل مرة ¦ Study one region at a time",
+"reset": "إعادة العرض ¦ Reset view",
+"reset_title": "إعادة تأطير التكبير الحالي (R)",
+"restart": "إعادة البدء ¦ Restart",
+"result_best": "أفضل نتيجة جديدة ¦ New best",
+"reveal_eyebrow": "Here it is. Click the glowing nerve",
+"review_hint": "اضغط أي عصب لترى اسمه.",
+"right": "يمين ¦ Right",
+"search_ph": "مثل: الوركي، المتوسط، المبهم",
+"set_all": "كل الأعصاب",
+"set_hint_all": "Every nerve and branch in the model, 127 in all, asked one by one.",
+"set_hint_names": "The 50 nerves anatomy courses teach by name: the 12 cranial nerves, the plexuses and the big nerves of the limbs. Any branch of a nerve counts for it.",
+"set_names": "أشهر الأعصاب",
+"settings": "الإعدادات ¦ Settings",
+"show_title": "تحت الاسم ¦ Under the name",
+"side": "الجهة ¦ Side",
+"sound_title": "الصوت",
+"start_foot": "يمكنك التبديل في أي وقت. ¦ You can switch at any time.",
+"start_q": "ماذا تريد أن تفعل؟ ¦ What would you like to do?",
+"stat_acc": "الدقة ¦ Accuracy",
+"stat_streak": "التتابع ¦ Streak",
+"stat_time": "الوقت ¦ Time",
+"study_meta": "{i} of {n} · ← → to move, click any nerve, Esc to clear",
+"sub": "تعلّم كل أعصاب الجسم",
+"thats_the_reveal": "That’s the {name}. Click the glowing nerve.",
+"view": "العرض ¦ View",
+"view_hint_narrow": "Zoom only moves the camera; the quiz carries on. X-ray lets you tap a nerve through anything in front. Peel mode hides the nerve you tap.",
+"voice": "الصوت ¦ Voice",
+"voice_listening": "أستمع… قل “left foot” أو “spine” أو “whole body” (بالإنجليزية) ¦ Listening… say “left foot”, “spine”, “whole body”",
+"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “left foot” أو “spine” أو “whole body”.",
+"what_all": "Switching to all 127",
+"what_names": "الانتقال إلى الأسماء الـ60 ¦ Switching to the 60 names",
+"words_title": "معاني الكلمات ¦ Meanings",
+"xray": "الأشعة السينية ¦ X-ray",
+"xray_title": "See through everything and click the nerve underneath (X)",
+"zoom_face": "Face & jaw",
+"zoom_plexus": "الضفيرة",
+"zoom_spine": "العمود الفقري",
+"zoom_thigh": "Hip & thigh",
+"zoom_to": "التكبير إلى ¦ Zoom to",
+"zoom_trunk": "الجذع",
+"answered": "{a}/{t} تمت الإجابة ¦ {a}/{t} answered",
+"back": "الخلف ¦ Back",
+"best_here": "الأفضل هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_none": "لا نتيجة محفوظة لهذا الاختيار بعد. ¦ No saved result for this selection yet.",
+"best_test": "أفضل اختبار هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best test here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_test_none": "لم يُجرَّب اختبار هنا بعد. ¦ No test taken here yet.",
+"card_options": "العرض ¦ Display",
+"cleared_meta": "لا شيء محدد ¦ Nothing selected",
+"confirm_msg": "أجبت عن {a} من {n} ({sec}). {what} يُنهي هذا الاختبار، ولن يُحتسب في أفضل نتيجة. ¦ You’ve answered {a} of {n} ({sec}). {what} ends this test, and it won’t count toward your best score.",
+"does": "وظيفته: ¦ What it does:",
+"find": "بحث ¦ Find",
+"find_the": "جِد ¦ Find the",
+"floor_ant": "أمامي ¦ ANTERIOR",
+"floor_l": "يسار ¦ L",
+"floor_r": "يمين ¦ R",
+"from": "المنشأ: ¦ From:",
+"front": "الأمام ¦ Front",
+"hid": "أُخفي {name}. استخدم «إظهار المخفي» لإرجاعه. ¦ Hid the {name}. Use “Show hidden” to bring it back.",
+"hint_name_practice": "اكتب كل اسم؛ والأخطاء الإملائية البسيطة تُقبل. الاسم الجديد عليك يُعرض لتنسخه. وكلما عاد كان العون أقل: حرفه الأول وطوله، ثم طوله، ثم لا شيء. والتلميح يعطي أكثر قليلًا. والخطأ يعود مرتين. ¦ Type each name; close spellings count. A name that is new to you is shown to copy. Each time it comes back you get less help: its first letter and length, then its length, then nothing. A clue gives a little more. A miss comes back twice.",
+"hint_name_test": "كل اسم مرة واحدة، مع الوقت، وبلا تلميحات. تُحفظ أفضل نتيجة في هذا المتصفح. ¦ Every name once, timed, no clues. Your best score is saved in this browser.",
+"hints_off": "التلميحات معطّلة ¦ Hints off",
+"hints_on": "التلميحات مفعّلة ¦ Hints on",
+"keys_name_practice": "<kbd>Enter</kbd> تحقّق · <kbd>Enter</kbd> بلا كتابة: تلميح ¦ <kbd>Enter</kbd> check · <kbd>Enter</kbd> with nothing typed: a clue",
+"keys_name_test": "<kbd>Enter</kbd> تحقّق ¦ <kbd>Enter</kbd> check",
+"keys_quiz": "<kbd>S</kbd> أرِني / تخطٍّ ¦ <kbd>S</kbd> show me / skip",
+"keys_sound": "<kbd>M</kbd> الصوت ¦ <kbd>M</kbd> sound",
+"keys_study": "<kbd>←</kbd> <kbd>→</kbd> السابق / التالي ¦ <kbd>←</kbd> <kbd>→</kbd> previous / next",
+"keys_turn": "<kbd>Ctrl</kbd> أدر العرض 90° ¦ <kbd>Ctrl</kbd> turn the view 90°",
+"layer_auto": "تغيّرت الطبقات لإظهار {name}. ¦ Layers changed to show the {name}.",
+"learned": "{a}/{t} متعلَّم ¦ {a}/{t} learned",
+"look_below": "أسفل ¦ Below",
+"look_from": "انظر من ¦ Look from",
+"look_left": "اليسار ¦ Left",
+"look_right": "اليمين ¦ Right",
+"look_top": "أعلى ¦ Top",
+"name_close": "صحيح. راجع الإملاء ¦ Correct. Check the spelling",
+"name_copy": "جديد: انسخه ¦ New: copy it",
+"name_eyebrow": "سمّه ¦ Name it",
+"name_not": "ليس «{text}». حاول مرة أخرى ¦ Not “{text}”. Try again",
+"name_right": "صحيح ¦ Correct",
+"name_verdict": "{name}: {verdict}",
+"name_wrong": "خطأ ¦ Missed",
+"not_in_quiz": "{area}: هذه المنطقة ليست ضمن هذا الاختبار. ¦ {area}: that area isn’t part of this quiz.",
+"notes_off": "الملاحظات معطّلة ¦ Notes off",
+"notes_on": "الملاحظات مفعّلة ¦ Notes on",
+"nothing_to_study": "لا شيء لدراسته هنا ¦ Nothing to study here",
+"one_arm": "الذراع اليسرى",
+"one_ear": "الأذن اليسرى",
+"one_foot": "القدم اليسرى",
+"one_hand": "اليد اليسرى",
+"one_leg": "الساق اليسرى",
+"one_lowerleg": "أسفل الساق اليسرى",
+"one_shoulder": "الكتف الأيسر",
+"one_thigh": "الفخذ والورك الأيسر",
+"pct": "{n}%",
+"peel_off": "وضع التقشير معطّل. ¦ Peel mode off.",
+"progress": "تعرف {n} من {m} ¦ You know {n} of {m}",
+"r_correct": {
+"one": "صحيح ¦ correct",
+"other": "صحيح ¦ correct"
+},
+"r_first": "من المحاولة الأولى ¦ first try",
+"r_help": "احتاج مساعدة ¦ needed help",
+"r_missed": {
+"one": "خطأ ¦ missed",
+"other": "أخطاء ¦ missed"
+},
+"result_save": "حفظ كصورة ¦ Save as a picture",
+"review_meta": "دقة {acc}% · {time} · أفضل {s}/{t} ¦ {acc}% accuracy · {time} · best {s}/{t}",
+"rp_correct": "صحيح ¦ correct",
+"rp_first": "من المحاولة الأولى ¦ first try",
+"rp_help": "احتاج مساعدة ¦ needed help",
+"rp_missed": "خطأ ¦ missed",
+"set_learned": "تم تعلّم المجموعة ¦ Set learned",
+"show_hidden": {
+"one": "إظهار عظم مخفي واحد ¦ Show {n} hidden bone",
+"two": "إظهار عظمين مخفيين",
+"few": "إظهار {n} عظام مخفية",
+"other": "إظهار العظام المخفية ({n}) ¦ Show {n} hidden bones"
+},
+"show_me": "أرِني ¦ Show me",
+"side_view": "{area}، الجهة اليسرى",
+"skip": "تخطٍّ ¦ Skip",
+"sound_off": "الصوت معطّل ¦ Sound off",
+"sound_on": "الصوت مفعّل ¦ Sound on",
+"study_eyebrow": "استكشاف · {sec} ¦ Explore · {sec}",
+"supplies": "يغذّي: ¦ Supplies:",
+"test_complete": "اكتمل الاختبار ¦ Test complete",
+"test_finished": "انتهى الاختبار ¦ Test finished",
+"thats_the": "هذا هو {name}. ¦ That’s the {name}.",
+"toast_hints_off": "التلميحات معطّلة: الأسماء العلمية وحدها ¦ Hints off: technical names only",
+"toast_hints_on": "التلميحات مفعّلة ¦ Hints on",
+"turn": "أدر 90° ¦ Turn 90°",
+"turn_title": "أدر العرض ربع دورة (Ctrl)",
+"voice_did": "«{text}» ← {view} ¦ “{text}” → {view}",
+"voice_lang": "التعرّف على الكلام لا يدعم لغة هذا المتصفح. ¦ Speech recognition doesn’t support this browser’s language.",
+"voice_need": "الأوامر الصوتية تحتاج Chrome أو Edge أو Safari. Firefox لا يدعم التعرّف على الكلام. ¦ Voice commands need Chrome, Edge or Safari. Firefox doesn’t support speech recognition.",
+"voice_network": "تعذّر الوصول إلى خدمة الكلام. إعادة المحاولة… ¦ Can’t reach the speech service. Retrying…",
+"voice_no_mic": "لم يُعثر على ميكروفون. وصّل واحدًا ثم أعد تفعيل الصوت. ¦ No microphone found. Plug one in, then turn Voice on again.",
+"voice_not_allowed": "الميكروفون محجوب. اسمح به من الأيقونة في شريط العنوان. ¦ Microphone blocked. Allow it from the icon in the address bar. On claude.ai links the microphone isn’t available, so run the page from your own site or computer.",
+"voice_not_cmd": "«{text}» ليس أمرًا ¦ “{text}” isn’t a command",
+"voice_not_in_quiz": "«{text}»: {area} ليست ضمن هذا الاختبار ¦ “{text}”: {area} isn’t part of this quiz",
+"voice_partial": "«{text}»… ¦ “{text}”…",
+"voice_service": "التعرّف على الكلام غير مسموح في هذه الصفحة. شغّل الصفحة من موقعك أو جهازك. ¦ Speech recognition isn’t allowed on this page. Run it from your own site or computer.",
+"what_leave": "مغادرة هذه الصفحة ¦ Leaving this page",
+"what_mode": "الانتقال إلى {mode} ¦ Switching to {mode}",
+"what_restart": "إعادة البدء ¦ Restarting",
+"what_section": "الانتقال إلى {sec} ¦ Switching to {sec}",
+"whole_body": "الجسم كله ¦ Whole body",
+"x_of_y": "{a} من {b} ¦ {a} of {b}",
+"zoom_abdomen": "البطن ¦ Abdomen",
+"zoom_all": "الجسم كله ¦ Whole body",
+"zoom_arm": "الذراع ¦ Arm",
+"zoom_arms": "الذراعان ¦ Arms",
+"zoom_cervical": "العمود الرقبي ¦ Cervical spine",
+"zoom_chest": "الصدر ¦ Chest",
+"zoom_ears": "الأذنان ¦ Ears",
+"zoom_feet": "القدمان ¦ Feet",
+"zoom_foot": "القدم ¦ Foot",
+"zoom_hand": "اليد ¦ Hand",
+"zoom_hands": "اليدان ¦ Hands",
+"zoom_head": "الرأس ¦ Head",
+"zoom_key1_title": "المفتاح 1. Esc يُعيد التصغير أيضًا.",
+"zoom_key_side_title": "المفتاح {k}. اضغطه مرة أخرى للجهتين، ثم اليسرى.",
+"zoom_key_title": "المفتاح {k}. اضغطه مرة أخرى للجهة اليسرى، ثم اليمنى.",
+"zoom_legs": "الساقان ¦ Legs",
+"zoom_lowerleg": "أسفل الساق ¦ Lower leg",
+"zoom_lumbar": "العمود القطني ¦ Lumbar spine",
+"zoom_neck": "الرقبة ¦ Neck",
+"zoom_pelvis": "الحوض ¦ Pelvis",
+"zoom_ribcage": "القفص الصدري ¦ Rib cage",
+"zoom_ribs": "الأضلاع ¦ Ribs",
+"zoom_thoracic": "العمود الصدري ¦ Thoracic spine",
+"zoom_toast": "التكبير: {view} ¦ Zoom: {view}"
+},
+"units": {
+"cn1": [
+"العصب الشمي (I، الشم) ¦ Olfactory nerve (I, smell)",
+"العصب الشمي (I، الشم)"
+],
+"cn2": [
+"العصب البصري (II، الإبصار) ¦ Optic nerve (II, sight)",
+"العصب البصري (II، الإبصار)"
+],
+"cn3": [
+"العصب المحرك للعين (III، معظم حركات العين) ¦ Oculomotor nerve (III, most eye movements)",
+"العصب المحرك للعين (III، معظم حركات العين)"
+],
+"cn4": [
+"العصب البكري (IV، ينظر لأسفل وللداخل) ¦ Trochlear nerve (IV, looks down and in)",
+"العصب البكري (IV، ينظر لأسفل وللداخل)"
+],
+"cn5": [
+"العصب ثلاثي التوائم (V، الجذع) ¦ Trigeminal nerve (V, trunk)",
+"العصب ثلاثي التوائم (V، الجذع)"
+],
+"cn5_sensory_root": [
+"الجذر الحسي للعصب ثلاثي التوائم ¦ Sensory root of the trigeminal nerve",
+"الجذر الحسي للعصب ثلاثي التوائم"
+],
+"cn5_motor_root": [
+"الجذر الحركي للعصب ثلاثي التوائم ¦ Motor root of the trigeminal nerve",
+"الجذر الحركي للعصب ثلاثي التوائم"
+],
+"cn6": [
+"العصب المبعد (VI، ينظر للخارج) ¦ Abducens nerve (VI, looks outward)",
+"العصب المبعد (VI، ينظر للخارج)"
+],
+"cn7": [
+"العصب الوجهي (VII، الجذع) ¦ Facial nerve (VII, trunk)",
+"العصب الوجهي (VII، الجذع)"
+],
+"chorda_tympani": [
+"الحبل الطبلي (فرع التذوق من العصب الوجهي) ¦ Chorda tympani (taste branch of the facial nerve)",
+"الحبل الطبلي (فرع التذوق من العصب الوجهي)"
+],
+"cn8": [
+"العصب الدهليزي القوقعي (VIII، الجذع) ¦ Vestibulocochlear nerve (VIII, trunk)",
+"العصب الدهليزي القوقعي (VIII، الجذع)"
+],
+"vestibular_n": [
+"العصب الدهليزي (التوازن) ¦ Vestibular nerve (balance)",
+"العصب الدهليزي (التوازن)"
+],
+"cochlear_n": [
+"العصب القوقعي (السمع) ¦ Cochlear nerve (hearing)",
+"العصب القوقعي (السمع)"
+],
+"cn9": [
+"العصب البلعومي اللساني (IX، الحلق والتذوق في الخلف) ¦ Glossopharyngeal nerve (IX, throat and taste at the back)",
+"العصب البلعومي اللساني (IX، الحلق والتذوق في الخلف)"
+],
+"cn10": [
+"العصب المبهم (X، العصب الجوّال إلى القلب والأمعاء) ¦ Vagus nerve (X, the wandering nerve to heart and gut)",
+"العصب المبهم (X، العصب الجوّال إلى القلب والأمعاء)"
+],
+"cn11": [
+"العصب الإضافي (XI، يرفع الكتف ويُدير الرأس) ¦ Accessory nerve (XI, shrugs and turns the head)",
+"العصب الإضافي (XI، يرفع الكتف ويُدير الرأس)"
+],
+"cn12": [
+"العصب تحت اللسان (XII، يحرك اللسان) ¦ Hypoglossal nerve (XII, moves the tongue)",
+"العصب تحت اللسان (XII، يحرك اللسان)"
+],
+"ophthalmic_n": [
+"العصب العيني (V1) ¦ Ophthalmic nerve (V1)",
+"العصب العيني (V1)"
+],
+"maxillary_n": [
+"العصب الفكي العلوي (V2) ¦ Maxillary nerve (V2)",
+"العصب الفكي العلوي (V2)"
+],
+"meningeal_maxillary": [
+"الفرع السحائي للعصب الفكي العلوي ¦ Meningeal branch of the maxillary nerve",
+"الفرع السحائي للعصب الفكي العلوي"
+],
+"mandibular_ant_div": [
+"القسم الأمامي للعصب الفكي السفلي (إلى عضلات المضغ) ¦ Anterior division of the mandibular nerve (to the chewing muscles)",
+"القسم الأمامي للعصب الفكي السفلي (إلى عضلات المضغ)"
+],
+"mandibular_post_div": [
+"القسم الخلفي للعصب الفكي السفلي (إلى اللسان والأسنان والذقن) ¦ Posterior division of the mandibular nerve (to tongue, teeth and chin)",
+"القسم الخلفي للعصب الفكي السفلي (إلى اللسان والأسنان والذقن)"
+],
+"buccal_n": [
+"العصب الشدقي (الخد) ¦ Buccal nerve (cheek)",
+"العصب الشدقي (الخد)"
+],
+"lingual_n": [
+"العصب اللساني (الإحساس في اللسان) ¦ Lingual nerve (feeling in the tongue)",
+"العصب اللساني (الإحساس في اللسان)"
+],
+"inferior_alveolar": [
+"العصب السنخي السفلي (الأسنان السفلى، عصب طبيب الأسنان) ¦ Inferior alveolar nerve (lower teeth, the dentist’s nerve)",
+"العصب السنخي السفلي (الأسنان السفلى، عصب طبيب الأسنان)"
+],
+"mental_n": [
+"العصب الذقني (الذقن والشفة السفلى) ¦ Mental nerve (chin and lower lip)",
+"العصب الذقني (الذقن والشفة السفلى)"
+],
+"n_mylohyoid": [
+"العصب إلى العضلة الفكية اللامية (أرضية الفم) ¦ Nerve to the mylohyoid (floor of the mouth)",
+"العصب إلى العضلة الفكية اللامية (أرضية الفم)"
+],
+"anterior_root": [
+"الجذور الأمامية للأعصاب الشوكية (حركية، خارجة من النخاع) ¦ Anterior roots of the spinal nerves (motor, out of the cord)",
+"الجذور الأمامية للأعصاب الشوكية (حركية، خارجة من النخاع)"
+],
+"posterior_root": [
+"الجذور الخلفية للأعصاب الشوكية (حسية، داخلة إلى النخاع) ¦ Posterior roots of the spinal nerves (sensory, into the cord)",
+"الجذور الخلفية للأعصاب الشوكية (حسية، داخلة إلى النخاع)"
+],
+"cauda_equina": [
+"ذيل الفرس (الجذور أسفل النخاع) ¦ Cauda equina (the horse’s tail of roots below the cord)",
+"ذيل الفرس (الجذور أسفل النخاع)"
+],
+"intercostal_nn": [
+"الأعصاب الوربية (بين الأضلاع) ¦ Intercostal nerves (between the ribs)",
+"الأعصاب الوربية (بين الأضلاع)"
+],
+"sympathetic_trunk": [
+"الجذع الودي ¦ Sympathetic trunk",
+"الجذع الودي"
+],
+"sympathetic_ganglia": [
+"عقد الجذع الودي (حبيبات السلسلة) ¦ Ganglia of the sympathetic trunk (the beads on the chain)",
+"عقد الجذع الودي (حبيبات السلسلة)"
+],
+"sympathetic_nn": [
+"الأعصاب الودية (فروع من الجذع) ¦ Sympathetic nerves (branches off the trunk)",
+"الأعصاب الودية (فروع من الجذع)"
+],
+"iliohypogastric": [
+"العصب الحرقفي الخاضع (جدار البطن السفلي) ¦ Iliohypogastric nerve (lower belly wall)",
+"العصب الحرقفي الخاضع (جدار البطن السفلي)"
+],
+"ilioinguinal": [
+"العصب الحرقفي الأربي (الأربية) ¦ Ilioinguinal nerve (groin)",
+"العصب الحرقفي الأربي (الأربية)"
+],
+"genitofemoral_n": [
+"العصب التناسلي الفخذي (الجذع) ¦ Genitofemoral nerve (trunk)",
+"العصب التناسلي الفخذي (الجذع)"
+],
+"genital_br": [
+"الفرع التناسلي للعصب التناسلي الفخذي ¦ Genital branch of the genitofemoral nerve",
+"الفرع التناسلي للعصب التناسلي الفخذي"
+],
+"femoral_br_gf": [
+"الفرع الفخذي للعصب التناسلي الفخذي (الجلد أسفل ثنية الأربية) ¦ Femoral branch of the genitofemoral nerve (skin below the groin crease)",
+"الفرع الفخذي للعصب التناسلي الفخذي (الجلد أسفل ثنية الأربية)"
+],
+"pudendal": [
+"العصب الفرجي (العجان) ¦ Pudendal nerve (the perineum)",
+"العصب الفرجي (العجان)"
+],
+"bp_roots": [
+"جذور الضفيرة العضدية (C5–T1) ¦ Roots of the brachial plexus (C5–T1)",
+"جذور الضفيرة العضدية (C5–T1)"
+],
+"bp_sup_trunk": [
+"الجذع العلوي للضفيرة العضدية (C5–C6) ¦ Superior trunk of the brachial plexus (C5–C6)",
+"الجذع العلوي للضفيرة العضدية (C5–C6)"
+],
+"bp_mid_trunk": [
+"الجذع المتوسط للضفيرة العضدية (C7) ¦ Middle trunk of the brachial plexus (C7)",
+"الجذع المتوسط للضفيرة العضدية (C7)"
+],
+"bp_inf_trunk": [
+"الجذع السفلي للضفيرة العضدية (C8–T1) ¦ Inferior trunk of the brachial plexus (C8–T1)",
+"الجذع السفلي للضفيرة العضدية (C8–T1)"
+],
+"bp_sup_ant": [
+"القسم الأمامي للجذع العلوي ¦ Anterior division of the superior trunk",
+"القسم الأمامي للجذع العلوي"
+],
+"bp_sup_post": [
+"القسم الخلفي للجذع العلوي ¦ Posterior division of the superior trunk",
+"القسم الخلفي للجذع العلوي"
+],
+"bp_mid_ant": [
+"القسم الأمامي للجذع المتوسط ¦ Anterior division of the middle trunk",
+"القسم الأمامي للجذع المتوسط"
+],
+"bp_mid_post": [
+"القسم الخلفي للجذع المتوسط ¦ Posterior division of the middle trunk",
+"القسم الخلفي للجذع المتوسط"
+],
+"bp_inf_ant": [
+"القسم الأمامي للجذع السفلي ¦ Anterior division of the inferior trunk",
+"القسم الأمامي للجذع السفلي"
+],
+"bp_inf_post": [
+"القسم الخلفي للجذع السفلي ¦ Posterior division of the inferior trunk",
+"القسم الخلفي للجذع السفلي"
+],
+"posterior_cord": [
+"الحبل الخلفي للضفيرة العضدية (يعطي العصب الكعبري والإبطي) ¦ Posterior cord of the brachial plexus (gives the radial and axillary nerves)",
+"الحبل الخلفي للضفيرة العضدية (يعطي العصب الكعبري والإبطي)"
+],
+"dorsal_scapular": [
+"العصب الكتفي الظهري (المعينية) ¦ Dorsal scapular nerve (rhomboids)",
+"العصب الكتفي الظهري (المعينية)"
+],
+"long_thoracic": [
+"العصب الصدري الطويل (المنشارية الأمامية، لوح الكتف المجنح) ¦ Long thoracic nerve (serratus anterior, winged scapula)",
+"العصب الصدري الطويل (المنشارية الأمامية، لوح الكتف المجنح)"
+],
+"suprascapular": [
+"العصب فوق الكتفية (فوق الشوكية وتحت الشوكية) ¦ Suprascapular nerve (supraspinatus and infraspinatus)",
+"العصب فوق الكتفية (فوق الشوكية وتحت الشوكية)"
+],
+"subclavian_n": [
+"العصب تحت الترقوي (العضلة تحت الترقوة) ¦ Subclavian nerve (the subclavius muscle)",
+"العصب تحت الترقوي (العضلة تحت الترقوة)"
+],
+"lateral_pectoral": [
+"العصب الصدري الوحشي (الصدرية الكبرى) ¦ Lateral pectoral nerve (pec major)",
+"العصب الصدري الوحشي (الصدرية الكبرى)"
+],
+"medial_pectoral": [
+"العصب الصدري الإنسي (الصدرية الصغرى والكبرى) ¦ Medial pectoral nerve (pec minor and major)",
+"العصب الصدري الإنسي (الصدرية الصغرى والكبرى)"
+],
+"sup_subscapular": [
+"العصب تحت الكتفية العلوي (تحت الكتفية) ¦ Superior subscapular nerve (subscapularis)",
+"العصب تحت الكتفية العلوي (تحت الكتفية)"
+],
+"inf_subscapular": [
+"العصب تحت الكتفية السفلي (تحت الكتفية والمدورة الكبرى) ¦ Inferior subscapular nerve (subscapularis and teres major)",
+"العصب تحت الكتفية السفلي (تحت الكتفية والمدورة الكبرى)"
+],
+"thoracodorsal": [
+"العصب الصدري الظهري (الظهرية العريضة) ¦ Thoracodorsal nerve (lats)",
+"العصب الصدري الظهري (الظهرية العريضة)"
+],
+"axillary_n": [
+"العصب الإبطي (الجذع) ¦ Axillary nerve (trunk)",
+"العصب الإبطي (الجذع)"
+],
+"axillary_muscular": [
+"الفروع العضلية للعصب الإبطي (الدالية، المدورة الصغرى) ¦ Muscular branches of the axillary nerve (deltoid, teres minor)",
+"الفروع العضلية للعصب الإبطي (الدالية، المدورة الصغرى)"
+],
+"sup_lat_brachial_cut": [
+"العصب الجلدي العضدي الوحشي العلوي (الجلد فوق الدالية) ¦ Superior lateral brachial cutaneous nerve (skin over the deltoid)",
+"العصب الجلدي العضدي الوحشي العلوي (الجلد فوق الدالية)"
+],
+"musculocutaneous_n": [
+"العصب العضلي الجلدي (الجذع) ¦ Musculocutaneous nerve (trunk)",
+"العصب العضلي الجلدي (الجذع)"
+],
+"lat_antebrachial_cut": [
+"العصب الجلدي الساعدي الوحشي (جلد الساعد الخارجي) ¦ Lateral antebrachial cutaneous nerve (outer forearm skin)",
+"العصب الجلدي الساعدي الوحشي (جلد الساعد الخارجي)"
+],
+"median_n": [
+"العصب المتوسط (الجذع) ¦ Median nerve (trunk)",
+"العصب المتوسط (الجذع)"
+],
+"ulnar_n": [
+"العصب الزندي (الجذع) ¦ Ulnar nerve (trunk)",
+"العصب الزندي (الجذع)"
+],
+"radial_n": [
+"العصب الكعبري (الجذع) ¦ Radial nerve (trunk)",
+"العصب الكعبري (الجذع)"
+],
+"radial_muscular": [
+"الفروع العضلية للعصب الكعبري (ثلاثية الرؤوس) ¦ Muscular branches of the radial nerve (triceps)",
+"الفروع العضلية للعصب الكعبري (ثلاثية الرؤوس)"
+],
+"inf_lat_brachial_cut": [
+"العصب الجلدي العضدي الوحشي السفلي (جلد الذراع السفلي الخارجي) ¦ Inferior lateral brachial cutaneous nerve (outer lower arm skin)",
+"العصب الجلدي العضدي الوحشي السفلي (جلد الذراع السفلي الخارجي)"
+],
+"post_antebrachial_cut": [
+"العصب الجلدي الساعدي الخلفي (جلد ظهر الساعد) ¦ Posterior antebrachial cutaneous nerve (back of the forearm skin)",
+"العصب الجلدي الساعدي الخلفي (جلد ظهر الساعد)"
+],
+"medial_brachial_cut": [
+"العصب الجلدي العضدي الإنسي (جلد الذراع الداخلي) ¦ Medial brachial cutaneous nerve (inner upper arm skin)",
+"العصب الجلدي العضدي الإنسي (جلد الذراع الداخلي)"
+],
+"med_antebrachial_cut_n": [
+"العصب الجلدي الساعدي الإنسي (الجذع) ¦ Medial antebrachial cutaneous nerve (trunk)",
+"العصب الجلدي الساعدي الإنسي (الجذع)"
+],
+"med_antebrachial_ant": [
+"الفرع الأمامي للعصب الجلدي الساعدي الإنسي ¦ Anterior branch of the medial antebrachial cutaneous nerve",
+"الفرع الأمامي للعصب الجلدي الساعدي الإنسي"
+],
+"med_antebrachial_post": [
+"الفرع الخلفي للعصب الجلدي الساعدي الإنسي ¦ Posterior branch of the medial antebrachial cutaneous nerve",
+"الفرع الخلفي للعصب الجلدي الساعدي الإنسي"
+],
+"ant_interosseous": [
+"العصب بين العظمي الأمامي (قابضات الساعد العميقة) ¦ Anterior interosseous nerve (deep forearm flexors)",
+"العصب بين العظمي الأمامي (قابضات الساعد العميقة)"
+],
+"median_muscular": [
+"الفروع العضلية للعصب المتوسط (قابضات الساعد، عضلات الإبهام) ¦ Muscular branches of the median nerve (forearm flexors, thumb muscles)",
+"الفروع العضلية للعصب المتوسط (قابضات الساعد، عضلات الإبهام)"
+],
+"palmar_br_median": [
+"الفرع الراحي للعصب المتوسط (جلد الراحة) ¦ Palmar branch of the median nerve (skin of the palm)",
+"الفرع الراحي للعصب المتوسط (جلد الراحة)"
+],
+"common_palmar_median": [
+"الفروع الراحية الرقمية المشتركة للعصب المتوسط ¦ Common palmar digital branches of the median nerve",
+"الفروع الراحية الرقمية المشتركة للعصب المتوسط"
+],
+"proper_palmar_median": [
+"الفروع الراحية الرقمية الخاصة للعصب المتوسط (من الإبهام إلى نصف البنصر) ¦ Proper palmar digital branches of the median nerve (thumb to half the ring finger)",
+"الفروع الراحية الرقمية الخاصة للعصب المتوسط (من الإبهام إلى نصف البنصر)"
+],
+"median_ulnar_comm": [
+"الفرع الموصل بين العصب المتوسط والزندي ¦ Communicating branch between the median and ulnar nerves",
+"الفرع الموصل بين العصب المتوسط والزندي"
+],
+"ulnar_muscular": [
+"الفروع العضلية للعصب الزندي (قابضة الرسغ الزندية) ¦ Muscular branches of the ulnar nerve (flexor carpi ulnaris)",
+"الفروع العضلية للعصب الزندي (قابضة الرسغ الزندية)"
+],
+"palmar_br_ulnar": [
+"الفرع الراحي للعصب الزندي ¦ Palmar branch of the ulnar nerve",
+"الفرع الراحي للعصب الزندي"
+],
+"dorsal_br_ulnar": [
+"الفرع الظهري للعصب الزندي (ظهر اليد) ¦ Dorsal branch of the ulnar nerve (back of the hand)",
+"الفرع الظهري للعصب الزندي (ظهر اليد)"
+],
+"dorsal_digital_ulnar": [
+"الفروع الظهرية الرقمية للعصب الزندي ¦ Dorsal digital branches of the ulnar nerve",
+"الفروع الظهرية الرقمية للعصب الزندي"
+],
+"superficial_br_ulnar": [
+"الفرع السطحي للعصب الزندي (جلد جانب الخنصر) ¦ Superficial branch of the ulnar nerve (skin of the little finger side)",
+"الفرع السطحي للعصب الزندي (جلد جانب الخنصر)"
+],
+"deep_br_ulnar": [
+"الفرع العميق للعصب الزندي (عضلات اليد الصغيرة) ¦ Deep branch of the ulnar nerve (the small hand muscles)",
+"الفرع العميق للعصب الزندي (عضلات اليد الصغيرة)"
+],
+"common_palmar_ulnar": [
+"الفروع الراحية الرقمية المشتركة للعصب الزندي ¦ Common palmar digital branches of the ulnar nerve",
+"الفروع الراحية الرقمية المشتركة للعصب الزندي"
+],
+"proper_palmar_ulnar": [
+"الفروع الراحية الرقمية الخاصة للعصب الزندي (الخنصر ونصف البنصر) ¦ Proper palmar digital branches of the ulnar nerve (little finger, half the ring finger)",
+"الفروع الراحية الرقمية الخاصة للعصب الزندي (الخنصر ونصف البنصر)"
+],
+"deep_br_radial": [
+"الفرع العميق للعصب الكعبري (إلى العضلة الباسطة) ¦ Deep branch of the radial nerve (into the supinator)",
+"الفرع العميق للعصب الكعبري (إلى العضلة الباسطة)"
+],
+"post_interosseous": [
+"العصب بين العظمي الخلفي (باسطات الساعد) ¦ Posterior interosseous nerve (forearm extensors)",
+"العصب بين العظمي الخلفي (باسطات الساعد)"
+],
+"superficial_br_radial": [
+"الفرع السطحي للعصب الكعبري (ظهر جانب الإبهام) ¦ Superficial branch of the radial nerve (back of the thumb side)",
+"الفرع السطحي للعصب الكعبري (ظهر جانب الإبهام)"
+],
+"dorsal_digital_radial": [
+"الفروع الظهرية الرقمية للعصب الكعبري ¦ Dorsal digital branches of the radial nerve",
+"الفروع الظهرية الرقمية للعصب الكعبري"
+],
+"femoral_n": [
+"العصب الفخذي (الجذع) ¦ Femoral nerve (trunk)",
+"العصب الفخذي (الجذع)"
+],
+"ant_cut_femoral": [
+"الفروع الجلدية الأمامية للعصب الفخذي (جلد مقدمة الفخذ) ¦ Anterior cutaneous branches of the femoral nerve (front-of-thigh skin)",
+"الفروع الجلدية الأمامية للعصب الفخذي (جلد مقدمة الفخذ)"
+],
+"lat_fem_cut": [
+"العصب الجلدي الفخذي الوحشي (جلد الفخذ الخارجي) ¦ Lateral femoral cutaneous nerve (outer-thigh skin)",
+"العصب الجلدي الفخذي الوحشي (جلد الفخذ الخارجي)"
+],
+"obturator_n": [
+"العصب السدادي (الجذع) ¦ Obturator nerve (trunk)",
+"العصب السدادي (الجذع)"
+],
+"obturator_ant": [
+"الفرع الأمامي للعصب السدادي ¦ Anterior branch of the obturator nerve",
+"الفرع الأمامي للعصب السدادي"
+],
+"obturator_post": [
+"الفرع الخلفي للعصب السدادي ¦ Posterior branch of the obturator nerve",
+"الفرع الخلفي للعصب السدادي"
+],
+"sciatic": [
+"العصب الوركي (العصب الكبير نزولًا في خلف الفخذ) ¦ Sciatic nerve (the big nerve down the back of the thigh)",
+"العصب الوركي (العصب الكبير نزولًا في خلف الفخذ)"
+],
+"post_fem_cut_n": [
+"العصب الجلدي الفخذي الخلفي (الجذع) ¦ Posterior femoral cutaneous nerve (trunk)",
+"العصب الجلدي الفخذي الخلفي (الجذع)"
+],
+"post_fem_cut_ant_root": [
+"الجذر الأمامي للعصب الجلدي الفخذي الخلفي ¦ Anterior root of the posterior femoral cutaneous nerve",
+"الجذر الأمامي للعصب الجلدي الفخذي الخلفي"
+],
+"post_fem_cut_post_root": [
+"الجذر الخلفي للعصب الجلدي الفخذي الخلفي ¦ Posterior root of the posterior femoral cutaneous nerve",
+"الجذر الخلفي للعصب الجلدي الفخذي الخلفي"
+],
+"superior_gluteal": [
+"العصب الألوي العلوي (الألوية المتوسطة والصغرى، عصب هبوط الورك) ¦ Superior gluteal nerve (glute med and min, the hip-drop nerve)",
+"العصب الألوي العلوي (الألوية المتوسطة والصغرى، عصب هبوط الورك)"
+],
+"n_piriformis": [
+"العصب إلى العضلة الكمثرية ¦ Nerve to the piriformis",
+"العصب إلى العضلة الكمثرية"
+],
+"n_quadratus_femoris": [
+"العصب إلى العضلة المربعة الفخذية ¦ Nerve to the quadratus femoris",
+"العصب إلى العضلة المربعة الفخذية"
+],
+"saphenous_n": [
+"العصب الصافن (الجذع) ¦ Saphenous nerve (trunk)",
+"العصب الصافن (الجذع)"
+],
+"infrapatellar_saph": [
+"الفرع تحت الرضفي للعصب الصافن (الجلد أسفل الرضفة) ¦ Infrapatellar branch of the saphenous nerve (skin below the kneecap)",
+"الفرع تحت الرضفي للعصب الصافن (الجلد أسفل الرضفة)"
+],
+"medial_crural_cut": [
+"الفروع الجلدية الساقية الإنسية للعصب الصافن (جلد الساق الداخلي) ¦ Medial crural cutaneous branches of the saphenous nerve (inner shin skin)",
+"الفروع الجلدية الساقية الإنسية للعصب الصافن (جلد الساق الداخلي)"
+],
+"tibial_n": [
+"العصب الظنبوبي (الجذع) ¦ Tibial nerve (trunk)",
+"العصب الظنبوبي (الجذع)"
+],
+"medial_sural_cut": [
+"العصب الجلدي الربلي الإنسي (من الظنبوبي، يتصل بالربلي) ¦ Medial sural cutaneous nerve (from the tibial, joins the sural)",
+"العصب الجلدي الربلي الإنسي (من الظنبوبي، يتصل بالربلي)"
+],
+"common_fibular_n": [
+"العصب الشظوي المشترك (الجذع، حول عنق الشظية) ¦ Common fibular nerve (trunk, round the neck of the fibula)",
+"العصب الشظوي المشترك (الجذع، حول عنق الشظية)"
+],
+"sural_comm": [
+"الفرع الربلي الموصل للعصب الشظوي المشترك ¦ Sural communicating branch of the common fibular nerve",
+"الفرع الربلي الموصل للعصب الشظوي المشترك"
+],
+"sural_n": [
+"العصب الربلي (الجذع) ¦ Sural nerve (trunk)",
+"العصب الربلي (الجذع)"
+],
+"superficial_fibular_n": [
+"العصب الشظوي السطحي (الجذع) ¦ Superficial fibular nerve (trunk)",
+"العصب الشظوي السطحي (الجذع)"
+],
+"deep_fibular_n": [
+"العصب الشظوي العميق (الجذع) ¦ Deep fibular nerve (trunk)",
+"العصب الشظوي العميق (الجذع)"
+],
+"deep_fibular_muscular": [
+"الفروع العضلية للعصب الشظوي العميق (الظنبوبية الأمامية، باسطات الأصابع) ¦ Muscular branches of the deep fibular nerve (tibialis anterior, toe extensors)",
+"الفروع العضلية للعصب الشظوي العميق (الظنبوبية الأمامية، باسطات الأصابع)"
+],
+"medial_dorsal_cut_foot": [
+"العصب الجلدي الظهري الإنسي للقدم ¦ Medial dorsal cutaneous nerve of the foot",
+"العصب الجلدي الظهري الإنسي للقدم"
+],
+"intermediate_dorsal_cut_foot": [
+"العصب الجلدي الظهري المتوسط للقدم ¦ Intermediate dorsal cutaneous nerve of the foot",
+"العصب الجلدي الظهري المتوسط للقدم"
+],
+"dorsal_digital_sup_fib": [
+"الفروع الظهرية الرقمية للعصب الشظوي السطحي ¦ Dorsal digital branches of the superficial fibular nerve",
+"الفروع الظهرية الرقمية للعصب الشظوي السطحي"
+],
+"dorsal_digital_deep_fib": [
+"الفروع الظهرية الرقمية للعصب الشظوي العميق (بين إبهام القدم والإصبع الثاني) ¦ Dorsal digital branches of the deep fibular nerve (the web between the big and second toes)",
+"الفروع الظهرية الرقمية للعصب الشظوي العميق (بين إبهام القدم والإصبع الثاني)"
+],
+"medial_plantar_n": [
+"العصب الأخمصي الإنسي (الجذع) ¦ Medial plantar nerve (trunk)",
+"العصب الأخمصي الإنسي (الجذع)"
+],
+"common_plantar_medial": [
+"الفروع الأخمصية الرقمية المشتركة للعصب الأخمصي الإنسي ¦ Common plantar digital branches of the medial plantar nerve",
+"الفروع الأخمصية الرقمية المشتركة للعصب الأخمصي الإنسي"
+],
+"proper_plantar_medial": [
+"الفروع الأخمصية الرقمية الخاصة للعصب الأخمصي الإنسي (إبهام القدم إلى نصف الرابع) ¦ Proper plantar digital branches of the medial plantar nerve (big toe to half the fourth)",
+"الفروع الأخمصية الرقمية الخاصة للعصب الأخمصي الإنسي (إبهام القدم إلى نصف الرابع)"
+],
+"lateral_plantar_n": [
+"العصب الأخمصي الوحشي (الجذع) ¦ Lateral plantar nerve (trunk)",
+"العصب الأخمصي الوحشي (الجذع)"
+],
+"common_plantar_lateral": [
+"الفروع الأخمصية الرقمية المشتركة للعصب الأخمصي الوحشي ¦ Common plantar digital branches of the lateral plantar nerve",
+"الفروع الأخمصية الرقمية المشتركة للعصب الأخمصي الوحشي"
+],
+"proper_plantar_lateral": [
+"الفروع الأخمصية الرقمية الخاصة للعصب الأخمصي الوحشي (الخنصر ونصف الرابع) ¦ Proper plantar digital branches of the lateral plantar nerve (little toe, half the fourth)",
+"الفروع الأخمصية الرقمية الخاصة للعصب الأخمصي الوحشي (الخنصر ونصف الرابع)"
+]
+},
+"groups": {
+"cn1": [
+"العصب الشمي (I، الشم) ¦ Olfactory nerve (I, smell)",
+"العصب الشمي (I، الشم)"
+],
+"cn2": [
+"العصب البصري (II، الإبصار) ¦ Optic nerve (II, sight)",
+"العصب البصري (II، الإبصار)"
+],
+"cn3": [
+"العصب المحرك للعين (III، معظم حركات العين) ¦ Oculomotor nerve (III, most eye movements)",
+"العصب المحرك للعين (III، معظم حركات العين)"
+],
+"cn4": [
+"العصب البكري (IV، ينظر لأسفل وللداخل) ¦ Trochlear nerve (IV, looks down and in)",
+"العصب البكري (IV، ينظر لأسفل وللداخل)"
+],
+"trigeminal": [
+"العصب ثلاثي التوائم (V، الجذع) ¦ Trigeminal nerve (V, feeling in the face, chewing)",
+"العصب ثلاثي التوائم (V، الجذع)"
+],
+"cn6": [
+"العصب المبعد (VI، ينظر للخارج) ¦ Abducens nerve (VI, looks outward)",
+"العصب المبعد (VI، ينظر للخارج)"
+],
+"facial": [
+"العصب الوجهي (VII، الجذع) ¦ Facial nerve (VII, face movement, taste)",
+"العصب الوجهي (VII، الجذع)"
+],
+"vestibulocochlear": [
+"العصب الدهليزي القوقعي (VIII، الجذع) ¦ Vestibulocochlear nerve (VIII, hearing and balance)",
+"العصب الدهليزي القوقعي (VIII، الجذع)"
+],
+"cn9": [
+"العصب البلعومي اللساني (IX، الحلق والتذوق في الخلف) ¦ Glossopharyngeal nerve (IX, throat and taste at the back)",
+"العصب البلعومي اللساني (IX، الحلق والتذوق في الخلف)"
+],
+"cn10": [
+"العصب المبهم (X، العصب الجوّال إلى القلب والأمعاء) ¦ Vagus nerve (X, the wandering nerve to heart and gut)",
+"العصب المبهم (X، العصب الجوّال إلى القلب والأمعاء)"
+],
+"cn11": [
+"العصب الإضافي (XI، يرفع الكتف ويُدير الرأس) ¦ Accessory nerve (XI, shrugs and turns the head)",
+"العصب الإضافي (XI، يرفع الكتف ويُدير الرأس)"
+],
+"cn12": [
+"العصب تحت اللسان (XII، يحرك اللسان) ¦ Hypoglossal nerve (XII, moves the tongue)",
+"العصب تحت اللسان (XII، يحرك اللسان)"
+],
+"ophthalmic": [
+"العصب العيني (V1) ¦ Ophthalmic nerve (V1, forehead and eye)",
+"العصب العيني (V1)"
+],
+"maxillary": [
+"العصب الفكي العلوي (V2) ¦ Maxillary nerve (V2, cheek and upper teeth)",
+"العصب الفكي العلوي (V2)"
+],
+"mandibular": [
+"القسم الأمامي للعصب الفكي السفلي (إلى عضلات المضغ) ¦ Mandibular nerve (V3, jaw, lower teeth, chewing muscles)",
+"القسم الأمامي للعصب الفكي السفلي (إلى عضلات المضغ)"
+],
+"spinal_roots": [
+"الجذور الأمامية للأعصاب الشوكية (حركية، خارجة من النخاع) ¦ Roots of the spinal nerves",
+"الجذور الأمامية للأعصاب الشوكية (حركية، خارجة من النخاع)"
+],
+"cauda_equina": [
+"ذيل الفرس (الجذور أسفل النخاع) ¦ Cauda equina (the horse’s tail of roots below the cord)",
+"ذيل الفرس (الجذور أسفل النخاع)"
+],
+"intercostal_nn": [
+"الأعصاب الوربية (بين الأضلاع) ¦ Intercostal nerves (between the ribs)",
+"الأعصاب الوربية (بين الأضلاع)"
+],
+"sympathetic": [
+"الجذع الودي ¦ Sympathetic trunk (the fight-or-flight chain)",
+"الجذع الودي"
+],
+"iliohypogastric": [
+"العصب الحرقفي الخاضع (جدار البطن السفلي) ¦ Iliohypogastric nerve (lower belly wall)",
+"العصب الحرقفي الخاضع (جدار البطن السفلي)"
+],
+"ilioinguinal": [
+"العصب الحرقفي الأربي (الأربية) ¦ Ilioinguinal nerve (groin)",
+"العصب الحرقفي الأربي (الأربية)"
+],
+"genitofemoral": [
+"العصب التناسلي الفخذي (الجذع) ¦ Genitofemoral nerve",
+"العصب التناسلي الفخذي (الجذع)"
+],
+"pudendal": [
+"العصب الفرجي (العجان) ¦ Pudendal nerve (the perineum)",
+"العصب الفرجي (العجان)"
+],
+"bp_roots": [
+"جذور الضفيرة العضدية (C5–T1) ¦ Roots of the brachial plexus (C5–T1)",
+"جذور الضفيرة العضدية (C5–T1)"
+],
+"bp_trunks": [
+"الجذع العلوي للضفيرة العضدية (C5–C6) ¦ Trunks of the brachial plexus (superior, middle, inferior)",
+"الجذع العلوي للضفيرة العضدية (C5–C6)"
+],
+"posterior_cord": [
+"الحبل الخلفي للضفيرة العضدية (يعطي العصب الكعبري والإبطي) ¦ Posterior cord of the brachial plexus (gives the radial and axillary nerves)",
+"الحبل الخلفي للضفيرة العضدية (يعطي العصب الكعبري والإبطي)"
+],
+"dorsal_scapular": [
+"العصب الكتفي الظهري (المعينية) ¦ Dorsal scapular nerve (rhomboids)",
+"العصب الكتفي الظهري (المعينية)"
+],
+"long_thoracic": [
+"العصب الصدري الطويل (المنشارية الأمامية، لوح الكتف المجنح) ¦ Long thoracic nerve (serratus anterior, winged scapula)",
+"العصب الصدري الطويل (المنشارية الأمامية، لوح الكتف المجنح)"
+],
+"suprascapular": [
+"العصب فوق الكتفية (فوق الشوكية وتحت الشوكية) ¦ Suprascapular nerve (supraspinatus and infraspinatus)",
+"العصب فوق الكتفية (فوق الشوكية وتحت الشوكية)"
+],
+"subclavian_n": [
+"العصب تحت الترقوي (العضلة تحت الترقوة) ¦ Subclavian nerve (the subclavius muscle)",
+"العصب تحت الترقوي (العضلة تحت الترقوة)"
+],
+"pectoral_nn": [
+"العصب الصدري الوحشي (الصدرية الكبرى) ¦ Pectoral nerves (medial and lateral)",
+"العصب الصدري الوحشي (الصدرية الكبرى)"
+],
+"subscapular_nn": [
+"العصب تحت الكتفية العلوي (تحت الكتفية) ¦ Subscapular and thoracodorsal nerves",
+"العصب تحت الكتفية العلوي (تحت الكتفية)"
+],
+"axillary": [
+"العصب الإبطي (الجذع) ¦ Axillary nerve (deltoid and shoulder skin)",
+"العصب الإبطي (الجذع)"
+],
+"musculocutaneous": [
+"العصب العضلي الجلدي (الجذع) ¦ Musculocutaneous nerve (biceps nerve)",
+"العصب العضلي الجلدي (الجذع)"
+],
+"median": [
+"العصب المتوسط (الجذع) ¦ Median nerve (carpal-tunnel nerve)",
+"العصب المتوسط (الجذع)"
+],
+"ulnar": [
+"العصب الزندي (الجذع) ¦ Ulnar nerve (funny-bone nerve)",
+"العصب الزندي (الجذع)"
+],
+"radial": [
+"العصب الكعبري (الجذع) ¦ Radial nerve (wrist-drop nerve)",
+"العصب الكعبري (الجذع)"
+],
+"medial_brachial_cut": [
+"العصب الجلدي العضدي الإنسي (جلد الذراع الداخلي) ¦ Medial brachial cutaneous nerve (inner upper arm skin)",
+"العصب الجلدي العضدي الإنسي (جلد الذراع الداخلي)"
+],
+"med_antebrachial_cut": [
+"العصب الجلدي الساعدي الإنسي (الجذع) ¦ Medial antebrachial cutaneous nerve (inner forearm skin)",
+"العصب الجلدي الساعدي الإنسي (الجذع)"
+],
+"femoral": [
+"العصب الفخذي (الجذع) ¦ Femoral nerve (quads nerve)",
+"العصب الفخذي (الجذع)"
+],
+"lat_fem_cut": [
+"العصب الجلدي الفخذي الوحشي (جلد الفخذ الخارجي) ¦ Lateral femoral cutaneous nerve (outer-thigh skin)",
+"العصب الجلدي الفخذي الوحشي (جلد الفخذ الخارجي)"
+],
+"obturator": [
+"العصب السدادي (الجذع) ¦ Obturator nerve (inner-thigh nerve)",
+"العصب السدادي (الجذع)"
+],
+"sciatic": [
+"العصب الوركي (العصب الكبير نزولًا في خلف الفخذ) ¦ Sciatic nerve (the big nerve down the back of the thigh)",
+"العصب الوركي (العصب الكبير نزولًا في خلف الفخذ)"
+],
+"post_fem_cut": [
+"العصب الجلدي الفخذي الخلفي (الجذع) ¦ Posterior femoral cutaneous nerve (back-of-thigh skin)",
+"العصب الجلدي الفخذي الخلفي (الجذع)"
+],
+"superior_gluteal": [
+"العصب الألوي العلوي (الألوية المتوسطة والصغرى، عصب هبوط الورك) ¦ Superior gluteal nerve (glute med and min, the hip-drop nerve)",
+"العصب الألوي العلوي (الألوية المتوسطة والصغرى، عصب هبوط الورك)"
+],
+"n_piriformis": [
+"العصب إلى العضلة الكمثرية ¦ Nerve to the piriformis",
+"العصب إلى العضلة الكمثرية"
+],
+"n_quadratus_femoris": [
+"العصب إلى العضلة المربعة الفخذية ¦ Nerve to the quadratus femoris",
+"العصب إلى العضلة المربعة الفخذية"
+],
+"saphenous": [
+"العصب الصافن (الجذع) ¦ Saphenous nerve (inner shin skin)",
+"العصب الصافن (الجذع)"
+],
+"tibial": [
+"العصب الظنبوبي (الجذع) ¦ Tibial nerve (calf and sole)",
+"العصب الظنبوبي (الجذع)"
+],
+"common_fibular": [
+"العصب الشظوي المشترك (الجذع، حول عنق الشظية) ¦ Common fibular nerve (foot-drop nerve)",
+"العصب الشظوي المشترك (الجذع، حول عنق الشظية)"
+],
+"sural": [
+"العصب الربلي (الجذع) ¦ Sural nerve (outer ankle skin)",
+"العصب الربلي (الجذع)"
+],
+"superficial_fibular": [
+"العصب الشظوي السطحي (الجذع) ¦ Superficial fibular nerve (top-of-foot skin)",
+"العصب الشظوي السطحي (الجذع)"
+],
+"deep_fibular": [
+"العصب الشظوي العميق (الجذع) ¦ Deep fibular nerve (lifts the foot)",
+"العصب الشظوي العميق (الجذع)"
+],
+"medial_plantar": [
+"العصب الأخمصي الإنسي (الجذع) ¦ Medial plantar nerve (inner sole)",
+"العصب الأخمصي الإنسي (الجذع)"
+],
+"lateral_plantar": [
+"العصب الأخمصي الوحشي (الجذع) ¦ Lateral plantar nerve (outer sole)",
+"العصب الأخمصي الوحشي (الجذع)"
+]
+},
+"regions": {
+"head": "الرأس والرقبة ¦ Head & neck",
+"torso": "الجذع ¦ Torso",
+"arm": "الذراع ¦ Arm",
+"leg": "الساق ¦ Leg"
+},
+"subs": {
+"cranial": "الأعصاب القحفية ¦ Cranial nerves",
+"face": "الوجه والفك ¦ Face & jaw",
+"spine": "النخاع الشوكي والجذور ¦ Spinal cord & roots",
+"chest": "الصدر ¦ Chest",
+"pelvis": "البطن والحوض ¦ Abdomen & pelvis",
+"plexus": "الضفيرة العضدية ¦ Brachial plexus",
+"upperarm": "الكتف والذراع ¦ Shoulder & arm",
+"hand": "الساعد واليد ¦ Forearm & hand",
+"thigh": "الورك والفخذ ¦ Hip & thigh",
+"lowerleg": "أسفل الساق ¦ Lower leg",
+"foot": "القدم ¦ Foot"
+},
+"tips": {}
+}
