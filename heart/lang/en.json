@@ -1,0 +1,1613 @@
+{
+"ui": {
+"canvas_aria": "3D heart and blood vessels. Drag to rotate, scroll or pinch to zoom, click a vessel to select it.",
+"loading_name": "Heart & vessels",
+"sub": "Learn the heart and its vessels",
+"review_hint": "Click any vessel to see its name.",
+"voice_title": "Voice commands (V). Say an area, like “heart”, “left arm”, “head” or “whole body”.",
+"layer_2": "Arteries",
+"layer_3": "Valves",
+"layer_1_title": "Arteries, veins and the heart",
+"layer_2_title": "Hide the veins: the arteries and the heart’s wall",
+"layer_3_title": "Hide the vessels and the heart’s wall: the valves and papillary muscles inside",
+"xray_title": "See through everything and click the vessel underneath (X)",
+"peel_title": "Click a vessel to hide it and see what runs under it. Shift-click does the same.",
+"bones_title": "Show or hide the skeleton and brain the vessels run through (B)",
+"view_hint_narrow": "Zoom only moves the camera; the quiz carries on. X-ray lets you tap a vessel through anything in front. Peel mode hides the vessel you tap.",
+"bones": "Vessels",
+"set_names": "Main 81",
+"set_all": "All 250",
+"set_hint_names": "The 81 parts anatomy courses teach by name: the chambers and valves, the great vessels, and the main arteries and veins of the head, trunk and limbs. Any branch of a vessel counts for it.",
+"set_hint_all": "Every vessel, branch and valve leaflet in the model, 250 in all, asked one by one.",
+"find_bone": "Find a vessel",
+"search_ph": "e.g. aorta, jugular, femoral",
+"what_all": "Switching to all 250",
+"what_names": "Switching to the main 81",
+"ctx_cns": "That’s the {name}. The Brain Atlas has its parts.",
+"ctx_organ": "That’s the {name}. It isn’t one of the vessels.",
+"ctx_other": "That isn’t one of the vessels.",
+"thats_the_reveal": "That’s the {name}. Click the glowing piece.",
+"zoom_heart": "Heart",
+"zoom_brain": "Brain",
+"zoom_thigh": "Thigh",
+"zoom_face": "Face",
+"one_hand": [
+"Left forearm & hand",
+"Right forearm & hand"
+],
+"voice_listening": "Listening… say “heart”, “left arm”, “head”, “whole body”",
+"study_meta": "{i} of {n} · ← → to move, click any vessel, Esc to clear",
+"peek_meta": "Not in the Main set: switch Vessels to All 250 to be quizzed on it · ← → back to the list",
+"no_bones": "No vessels in this selection",
+"reveal_eyebrow": "Here it is. Click the glowing piece",
+"rail_title": "Study one area at a time",
+"hint_study": "Go through each vessel with the arrows or click any one to see its name, where it comes from and what it supplies or drains. Esc clears the selection. No score.",
+"hint_practice": "Find each vessel. Misses come back a few questions later until you get them right. Small vessels are thin: you can click a little beside one and still hit it. Valves are inside the heart: use X-ray or the Valves layer.",
+"hint_test": "Every vessel once, timed, no help. Your best score is saved in this browser.",
+"hints_hint_on": "Names say what the vessel does, like “Radial artery (the wrist pulse)” and “Median cubital vein (the blood-test vein at the elbow)”.",
+"hints_hint_off": "Anatomical names only, like “Radial artery” and “Median cubital vein”.",
+"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (again for left, then right) · <kbd>Esc</kbd> clear selection, then zoom out · <kbd>V</kbd> voice commands · <kbd>L</kbd> layers · <kbd>H</kbd> hints · <kbd>X</kbd> x-ray · <kbd>B</kbd> bones · <kbd>C</kbd> clean view · <kbd>R</kbd> reset view",
+"peel_on": "Peel mode on: clicking a vessel hides it.",
+"layer_toast": [
+"All: arteries, veins and the heart",
+"Arteries and the heart: veins hidden",
+"Valves: only the inside of the heart"
+],
+"drains": "Drains:",
+"receives": "Receives:",
+"sends": "Pumps to:",
+"between": "Between:"
+},
+"units": {
+"ra": [
+"Right atrium (receives blue blood from the body)",
+"Right atrium (receives blue blood from the body)"
+],
+"rv": [
+"Right ventricle (pumps to the lungs)",
+"Right ventricle (pumps to the lungs)"
+],
+"la": [
+"Left atrium (receives red blood from the lungs)",
+"Left atrium (receives red blood from the lungs)"
+],
+"lv": [
+"Left ventricle (pumps to the whole body; the thickest wall)",
+"Left ventricle (pumps to the whole body; the thickest wall)"
+],
+"pap_ant_rv": [
+"Anterior papillary muscle of the right ventricle",
+"Anterior papillary muscle of the right ventricle"
+],
+"pap_inf_rv": [
+"Inferior papillary muscle of the right ventricle",
+"Inferior papillary muscle of the right ventricle"
+],
+"pap_sept_rv": [
+"Septal papillary muscle of the right ventricle",
+"Septal papillary muscle of the right ventricle"
+],
+"pap_inf_lv": [
+"Inferior papillary muscle of the left ventricle",
+"Inferior papillary muscle of the left ventricle"
+],
+"leaflet_lc": [
+"Left coronary leaflet of the aortic valve",
+"Left coronary leaflet of the aortic valve"
+],
+"leaflet_rc": [
+"Right coronary leaflet of the aortic valve",
+"Right coronary leaflet of the aortic valve"
+],
+"leaflet_nc": [
+"Non-coronary leaflet of the aortic valve (the back one)",
+"Non-coronary leaflet of the aortic valve (the back one)"
+],
+"pv_ant": [
+"Anterior leaflet of the pulmonary valve",
+"Anterior leaflet of the pulmonary valve"
+],
+"pv_left": [
+"Left leaflet of the pulmonary valve",
+"Left leaflet of the pulmonary valve"
+],
+"pv_right": [
+"Right leaflet of the pulmonary valve",
+"Right leaflet of the pulmonary valve"
+],
+"tri_septal": [
+"Septal leaflet of the tricuspid valve",
+"Septal leaflet of the tricuspid valve"
+],
+"tri_inf": [
+"Inferior (posterior) leaflet of the tricuspid valve",
+"Inferior (posterior) leaflet of the tricuspid valve"
+],
+"mitral_post": [
+"Posterior leaflet of the mitral valve",
+"Posterior leaflet of the mitral valve"
+],
+"lca_main": [
+"Left coronary artery (the left main stem)",
+"Left coronary artery (the left main stem)"
+],
+"lad": [
+"Anterior interventricular artery (LAD, the “widow-maker”)",
+"Anterior interventricular artery (LAD, the “widow-maker”)"
+],
+"cx": [
+"Circumflex artery (wraps round the left side of the heart)",
+"Circumflex artery (wraps round the left side of the heart)"
+],
+"rca": [
+"Right coronary artery (right side and underside; the heart’s pacemaker)",
+"Right coronary artery (right side and underside; the heart’s pacemaker)"
+],
+"coronary_sinus": [
+"Coronary sinus (collects the heart’s own venous blood into the right atrium)",
+"Coronary sinus (collects the heart’s own venous blood into the right atrium)"
+],
+"great_cardiac_v": [
+"Great cardiac vein (runs with the LAD, then round to the back)",
+"Great cardiac vein (runs with the LAD, then round to the back)"
+],
+"middle_cardiac_v": [
+"Middle cardiac vein (the back groove between the ventricles)",
+"Middle cardiac vein (the back groove between the ventricles)"
+],
+"inf_lv_v": [
+"Inferior vein of the left ventricle (posterior vein)",
+"Inferior vein of the left ventricle (posterior vein)"
+],
+"asc_aorta": [
+"Ascending aorta (first part; gives off the coronary arteries)",
+"Ascending aorta (first part; gives off the coronary arteries)"
+],
+"aortic_arch": [
+"Aortic arch (gives off the three branches to the head and arms)",
+"Aortic arch (gives off the three branches to the head and arms)"
+],
+"pulmonary_trunk": [
+"Pulmonary trunk (blue blood from the right ventricle; splits left and right)",
+"Pulmonary trunk (blue blood from the right ventricle; splits left and right)"
+],
+"pulm_artery": [
+"Pulmonary artery (one to each lung)",
+"Pulmonary artery (one to each lung)"
+],
+"lobar_pa": [
+"Lobar arteries of the right lung (superior, middle, inferior)",
+"Lobar arteries of the right lung (superior, middle, inferior)"
+],
+"segmental_pa": [
+"Segmental pulmonary arteries (one per lung segment)",
+"Segmental pulmonary arteries (one per lung segment)"
+],
+"sup_pv": [
+"Superior pulmonary vein",
+"Superior pulmonary vein"
+],
+"inf_pv": [
+"Inferior pulmonary vein",
+"Inferior pulmonary vein"
+],
+"segmental_pv": [
+"Branches of the pulmonary veins (one per lung segment)",
+"Branches of the pulmonary veins (one per lung segment)"
+],
+"svc": [
+"Superior vena cava (returns blood from the head and arms)",
+"Superior vena cava (returns blood from the head and arms)"
+],
+"ivc": [
+"Inferior vena cava (returns blood from below the diaphragm)",
+"Inferior vena cava (returns blood from below the diaphragm)"
+],
+"common_carotid": [
+"Common carotid artery (the pulse in the neck)",
+"Common carotid artery (the pulse in the neck)"
+],
+"ext_carotid": [
+"External carotid artery (face, scalp, jaw)",
+"External carotid artery (face, scalp, jaw)"
+],
+"int_carotid": [
+"Internal carotid artery (to the brain and eye; no branches in the neck)",
+"Internal carotid artery (to the brain and eye; no branches in the neck)"
+],
+"vertebral_a": [
+"Vertebral artery (up through holes in the neck vertebrae to the brain)",
+"Vertebral artery (up through holes in the neck vertebrae to the brain)"
+],
+"asc_pharyngeal": [
+"Ascending pharyngeal artery (throat; the thinnest carotid branch)",
+"Ascending pharyngeal artery (throat; the thinnest carotid branch)"
+],
+"thyrocervical_trunk": [
+"Thyrocervical trunk (short stem off the subclavian)",
+"Thyrocervical trunk (short stem off the subclavian)"
+],
+"inferior_thyroid": [
+"Inferior thyroid artery (thyroid and parathyroids)",
+"Inferior thyroid artery (thyroid and parathyroids)"
+],
+"transverse_cervical": [
+"Transverse cervical artery (across the neck to the trapezius)",
+"Transverse cervical artery (across the neck to the trapezius)"
+],
+"costocervical": [
+"Costocervical trunk (deep neck muscles and the top two rib spaces)",
+"Costocervical trunk (deep neck muscles and the top two rib spaces)"
+],
+"int_jugular": [
+"Internal jugular vein (the brain’s main drain, beside the carotid)",
+"Internal jugular vein (the brain’s main drain, beside the carotid)"
+],
+"ext_jugular": [
+"External jugular vein (the one you can see on the side of the neck)",
+"External jugular vein (the one you can see on the side of the neck)"
+],
+"ant_jugular": [
+"Anterior jugular vein (front of the neck)",
+"Anterior jugular vein (front of the neck)"
+],
+"vertebral_v": [
+"Vertebral vein (with the vertebral artery)",
+"Vertebral vein (with the vertebral artery)"
+],
+"sup_thyroid_v": [
+"Superior thyroid vein",
+"Superior thyroid vein"
+],
+"lingual_v": [
+"Lingual vein (the tongue)",
+"Lingual vein (the tongue)"
+],
+"facial_a_trunk": [
+"Facial artery (felt on the jaw in front of the masseter)",
+"Facial artery (felt on the jaw in front of the masseter)"
+],
+"labial_a": [
+"Labial arteries (the lips)",
+"Labial arteries (the lips)"
+],
+"angular_a": [
+"Angular artery (end of the facial artery, by the nose and eye)",
+"Angular artery (end of the facial artery, by the nose and eye)"
+],
+"submental_a": [
+"Submental artery (under the chin)",
+"Submental artery (under the chin)"
+],
+"stemporal_trunk": [
+"Superficial temporal artery (over the temple; felt in front of the ear)",
+"Superficial temporal artery (over the temple; felt in front of the ear)"
+],
+"frontal_branch": [
+"Frontal branch of the superficial temporal artery (forehead)",
+"Frontal branch of the superficial temporal artery (forehead)"
+],
+"transverse_facial": [
+"Transverse facial artery (across the cheek, below the cheekbone)",
+"Transverse facial artery (across the cheek, below the cheekbone)"
+],
+"occipital_a": [
+"Occipital artery (back of the scalp)",
+"Occipital artery (back of the scalp)"
+],
+"maxillary_trunk": [
+"Maxillary artery (behind the jaw joint, into the deep face)",
+"Maxillary artery (behind the jaw joint, into the deep face)"
+],
+"inferior_alveolar": [
+"Inferior alveolar artery (through the jaw to the lower teeth and chin)",
+"Inferior alveolar artery (through the jaw to the lower teeth and chin)"
+],
+"deep_temporal": [
+"Deep temporal arteries (the temporalis muscle)",
+"Deep temporal arteries (the temporalis muscle)"
+],
+"buccal_a": [
+"Buccal artery (the cheek)",
+"Buccal artery (the cheek)"
+],
+"post_sup_alveolar": [
+"Posterior superior alveolar artery (upper back teeth)",
+"Posterior superior alveolar artery (upper back teeth)"
+],
+"infraorbital": [
+"Infra-orbital artery (cheek and upper front teeth)",
+"Infra-orbital artery (cheek and upper front teeth)"
+],
+"palatine_a": [
+"Palatine arteries (the roof of the mouth)",
+"Palatine arteries (the roof of the mouth)"
+],
+"sphenopalatine": [
+"Sphenopalatine artery (the nose; the nosebleed artery)",
+"Sphenopalatine artery (the nose; the nosebleed artery)"
+],
+"pterygoid_canal_a": [
+"Artery of the pterygoid canal",
+"Artery of the pterygoid canal"
+],
+"middle_meningeal": [
+"Middle meningeal artery (the dura; torn in skull fractures at the temple)",
+"Middle meningeal artery (the dura; torn in skull fractures at the temple)"
+],
+"ophthalmic_trunk": [
+"Ophthalmic artery (first branch of the internal carotid, into the eye socket)",
+"Ophthalmic artery (first branch of the internal carotid, into the eye socket)"
+],
+"central_retinal": [
+"Central retinal artery (the retina’s only supply)",
+"Central retinal artery (the retina’s only supply)"
+],
+"ciliary_a": [
+"Ciliary arteries (the eyeball’s wall)",
+"Ciliary arteries (the eyeball’s wall)"
+],
+"lacrimal_a": [
+"Lacrimal artery (the tear gland)",
+"Lacrimal artery (the tear gland)"
+],
+"ethmoidal_a": [
+"Ethmoidal arteries (roof of the nose)",
+"Ethmoidal arteries (roof of the nose)"
+],
+"supraorbital_a": [
+"Supra-orbital artery (forehead, out over the eye socket)",
+"Supra-orbital artery (forehead, out over the eye socket)"
+],
+"supratrochlear_a": [
+"Supratrochlear artery (forehead, near the midline)",
+"Supratrochlear artery (forehead, near the midline)"
+],
+"facial_v_trunk": [
+"Facial vein (follows the facial artery, with no valves)",
+"Facial vein (follows the facial artery, with no valves)"
+],
+"angular_v": [
+"Angular vein (inner corner of the eye; links to the cavernous sinus)",
+"Angular vein (inner corner of the eye; links to the cavernous sinus)"
+],
+"labial_v": [
+"Labial veins (the lips)",
+"Labial veins (the lips)"
+],
+"submental_v": [
+"Submental vein (under the chin)",
+"Submental vein (under the chin)"
+],
+"retromandibular_v": [
+"Retromandibular vein (behind the jaw, inside the parotid gland)",
+"Retromandibular vein (behind the jaw, inside the parotid gland)"
+],
+"stemporal_v": [
+"Superficial temporal veins (the temple)",
+"Superficial temporal veins (the temple)"
+],
+"maxillary_v": [
+"Maxillary veins (the deep face)",
+"Maxillary veins (the deep face)"
+],
+"occipital_v": [
+"Occipital vein (back of the scalp)",
+"Occipital vein (back of the scalp)"
+],
+"post_auricular_v": [
+"Posterior auricular vein (behind the ear)",
+"Posterior auricular vein (behind the ear)"
+],
+"ophthalmic_v": [
+"Ophthalmic veins (eye socket to the cavernous sinus)",
+"Ophthalmic veins (eye socket to the cavernous sinus)"
+],
+"basilar": [
+"Basilar artery (the two vertebrals joined, running under the pons)",
+"Basilar artery (the two vertebrals joined, running under the pons)"
+],
+"pontine_branches": [
+"Pontine branches of the basilar artery (tiny twigs into the pons)",
+"Pontine branches of the basilar artery (tiny twigs into the pons)"
+],
+"aca_trunk": [
+"Anterior cerebral artery (forward and up between the hemispheres)",
+"Anterior cerebral artery (forward and up between the hemispheres)"
+],
+"pericallosal": [
+"Pericallosal artery (along the top of the corpus callosum)",
+"Pericallosal artery (along the top of the corpus callosum)"
+],
+"callosomarginal": [
+"Callosomarginal artery (inner surface of the frontal lobe)",
+"Callosomarginal artery (inner surface of the frontal lobe)"
+],
+"orbitofrontal_a": [
+"Orbitofrontal branches (underside of the frontal lobe)",
+"Orbitofrontal branches (underside of the frontal lobe)"
+],
+"acom": [
+"Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)",
+"Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)"
+],
+"mca_m1": [
+"Middle cerebral artery, M1 segment (the stem, out to the sylvian fissure)",
+"Middle cerebral artery, M1 segment (the stem, out to the sylvian fissure)"
+],
+"mca_m2": [
+"Middle cerebral artery, M2 segment (insular branches, deep in the sylvian fissure)",
+"Middle cerebral artery, M2 segment (insular branches, deep in the sylvian fissure)"
+],
+"mca_m3": [
+"Middle cerebral artery, M3 segment (out of the fissure onto the surface)",
+"Middle cerebral artery, M3 segment (out of the fissure onto the surface)"
+],
+"mca_cortical": [
+"Cortical branches of the middle cerebral artery (frontal, parietal and temporal)",
+"Cortical branches of the middle cerebral artery (frontal, parietal and temporal)"
+],
+"striate": [
+"Lenticulostriate arteries (tiny deep branches; the ones that bleed in high blood pressure)",
+"Lenticulostriate arteries (tiny deep branches; the ones that bleed in high blood pressure)"
+],
+"pca_trunk": [
+"Posterior cerebral artery (round the midbrain to the back of the brain)",
+"Posterior cerebral artery (round the midbrain to the back of the brain)"
+],
+"pca_branches": [
+"Occipital branches of the posterior cerebral artery (the visual cortex)",
+"Occipital branches of the posterior cerebral artery (the visual cortex)"
+],
+"pcom": [
+"Posterior communicating artery (links the carotid and basilar systems)",
+"Posterior communicating artery (links the carotid and basilar systems)"
+],
+"sca": [
+"Superior cerebellar artery (top of the cerebellum)",
+"Superior cerebellar artery (top of the cerebellum)"
+],
+"aica": [
+"Anterior inferior cerebellar artery (AICA; front underside of the cerebellum, inner ear)",
+"Anterior inferior cerebellar artery (AICA; front underside of the cerebellum, inner ear)"
+],
+"pica": [
+"Posterior inferior cerebellar artery (PICA; back of the cerebellum and the side of the medulla)",
+"Posterior inferior cerebellar artery (PICA; back of the cerebellum and the side of the medulla)"
+],
+"ant_spinal": [
+"Anterior spinal artery (down the front of the spinal cord)",
+"Anterior spinal artery (down the front of the spinal cord)"
+],
+"sss": [
+"Superior sagittal sinus (along the top of the skull, front to back)",
+"Superior sagittal sinus (along the top of the skull, front to back)"
+],
+"iss": [
+"Inferior sagittal sinus (lower edge of the falx)",
+"Inferior sagittal sinus (lower edge of the falx)"
+],
+"straight_sinus": [
+"Straight sinus (joins the inferior sagittal to the back of the skull)",
+"Straight sinus (joins the inferior sagittal to the back of the skull)"
+],
+"transverse_sinus": [
+"Transverse sinus (sideways along the back of the skull)",
+"Transverse sinus (sideways along the back of the skull)"
+],
+"sigmoid_sinus": [
+"Sigmoid sinus (S-bend down to the internal jugular vein)",
+"Sigmoid sinus (S-bend down to the internal jugular vein)"
+],
+"cavernous_sinus": [
+"Cavernous sinus (beside the pituitary; the carotid and eye nerves run through it)",
+"Cavernous sinus (beside the pituitary; the carotid and eye nerves run through it)"
+],
+"intercavernous": [
+"Intercavernous sinuses (link the two cavernous sinuses round the pituitary)",
+"Intercavernous sinuses (link the two cavernous sinuses round the pituitary)"
+],
+"petrosal_sinuses": [
+"Petrosal sinuses (along the petrous bone)",
+"Petrosal sinuses (along the petrous bone)"
+],
+"occipital_sinus": [
+"Occipital sinus (small, at the back of the skull’s floor)",
+"Occipital sinus (small, at the back of the skull’s floor)"
+],
+"basilar_plexus": [
+"Basilar venous plexus (network on the clivus)",
+"Basilar venous plexus (network on the clivus)"
+],
+"brachiocephalic_trunk": [
+"Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)",
+"Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)"
+],
+"subclavian_a": [
+"Subclavian artery (under the collarbone, on its way to the arm)",
+"Subclavian artery (under the collarbone, on its way to the arm)"
+],
+"thoracic_aorta": [
+"Thoracic aorta (the descending aorta in the chest, left of the spine)",
+"Thoracic aorta (the descending aorta in the chest, left of the spine)"
+],
+"post_intercostal_a": [
+"Posterior intercostal arteries (from the aorta, one under each rib)",
+"Posterior intercostal arteries (from the aorta, one under each rib)"
+],
+"sup_phrenic_a": [
+"Superior phrenic arteries (top of the diaphragm)",
+"Superior phrenic arteries (top of the diaphragm)"
+],
+"int_thoracic_trunk": [
+"Internal thoracic artery (down the inside of the chest wall beside the sternum)",
+"Internal thoracic artery (down the inside of the chest wall beside the sternum)"
+],
+"sup_epigastric_a": [
+"Superior epigastric artery (into the rectus sheath)",
+"Superior epigastric artery (into the rectus sheath)"
+],
+"musculophrenic_a": [
+"Musculophrenic artery (along the rib margin to the diaphragm)",
+"Musculophrenic artery (along the rib margin to the diaphragm)"
+],
+"brachiocephalic_v": [
+"Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)",
+"Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)"
+],
+"subclavian_v": [
+"Subclavian vein (the arm’s blood, under the collarbone)",
+"Subclavian vein (the arm’s blood, under the collarbone)"
+],
+"azygos_v": [
+"Azygos vein (up the right side of the spine into the SVC)",
+"Azygos vein (up the right side of the spine into the SVC)"
+],
+"hemiazygos_v": [
+"Hemi-azygos vein (left side, lower chest)",
+"Hemi-azygos vein (left side, lower chest)"
+],
+"acc_hemiazygos_v": [
+"Accessory hemi-azygos vein (left side, upper chest)",
+"Accessory hemi-azygos vein (left side, upper chest)"
+],
+"sup_intercostal_v": [
+"Superior intercostal vein (the top rib spaces)",
+"Superior intercostal vein (the top rib spaces)"
+],
+"subcostal_v": [
+"Subcostal vein (below the last rib)",
+"Subcostal vein (below the last rib)"
+],
+"asc_lumbar_v": [
+"Ascending lumbar vein (links the lumbar veins to the azygos system)",
+"Ascending lumbar vein (links the lumbar veins to the azygos system)"
+],
+"int_thoracic_v": [
+"Internal thoracic veins (with the artery, into the brachiocephalic)",
+"Internal thoracic veins (with the artery, into the brachiocephalic)"
+],
+"sup_phrenic_v": [
+"Right superior phrenic vein",
+"Right superior phrenic vein"
+],
+"abdominal_aorta": [
+"Abdominal aorta (from the diaphragm to its split at L4)",
+"Abdominal aorta (from the diaphragm to its split at L4)"
+],
+"celiac_trunk": [
+"Coeliac trunk (short, wide; first unpaired branch, at T12)",
+"Coeliac trunk (short, wide; first unpaired branch, at T12)"
+],
+"left_gastric": [
+"Left gastric artery (the stomach’s lesser curve)",
+"Left gastric artery (the stomach’s lesser curve)"
+],
+"splenic_a": [
+"Splenic artery (winds along the pancreas to the spleen)",
+"Splenic artery (winds along the pancreas to the spleen)"
+],
+"hepatic_a": [
+"Common and proper hepatic arteries (the liver)",
+"Common and proper hepatic arteries (the liver)"
+],
+"gastroduodenal": [
+"Gastroduodenal artery (behind the duodenum; eroded by ulcers)",
+"Gastroduodenal artery (behind the duodenum; eroded by ulcers)"
+],
+"sma_trunk": [
+"Superior mesenteric artery (at L1, fanning into the mesentery)",
+"Superior mesenteric artery (at L1, fanning into the mesentery)"
+],
+"ileocolic": [
+"Ileocolic artery (caecum, appendix, end of the ileum)",
+"Ileocolic artery (caecum, appendix, end of the ileum)"
+],
+"right_colic": [
+"Right colic artery (ascending colon)",
+"Right colic artery (ascending colon)"
+],
+"middle_colic": [
+"Middle colic artery (transverse colon)",
+"Middle colic artery (transverse colon)"
+],
+"inf_pancreaticoduodenal": [
+"Inferior pancreaticoduodenal arteries (head of the pancreas and duodenum)",
+"Inferior pancreaticoduodenal arteries (head of the pancreas and duodenum)"
+],
+"ima_trunk": [
+"Inferior mesenteric artery (at L3, to the left colon)",
+"Inferior mesenteric artery (at L3, to the left colon)"
+],
+"left_colic": [
+"Left colic artery (descending colon)",
+"Left colic artery (descending colon)"
+],
+"sigmoid_a": [
+"Sigmoid arteries (sigmoid colon)",
+"Sigmoid arteries (sigmoid colon)"
+],
+"sup_rectal": [
+"Superior rectal artery (the IMA’s end; the rectum)",
+"Superior rectal artery (the IMA’s end; the rectum)"
+],
+"marginal_a": [
+"Marginal artery (of Drummond; links all the colic arteries along the colon)",
+"Marginal artery (of Drummond; links all the colic arteries along the colon)"
+],
+"renal_a_trunk": [
+"Renal artery (the right one passes behind the IVC)",
+"Renal artery (the right one passes behind the IVC)"
+],
+"renal_divisions": [
+"Anterior and posterior branches of the renal artery",
+"Anterior and posterior branches of the renal artery"
+],
+"intrarenal_a": [
+"Intrarenal arteries (segmental and interlobar, inside the kidney)",
+"Intrarenal arteries (segmental and interlobar, inside the kidney)"
+],
+"gonadal_a": [
+"Testicular artery (gonadal artery; long, from the aorta itself)",
+"Testicular artery (gonadal artery; long, from the aorta itself)"
+],
+"inf_suprarenal": [
+"Inferior suprarenal artery (adrenal gland, from the renal artery)",
+"Inferior suprarenal artery (adrenal gland, from the renal artery)"
+],
+"inf_phrenic_a": [
+"Inferior phrenic artery (underside of the diaphragm)",
+"Inferior phrenic artery (underside of the diaphragm)"
+],
+"lumbar_a": [
+"Lumbar arteries (four pairs off the back of the aorta)",
+"Lumbar arteries (four pairs off the back of the aorta)"
+],
+"renal_v": [
+"Renal vein (the left one is long and crosses under the SMA)",
+"Renal vein (the left one is long and crosses under the SMA)"
+],
+"intrarenal_v": [
+"Intrarenal veins (inside the kidney)",
+"Intrarenal veins (inside the kidney)"
+],
+"hepatic_v": [
+"Hepatic veins (the liver into the IVC, just under the diaphragm)",
+"Hepatic veins (the liver into the IVC, just under the diaphragm)"
+],
+"gonadal_v": [
+"Testicular vein (gonadal vein; the left one drains into the renal vein)",
+"Testicular vein (gonadal vein; the left one drains into the renal vein)"
+],
+"lumbar_v": [
+"Lumbar veins (into the IVC)",
+"Lumbar veins (into the IVC)"
+],
+"portal_v": [
+"Hepatic portal vein (all the gut’s blood, into the liver)",
+"Hepatic portal vein (all the gut’s blood, into the liver)"
+],
+"smv": [
+"Superior mesenteric vein (small bowel and right colon)",
+"Superior mesenteric vein (small bowel and right colon)"
+],
+"splenic_v": [
+"Splenic vein (behind the pancreas, joins the SMV to form the portal vein)",
+"Splenic vein (behind the pancreas, joins the SMV to form the portal vein)"
+],
+"imv": [
+"Inferior mesenteric vein (left colon, into the splenic vein)",
+"Inferior mesenteric vein (left colon, into the splenic vein)"
+],
+"portal_tribs": [
+"Tributaries of the portal system (colic, sigmoid and gastro-omental veins)",
+"Tributaries of the portal system (colic, sigmoid and gastro-omental veins)"
+],
+"common_iliac_a": [
+"Common iliac artery (the aorta’s two end branches)",
+"Common iliac artery (the aorta’s two end branches)"
+],
+"external_iliac_a": [
+"External iliac artery (along the pelvic brim; becomes the femoral)",
+"External iliac artery (along the pelvic brim; becomes the femoral)"
+],
+"int_iliac_trunk": [
+"Internal iliac artery (into the pelvis; anterior and posterior divisions)",
+"Internal iliac artery (into the pelvis; anterior and posterior divisions)"
+],
+"sup_gluteal_a": [
+"Superior gluteal artery (out through the greater sciatic notch to the buttock)",
+"Superior gluteal artery (out through the greater sciatic notch to the buttock)"
+],
+"inf_gluteal_a": [
+"Inferior gluteal artery (lower buttock)",
+"Inferior gluteal artery (lower buttock)"
+],
+"obturator_a": [
+"Obturator artery (through the obturator canal to the inner thigh)",
+"Obturator artery (through the obturator canal to the inner thigh)"
+],
+"int_pudendal_a": [
+"Internal pudendal artery (the perineum and genitals)",
+"Internal pudendal artery (the perineum and genitals)"
+],
+"iliolumbar_a": [
+"Iliolumbar artery (back up to the iliac fossa and lower back)",
+"Iliolumbar artery (back up to the iliac fossa and lower back)"
+],
+"penile_a": [
+"Arteries of the penis (dorsal and deep)",
+"Arteries of the penis (dorsal and deep)"
+],
+"inf_epigastric_a": [
+"Inferior epigastric artery (up behind the rectus; the hernia landmark)",
+"Inferior epigastric artery (up behind the rectus; the hernia landmark)"
+],
+"median_sacral": [
+"Median sacral artery (the aorta’s tail, down the sacrum)",
+"Median sacral artery (the aorta’s tail, down the sacrum)"
+],
+"common_iliac_v": [
+"Common iliac vein (the two join at L5 to form the IVC)",
+"Common iliac vein (the two join at L5 to form the IVC)"
+],
+"external_iliac_v": [
+"External iliac vein (the femoral vein, continued into the pelvis)",
+"External iliac vein (the femoral vein, continued into the pelvis)"
+],
+"int_iliac_v_trunk": [
+"Internal iliac vein (drains the pelvis)",
+"Internal iliac vein (drains the pelvis)"
+],
+"gluteal_v": [
+"Gluteal veins (the buttock)",
+"Gluteal veins (the buttock)"
+],
+"int_pudendal_v": [
+"Internal pudendal vein (the perineum)",
+"Internal pudendal vein (the perineum)"
+],
+"lateral_sacral_v": [
+"Lateral sacral veins (front of the sacrum)",
+"Lateral sacral veins (front of the sacrum)"
+],
+"iliolumbar_v": [
+"Iliolumbar vein",
+"Iliolumbar vein"
+],
+"penile_v": [
+"Dorsal veins of the penis (deep and superficial)",
+"Dorsal veins of the penis (deep and superficial)"
+],
+"inf_epigastric_v": [
+"Inferior epigastric vein",
+"Inferior epigastric vein"
+],
+"axillary_trunk": [
+"Axillary artery (the subclavian renamed at the first rib, through the armpit)",
+"Axillary artery (the subclavian renamed at the first rib, through the armpit)"
+],
+"thoracoacromial": [
+"Thoraco-acromial artery (short stem to the chest and shoulder muscles)",
+"Thoraco-acromial artery (short stem to the chest and shoulder muscles)"
+],
+"lateral_thoracic_a": [
+"Lateral thoracic artery (down the side of the chest; the breast)",
+"Lateral thoracic artery (down the side of the chest; the breast)"
+],
+"subscapular_a": [
+"Subscapular artery (with its circumflex scapular and thoracodorsal branches)",
+"Subscapular artery (with its circumflex scapular and thoracodorsal branches)"
+],
+"circumflex_humeral": [
+"Circumflex humeral arteries (round the neck of the humerus)",
+"Circumflex humeral arteries (round the neck of the humerus)"
+],
+"suprascapular_a": [
+"Suprascapular artery (over the scapular notch to the shoulder blade muscles)",
+"Suprascapular artery (over the scapular notch to the shoulder blade muscles)"
+],
+"brachial_trunk": [
+"Brachial artery (inner upper arm, felt at the elbow crease)",
+"Brachial artery (inner upper arm, felt at the elbow crease)"
+],
+"deep_brachial": [
+"Deep brachial artery (profunda brachii; spirals round the back with the radial nerve)",
+"Deep brachial artery (profunda brachii; spirals round the back with the radial nerve)"
+],
+"collateral_a": [
+"Collateral arteries of the elbow (the network round the joint)",
+"Collateral arteries of the elbow (the network round the joint)"
+],
+"cephalic_v": [
+"Cephalic vein (outer arm, up the groove to the shoulder)",
+"Cephalic vein (outer arm, up the groove to the shoulder)"
+],
+"basilic_v": [
+"Basilic vein (inner arm; becomes the axillary vein)",
+"Basilic vein (inner arm; becomes the axillary vein)"
+],
+"median_cubital": [
+"Median cubital vein (the blood-test vein at the elbow)",
+"Median cubital vein (the blood-test vein at the elbow)"
+],
+"axillary_v": [
+"Axillary vein (the armpit; becomes the subclavian)",
+"Axillary vein (the armpit; becomes the subclavian)"
+],
+"brachial_v": [
+"Brachial veins (paired, either side of the artery)",
+"Brachial veins (paired, either side of the artery)"
+],
+"circumflex_humeral_v": [
+"Circumflex humeral veins",
+"Circumflex humeral veins"
+],
+"subscapular_v": [
+"Subscapular vein (with circumflex scapular and thoracodorsal)",
+"Subscapular vein (with circumflex scapular and thoracodorsal)"
+],
+"lateral_thoracic_v": [
+"Lateral thoracic vein",
+"Lateral thoracic vein"
+],
+"suprascapular_v": [
+"Suprascapular vein (over the shoulder blade)",
+"Suprascapular vein (over the shoulder blade)"
+],
+"radial_trunk": [
+"Radial artery (thumb side of the forearm; felt at the wrist)",
+"Radial artery (thumb side of the forearm; felt at the wrist)"
+],
+"palmar_carpal_r": [
+"Palmar carpal branch of the radial artery",
+"Palmar carpal branch of the radial artery"
+],
+"dorsal_carpal_arch": [
+"Dorsal carpal arch (network on the back of the wrist)",
+"Dorsal carpal arch (network on the back of the wrist)"
+],
+"deep_palmar_arch": [
+"Deep palmar arch (mainly from the radial artery, under the tendons)",
+"Deep palmar arch (mainly from the radial artery, under the tendons)"
+],
+"ulnar_trunk": [
+"Ulnar artery (little-finger side of the forearm)",
+"Ulnar artery (little-finger side of the forearm)"
+],
+"ulnar_recurrent": [
+"Ulnar recurrent arteries (back up to the elbow)",
+"Ulnar recurrent arteries (back up to the elbow)"
+],
+"common_interosseous": [
+"Common interosseous artery (short, from the ulnar)",
+"Common interosseous artery (short, from the ulnar)"
+],
+"post_interosseous": [
+"Posterior interosseous artery (back of the forearm)",
+"Posterior interosseous artery (back of the forearm)"
+],
+"dorsal_carpal_u": [
+"Dorsal carpal branch of the ulnar artery",
+"Dorsal carpal branch of the ulnar artery"
+],
+"superficial_palmar_arch": [
+"Superficial palmar arch (mainly from the ulnar artery, just under the palm)",
+"Superficial palmar arch (mainly from the ulnar artery, just under the palm)"
+],
+"digital_a_hand": [
+"Digital arteries of the hand (along each side of each finger)",
+"Digital arteries of the hand (along each side of each finger)"
+],
+"forearm_deep_v": [
+"Radial and ulnar veins (deep, paired, with the arteries)",
+"Radial and ulnar veins (deep, paired, with the arteries)"
+],
+"median_antebrachial_v": [
+"Median antebrachial vein (middle of the front of the forearm)",
+"Median antebrachial vein (middle of the front of the forearm)"
+],
+"dorsal_venous_network": [
+"Dorsal venous network of the hand (where the cephalic and basilic veins begin)",
+"Dorsal venous network of the hand (where the cephalic and basilic veins begin)"
+],
+"palmar_venous": [
+"Palmar venous arches (with the arterial arches)",
+"Palmar venous arches (with the arterial arches)"
+],
+"femoral_trunk": [
+"Femoral artery (the external iliac renamed under the inguinal ligament)",
+"Femoral artery (the external iliac renamed under the inguinal ligament)"
+],
+"deep_femoral": [
+"Deep femoral artery (profunda femoris; most of the thigh muscles)",
+"Deep femoral artery (profunda femoris; most of the thigh muscles)"
+],
+"circumflex_femoral": [
+"Circumflex femoral arteries (round the neck of the femur; the medial one feeds the femoral head)",
+"Circumflex femoral arteries (round the neck of the femur; the medial one feeds the femoral head)"
+],
+"perforating_a": [
+"Perforating arteries (through the adductor magnus to the hamstrings)",
+"Perforating arteries (through the adductor magnus to the hamstrings)"
+],
+"superficial_femoral_br": [
+"Superficial branches of the femoral artery (epigastric and external pudendal)",
+"Superficial branches of the femoral artery (epigastric and external pudendal)"
+],
+"femoral_v": [
+"Femoral vein (inside the femoral artery at the groin)",
+"Femoral vein (inside the femoral artery at the groin)"
+],
+"deep_femoral_v": [
+"Deep femoral vein (profunda femoris vein)",
+"Deep femoral vein (profunda femoris vein)"
+],
+"great_saphenous": [
+"Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)",
+"Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)"
+],
+"circumflex_femoral_v": [
+"Circumflex femoral veins",
+"Circumflex femoral veins"
+],
+"external_pudendal_v": [
+"External pudendal veins (into the great saphenous)",
+"External pudendal veins (into the great saphenous)"
+],
+"superficial_epigastric_v": [
+"Superficial epigastric vein (lower belly skin, into the great saphenous)",
+"Superficial epigastric vein (lower belly skin, into the great saphenous)"
+],
+"perforating_v": [
+"Perforating veins (link the superficial veins to the deep ones)",
+"Perforating veins (link the superficial veins to the deep ones)"
+],
+"popliteal_a": [
+"Popliteal artery (behind the knee; deepest thing in the fossa)",
+"Popliteal artery (behind the knee; deepest thing in the fossa)"
+],
+"genicular_a": [
+"Genicular arteries (the network round the knee)",
+"Genicular arteries (the network round the knee)"
+],
+"anterior_tibial": [
+"Anterior tibial artery (through the interosseous membrane, down the front of the shin)",
+"Anterior tibial artery (through the interosseous membrane, down the front of the shin)"
+],
+"post_tibial_trunk": [
+"Posterior tibial artery (down the back of the calf, behind the inner ankle bone)",
+"Posterior tibial artery (down the back of the calf, behind the inner ankle bone)"
+],
+"calcaneal_pt": [
+"Calcaneal branches of the posterior tibial artery (the heel)",
+"Calcaneal branches of the posterior tibial artery (the heel)"
+],
+"fibular_a": [
+"Fibular artery (peroneal; down the outer calf beside the fibula)",
+"Fibular artery (peroneal; down the outer calf beside the fibula)"
+],
+"dp_trunk": [
+"Dorsalis pedis artery (the anterior tibial continued over the top of the foot)",
+"Dorsalis pedis artery (the anterior tibial continued over the top of the foot)"
+],
+"lateral_tarsal": [
+"Lateral tarsal artery (across the top of the foot)",
+"Lateral tarsal artery (across the top of the foot)"
+],
+"arcuate_a": [
+"Arcuate artery and dorsal metatarsal arteries (top of the foot to the toes)",
+"Arcuate artery and dorsal metatarsal arteries (top of the foot to the toes)"
+],
+"deep_plantar_a": [
+"Deep plantar artery (dives between the first two metatarsals to complete the plantar arch)",
+"Deep plantar artery (dives between the first two metatarsals to complete the plantar arch)"
+],
+"medial_plantar_a": [
+"Medial plantar artery (inner sole)",
+"Medial plantar artery (inner sole)"
+],
+"lateral_plantar_a": [
+"Lateral plantar artery (outer sole, then curving across as the plantar arch)",
+"Lateral plantar artery (outer sole, then curving across as the plantar arch)"
+],
+"plantar_arch": [
+"Plantar arch and digital arteries (deep in the sole, out to the toes)",
+"Plantar arch and digital arteries (deep in the sole, out to the toes)"
+],
+"popliteal_v": [
+"Popliteal vein (behind the knee, between the artery and the nerve)",
+"Popliteal vein (behind the knee, between the artery and the nerve)"
+],
+"small_saphenous": [
+"Small saphenous vein (up the back of the calf into the popliteal vein)",
+"Small saphenous vein (up the back of the calf into the popliteal vein)"
+],
+"deep_leg_v": [
+"Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)",
+"Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)"
+],
+"genicular_v": [
+"Genicular veins (round the knee)",
+"Genicular veins (round the knee)"
+],
+"dorsal_venous_arch": [
+"Dorsal venous arch of the foot (where the great and small saphenous veins begin)",
+"Dorsal venous arch of the foot (where the great and small saphenous veins begin)"
+],
+"plantar_v": [
+"Plantar veins (the sole’s pump, squeezed with each step)",
+"Plantar veins (the sole’s pump, squeezed with each step)"
+]
+},
+"groups": {
+"ra": [
+"Right atrium (receives blue blood from the body)",
+"Right atrium (receives blue blood from the body)"
+],
+"rv": [
+"Right ventricle (pumps to the lungs)",
+"Right ventricle (pumps to the lungs)"
+],
+"la": [
+"Left atrium (receives red blood from the lungs)",
+"Left atrium (receives red blood from the lungs)"
+],
+"lv": [
+"Left ventricle (pumps to the whole body; the thickest wall)",
+"Left ventricle (pumps to the whole body; the thickest wall)"
+],
+"papillary": [
+"Papillary muscles (hold the valve flaps shut by their cords)",
+"Papillary muscles (hold the valve flaps shut by their cords)"
+],
+"aortic_valve": [
+"Aortic valve (three leaflets, left ventricle to aorta)",
+"Aortic valve (three leaflets, left ventricle to aorta)"
+],
+"pulmonary_valve": [
+"Pulmonary valve (three leaflets, right ventricle to pulmonary trunk)",
+"Pulmonary valve (three leaflets, right ventricle to pulmonary trunk)"
+],
+"tricuspid": [
+"Tricuspid valve (right atrioventricular valve)",
+"Tricuspid valve (right atrioventricular valve)"
+],
+"mitral": [
+"Mitral valve (left atrioventricular valve, bicuspid)",
+"Mitral valve (left atrioventricular valve, bicuspid)"
+],
+"lca": [
+"Left coronary artery (most of the left ventricle)",
+"Left coronary artery (most of the left ventricle)"
+],
+"rca": [
+"Right coronary artery (right side and underside; the heart’s pacemaker)",
+"Right coronary artery (right side and underside; the heart’s pacemaker)"
+],
+"coronary_sinus": [
+"Coronary sinus (collects the heart’s own venous blood into the right atrium)",
+"Coronary sinus (collects the heart’s own venous blood into the right atrium)"
+],
+"cardiac_veins": [
+"Cardiac veins (great, middle and inferior)",
+"Cardiac veins (great, middle and inferior)"
+],
+"asc_aorta": [
+"Ascending aorta (first part; gives off the coronary arteries)",
+"Ascending aorta (first part; gives off the coronary arteries)"
+],
+"aortic_arch": [
+"Aortic arch (gives off the three branches to the head and arms)",
+"Aortic arch (gives off the three branches to the head and arms)"
+],
+"pulmonary_trunk": [
+"Pulmonary trunk (blue blood from the right ventricle; splits left and right)",
+"Pulmonary trunk (blue blood from the right ventricle; splits left and right)"
+],
+"pulmonary_arteries": [
+"Pulmonary arteries (blue blood to the lungs)",
+"Pulmonary arteries (blue blood to the lungs)"
+],
+"pulmonary_veins": [
+"Pulmonary veins (four, red blood back to the left atrium)",
+"Pulmonary veins (four, red blood back to the left atrium)"
+],
+"svc": [
+"Superior vena cava (returns blood from the head and arms)",
+"Superior vena cava (returns blood from the head and arms)"
+],
+"ivc": [
+"Inferior vena cava (returns blood from below the diaphragm)",
+"Inferior vena cava (returns blood from below the diaphragm)"
+],
+"common_carotid": [
+"Common carotid artery (the pulse in the neck)",
+"Common carotid artery (the pulse in the neck)"
+],
+"ext_carotid": [
+"External carotid artery (face, scalp, jaw)",
+"External carotid artery (face, scalp, jaw)"
+],
+"int_carotid": [
+"Internal carotid artery (to the brain and eye; no branches in the neck)",
+"Internal carotid artery (to the brain and eye; no branches in the neck)"
+],
+"vertebral_a": [
+"Vertebral artery (up through holes in the neck vertebrae to the brain)",
+"Vertebral artery (up through holes in the neck vertebrae to the brain)"
+],
+"asc_pharyngeal": [
+"Ascending pharyngeal artery (throat; the thinnest carotid branch)",
+"Ascending pharyngeal artery (throat; the thinnest carotid branch)"
+],
+"thyrocervical": [
+"Thyrocervical trunk and its branches",
+"Thyrocervical trunk and its branches"
+],
+"costocervical": [
+"Costocervical trunk (deep neck muscles and the top two rib spaces)",
+"Costocervical trunk (deep neck muscles and the top two rib spaces)"
+],
+"int_jugular": [
+"Internal jugular vein (the brain’s main drain, beside the carotid)",
+"Internal jugular vein (the brain’s main drain, beside the carotid)"
+],
+"ext_jugular": [
+"External jugular vein (the one you can see on the side of the neck)",
+"External jugular vein (the one you can see on the side of the neck)"
+],
+"ant_jugular": [
+"Anterior jugular vein (front of the neck)",
+"Anterior jugular vein (front of the neck)"
+],
+"vertebral_v": [
+"Vertebral vein (with the vertebral artery)",
+"Vertebral vein (with the vertebral artery)"
+],
+"sup_thyroid_v": [
+"Superior thyroid vein",
+"Superior thyroid vein"
+],
+"lingual_v": [
+"Lingual vein (the tongue)",
+"Lingual vein (the tongue)"
+],
+"facial_a": [
+"Facial artery (winds over the jaw to the corner of the eye)",
+"Facial artery (winds over the jaw to the corner of the eye)"
+],
+"sup_temporal": [
+"Superficial temporal artery (the pulse in front of the ear)",
+"Superficial temporal artery (the pulse in front of the ear)"
+],
+"occipital_a": [
+"Occipital artery (back of the scalp)",
+"Occipital artery (back of the scalp)"
+],
+"maxillary": [
+"Maxillary artery (deep face: jaw, teeth, nose, palate)",
+"Maxillary artery (deep face: jaw, teeth, nose, palate)"
+],
+"middle_meningeal": [
+"Middle meningeal artery (the dura; torn in skull fractures at the temple)",
+"Middle meningeal artery (the dura; torn in skull fractures at the temple)"
+],
+"ophthalmic": [
+"Ophthalmic artery (the eye and the forehead)",
+"Ophthalmic artery (the eye and the forehead)"
+],
+"facial_v": [
+"Facial vein (drains the face into the internal jugular)",
+"Facial vein (drains the face into the internal jugular)"
+],
+"retromandibular_v": [
+"Retromandibular vein (behind the jaw, inside the parotid gland)",
+"Retromandibular vein (behind the jaw, inside the parotid gland)"
+],
+"stemporal_v": [
+"Superficial temporal veins (the temple)",
+"Superficial temporal veins (the temple)"
+],
+"maxillary_v": [
+"Maxillary veins (the deep face)",
+"Maxillary veins (the deep face)"
+],
+"occipital_v": [
+"Occipital vein (back of the scalp)",
+"Occipital vein (back of the scalp)"
+],
+"post_auricular_v": [
+"Posterior auricular vein (behind the ear)",
+"Posterior auricular vein (behind the ear)"
+],
+"ophthalmic_v": [
+"Ophthalmic veins (eye socket to the cavernous sinus)",
+"Ophthalmic veins (eye socket to the cavernous sinus)"
+],
+"basilar": [
+"Basilar artery (the two vertebrals joined, running under the pons)",
+"Basilar artery (the two vertebrals joined, running under the pons)"
+],
+"pontine_branches": [
+"Pontine branches of the basilar artery (tiny twigs into the pons)",
+"Pontine branches of the basilar artery (tiny twigs into the pons)"
+],
+"aca": [
+"Anterior cerebral artery (inner side of the frontal lobe; legs)",
+"Anterior cerebral artery (inner side of the frontal lobe; legs)"
+],
+"acom": [
+"Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)",
+"Anterior communicating artery (short link between the two anterior cerebrals; the commonest aneurysm site)"
+],
+"mca": [
+"Middle cerebral artery (outer surface of the brain; the common stroke artery)",
+"Middle cerebral artery (outer surface of the brain; the common stroke artery)"
+],
+"pca": [
+"Posterior cerebral artery (occipital lobe; vision)",
+"Posterior cerebral artery (occipital lobe; vision)"
+],
+"pcom": [
+"Posterior communicating artery (links the carotid and basilar systems)",
+"Posterior communicating artery (links the carotid and basilar systems)"
+],
+"cerebellar": [
+"Cerebellar arteries (superior, anterior inferior, posterior inferior)",
+"Cerebellar arteries (superior, anterior inferior, posterior inferior)"
+],
+"ant_spinal": [
+"Anterior spinal artery (down the front of the spinal cord)",
+"Anterior spinal artery (down the front of the spinal cord)"
+],
+"dural_sinuses": [
+"Dural venous sinuses (the brain’s drainage channels)",
+"Dural venous sinuses (the brain’s drainage channels)"
+],
+"brachiocephalic_trunk": [
+"Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)",
+"Brachiocephalic trunk (first branch of the arch; to the right arm and right side of the head)"
+],
+"subclavian_a": [
+"Subclavian artery (under the collarbone, on its way to the arm)",
+"Subclavian artery (under the collarbone, on its way to the arm)"
+],
+"thoracic_aorta": [
+"Thoracic aorta (the descending aorta in the chest, left of the spine)",
+"Thoracic aorta (the descending aorta in the chest, left of the spine)"
+],
+"post_intercostal_a": [
+"Posterior intercostal arteries (from the aorta, one under each rib)",
+"Posterior intercostal arteries (from the aorta, one under each rib)"
+],
+"sup_phrenic_a": [
+"Superior phrenic arteries (top of the diaphragm)",
+"Superior phrenic arteries (top of the diaphragm)"
+],
+"internal_thoracic": [
+"Internal thoracic artery (behind the breastbone; the bypass-graft artery)",
+"Internal thoracic artery (behind the breastbone; the bypass-graft artery)"
+],
+"brachiocephalic_v": [
+"Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)",
+"Brachiocephalic vein (jugular plus subclavian; the two join to form the SVC)"
+],
+"subclavian_v": [
+"Subclavian vein (the arm’s blood, under the collarbone)",
+"Subclavian vein (the arm’s blood, under the collarbone)"
+],
+"azygos": [
+"Azygos system (drains the chest wall into the superior vena cava)",
+"Azygos system (drains the chest wall into the superior vena cava)"
+],
+"int_thoracic_v": [
+"Internal thoracic veins (with the artery, into the brachiocephalic)",
+"Internal thoracic veins (with the artery, into the brachiocephalic)"
+],
+"sup_phrenic_v": [
+"Right superior phrenic vein",
+"Right superior phrenic vein"
+],
+"abdominal_aorta": [
+"Abdominal aorta (from the diaphragm to its split at L4)",
+"Abdominal aorta (from the diaphragm to its split at L4)"
+],
+"celiac": [
+"Coeliac trunk (stomach, liver, spleen, pancreas)",
+"Coeliac trunk (stomach, liver, spleen, pancreas)"
+],
+"sma": [
+"Superior mesenteric artery (small bowel and right colon)",
+"Superior mesenteric artery (small bowel and right colon)"
+],
+"ima": [
+"Inferior mesenteric artery (left colon and rectum)",
+"Inferior mesenteric artery (left colon and rectum)"
+],
+"renal_a": [
+"Renal artery (one per kidney; a fifth of the heart’s output each)",
+"Renal artery (one per kidney; a fifth of the heart’s output each)"
+],
+"gonadal_a": [
+"Testicular artery (gonadal artery; long, from the aorta itself)",
+"Testicular artery (gonadal artery; long, from the aorta itself)"
+],
+"inf_suprarenal": [
+"Inferior suprarenal artery (adrenal gland, from the renal artery)",
+"Inferior suprarenal artery (adrenal gland, from the renal artery)"
+],
+"inf_phrenic_a": [
+"Inferior phrenic artery (underside of the diaphragm)",
+"Inferior phrenic artery (underside of the diaphragm)"
+],
+"lumbar_a": [
+"Lumbar arteries (four pairs off the back of the aorta)",
+"Lumbar arteries (four pairs off the back of the aorta)"
+],
+"renal_v": [
+"Renal vein (the left one is long and crosses under the SMA)",
+"Renal vein (the left one is long and crosses under the SMA)"
+],
+"intrarenal_v": [
+"Intrarenal veins (inside the kidney)",
+"Intrarenal veins (inside the kidney)"
+],
+"hepatic_v": [
+"Hepatic veins (the liver into the IVC, just under the diaphragm)",
+"Hepatic veins (the liver into the IVC, just under the diaphragm)"
+],
+"gonadal_v": [
+"Testicular vein (gonadal vein; the left one drains into the renal vein)",
+"Testicular vein (gonadal vein; the left one drains into the renal vein)"
+],
+"lumbar_v": [
+"Lumbar veins (into the IVC)",
+"Lumbar veins (into the IVC)"
+],
+"portal": [
+"Hepatic portal system (gut blood to the liver)",
+"Hepatic portal system (gut blood to the liver)"
+],
+"common_iliac_a": [
+"Common iliac artery (the aorta’s two end branches)",
+"Common iliac artery (the aorta’s two end branches)"
+],
+"external_iliac_a": [
+"External iliac artery (along the pelvic brim; becomes the femoral)",
+"External iliac artery (along the pelvic brim; becomes the femoral)"
+],
+"internal_iliac": [
+"Internal iliac artery (pelvic organs and buttock)",
+"Internal iliac artery (pelvic organs and buttock)"
+],
+"inf_epigastric_a": [
+"Inferior epigastric artery (up behind the rectus; the hernia landmark)",
+"Inferior epigastric artery (up behind the rectus; the hernia landmark)"
+],
+"median_sacral": [
+"Median sacral artery (the aorta’s tail, down the sacrum)",
+"Median sacral artery (the aorta’s tail, down the sacrum)"
+],
+"common_iliac_v": [
+"Common iliac vein (the two join at L5 to form the IVC)",
+"Common iliac vein (the two join at L5 to form the IVC)"
+],
+"external_iliac_v": [
+"External iliac vein (the femoral vein, continued into the pelvis)",
+"External iliac vein (the femoral vein, continued into the pelvis)"
+],
+"internal_iliac_v": [
+"Internal iliac vein (and its tributaries)",
+"Internal iliac vein (and its tributaries)"
+],
+"penile_v": [
+"Dorsal veins of the penis (deep and superficial)",
+"Dorsal veins of the penis (deep and superficial)"
+],
+"inf_epigastric_v": [
+"Inferior epigastric vein",
+"Inferior epigastric vein"
+],
+"axillary": [
+"Axillary artery (through the armpit)",
+"Axillary artery (through the armpit)"
+],
+"brachial": [
+"Brachial artery (the blood-pressure cuff artery)",
+"Brachial artery (the blood-pressure cuff artery)"
+],
+"cephalic_v": [
+"Cephalic vein (outer arm, up the groove to the shoulder)",
+"Cephalic vein (outer arm, up the groove to the shoulder)"
+],
+"basilic_v": [
+"Basilic vein (inner arm; becomes the axillary vein)",
+"Basilic vein (inner arm; becomes the axillary vein)"
+],
+"median_cubital": [
+"Median cubital vein (the blood-test vein at the elbow)",
+"Median cubital vein (the blood-test vein at the elbow)"
+],
+"axillary_v": [
+"Axillary vein (the armpit; becomes the subclavian)",
+"Axillary vein (the armpit; becomes the subclavian)"
+],
+"brachial_v": [
+"Brachial veins (paired, either side of the artery)",
+"Brachial veins (paired, either side of the artery)"
+],
+"circumflex_humeral_v": [
+"Circumflex humeral veins",
+"Circumflex humeral veins"
+],
+"subscapular_v": [
+"Subscapular vein (with circumflex scapular and thoracodorsal)",
+"Subscapular vein (with circumflex scapular and thoracodorsal)"
+],
+"lateral_thoracic_v": [
+"Lateral thoracic vein",
+"Lateral thoracic vein"
+],
+"suprascapular_v": [
+"Suprascapular vein (over the shoulder blade)",
+"Suprascapular vein (over the shoulder blade)"
+],
+"radial": [
+"Radial artery (the wrist pulse)",
+"Radial artery (the wrist pulse)"
+],
+"ulnar": [
+"Ulnar artery (inner forearm; most of the palm)",
+"Ulnar artery (inner forearm; most of the palm)"
+],
+"digital_a_hand": [
+"Digital arteries of the hand (along each side of each finger)",
+"Digital arteries of the hand (along each side of each finger)"
+],
+"forearm_deep_v": [
+"Radial and ulnar veins (deep, paired, with the arteries)",
+"Radial and ulnar veins (deep, paired, with the arteries)"
+],
+"median_antebrachial_v": [
+"Median antebrachial vein (middle of the front of the forearm)",
+"Median antebrachial vein (middle of the front of the forearm)"
+],
+"dorsal_venous_network": [
+"Dorsal venous network of the hand (where the cephalic and basilic veins begin)",
+"Dorsal venous network of the hand (where the cephalic and basilic veins begin)"
+],
+"palmar_venous": [
+"Palmar venous arches (with the arterial arches)",
+"Palmar venous arches (with the arterial arches)"
+],
+"femoral": [
+"Femoral artery (the groin pulse)",
+"Femoral artery (the groin pulse)"
+],
+"femoral_v": [
+"Femoral vein (inside the femoral artery at the groin)",
+"Femoral vein (inside the femoral artery at the groin)"
+],
+"deep_femoral_v": [
+"Deep femoral vein (profunda femoris vein)",
+"Deep femoral vein (profunda femoris vein)"
+],
+"great_saphenous": [
+"Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)",
+"Great saphenous vein (inner leg, ankle to groin; the longest vein, used for grafts)"
+],
+"circumflex_femoral_v": [
+"Circumflex femoral veins",
+"Circumflex femoral veins"
+],
+"external_pudendal_v": [
+"External pudendal veins (into the great saphenous)",
+"External pudendal veins (into the great saphenous)"
+],
+"superficial_epigastric_v": [
+"Superficial epigastric vein (lower belly skin, into the great saphenous)",
+"Superficial epigastric vein (lower belly skin, into the great saphenous)"
+],
+"perforating_v": [
+"Perforating veins (link the superficial veins to the deep ones)",
+"Perforating veins (link the superficial veins to the deep ones)"
+],
+"popliteal_a": [
+"Popliteal artery (behind the knee; deepest thing in the fossa)",
+"Popliteal artery (behind the knee; deepest thing in the fossa)"
+],
+"genicular_a": [
+"Genicular arteries (the network round the knee)",
+"Genicular arteries (the network round the knee)"
+],
+"anterior_tibial": [
+"Anterior tibial artery (through the interosseous membrane, down the front of the shin)",
+"Anterior tibial artery (through the interosseous membrane, down the front of the shin)"
+],
+"post_tibial": [
+"Posterior tibial artery (behind the inner ankle)",
+"Posterior tibial artery (behind the inner ankle)"
+],
+"fibular_a": [
+"Fibular artery (peroneal; down the outer calf beside the fibula)",
+"Fibular artery (peroneal; down the outer calf beside the fibula)"
+],
+"dorsalis_pedis": [
+"Dorsalis pedis artery (the pulse on top of the foot)",
+"Dorsalis pedis artery (the pulse on top of the foot)"
+],
+"plantar": [
+"Plantar arteries (the sole: medial and lateral plantar, plantar arch)",
+"Plantar arteries (the sole: medial and lateral plantar, plantar arch)"
+],
+"popliteal_v": [
+"Popliteal vein (behind the knee, between the artery and the nerve)",
+"Popliteal vein (behind the knee, between the artery and the nerve)"
+],
+"small_saphenous": [
+"Small saphenous vein (up the back of the calf into the popliteal vein)",
+"Small saphenous vein (up the back of the calf into the popliteal vein)"
+],
+"deep_leg_v": [
+"Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)",
+"Deep veins of the leg (tibial and fibular, paired with the arteries; where DVTs start)"
+],
+"genicular_v": [
+"Genicular veins (round the knee)",
+"Genicular veins (round the knee)"
+],
+"dorsal_venous_arch": [
+"Dorsal venous arch of the foot (where the great and small saphenous veins begin)",
+"Dorsal venous arch of the foot (where the great and small saphenous veins begin)"
+],
+"plantar_v": [
+"Plantar veins (the sole’s pump, squeezed with each step)",
+"Plantar veins (the sole’s pump, squeezed with each step)"
+]
+},
+"regions": {
+"heart": "Heart",
+"head": "Head & neck",
+"torso": "Torso",
+"arm": "Arm",
+"leg": "Leg"
+},
+"subs": {
+"chambers": "Chambers",
+"valves": "Valves",
+"coronary": "Coronary vessels",
+"great": "Great vessels",
+"neck": "Neck",
+"face": "Face & scalp",
+"brain": "Brain",
+"chest": "Chest",
+"abdomen": "Abdomen",
+"pelvis": "Pelvis",
+"shoulder": "Shoulder & arm",
+"forearm": "Forearm & hand",
+"thigh": "Hip & thigh",
+"lowerleg": "Lower leg & foot"
+},
+"tips": {}
+}
