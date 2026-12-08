@@ -1,11 +1,12 @@
 /* Offline: the app itself is cached when the worker installs (a couple of megabytes),
    the 3D model and the other languages are cached the first time they load.
    After one visit the atlas opens with no network at all. */
-const CACHE = 'bone-atlas-ar-v2';
+const CACHE = 'bone-atlas-ar-v3';
 
 const CORE = [
   './',
   './index.html',
+  './atlas.html',
   './shell.css',
   './atlas.css',
   './bi.css',
