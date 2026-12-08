@@ -1,0 +1,810 @@
+{
+"ui": {
+"canvas_aria": "3D nerves. Drag to rotate, scroll or pinch to zoom, click a nerve to select it.",
+"loading_name": "Nerves",
+"sub": "Learn every nerve in the body",
+"review_hint": "Click any nerve to see its name.",
+"voice_title": "Voice commands (V). Say an area, like “left arm”, “head”, “spine” or “whole body”.",
+"layer_2": "All",
+"layer_3": "All",
+"layer_1_title": "",
+"layer_2_title": "",
+"xray_title": "See through everything and click the nerve underneath (X)",
+"peel_title": "Click a nerve to hide it and see what runs under it. Shift-click does the same.",
+"bones_title": "Show or hide the skeleton, brain and organs the nerves run through (B)",
+"view_hint_narrow": "Zoom only moves the camera; the quiz carries on. X-ray lets you tap a nerve through anything in front. Peel mode hides the nerve you tap.",
+"bones": "Nerves",
+"set_names": "Main 50",
+"set_all": "All 127",
+"set_hint_names": "The 50 nerves anatomy courses teach by name: the 12 cranial nerves, the plexuses and the big nerves of the limbs. Any branch of a nerve counts for it.",
+"set_hint_all": "Every nerve and branch in the model, 127 in all, asked one by one.",
+"find_bone": "Find a nerve",
+"search_ph": "e.g. vagus, sciatic, median",
+"what_all": "Switching to all 127",
+"what_names": "Switching to the main 50",
+"ctx_cns": "That’s the {name}. The Brain Atlas has its parts.",
+"ctx_organ": "That’s the {name}. It isn’t one of the nerves.",
+"ctx_other": "That isn’t one of the nerves.",
+"thats_the_reveal": "That’s the {name}. Click the glowing nerve.",
+"zoom_spine": "Spine",
+"zoom_trunk": "Trunk",
+"zoom_plexus": "Plexus",
+"zoom_thigh": "Hip & thigh",
+"zoom_face": "Face & jaw",
+"one_plexus": [
+"Left plexus",
+"Right plexus"
+],
+"voice_listening": "Listening… say “left arm”, “head”, “spine”, “whole body”",
+"study_meta": "{i} of {n} · ← → to move, click any nerve, Esc to clear",
+"peek_meta": "Not in the Main set: switch Nerves to All 127 to be quizzed on it · ← → back to the list",
+"no_bones": "No nerves in this selection",
+"reveal_eyebrow": "Here it is. Click the glowing nerve",
+"rail_title": "Study one area at a time",
+"hint_study": "Go through each nerve with the arrows or click any one to see its name, where it comes from and what it supplies. Esc clears the selection. No score.",
+"hint_practice": "Find each nerve. Misses come back a few questions later until you get them right. Nerves are thin: you can click a little beside one and still hit it.",
+"hint_test": "Every nerve once, timed, no help. Your best score is saved in this browser.",
+"hints_hint_on": "Names say what the nerve is for, like “Ulnar nerve (funny-bone nerve)” and “Trochlear nerve (IV, looks down and in)”.",
+"hints_hint_off": "Anatomical names only, like “Ulnar nerve” and “Trochlear nerve (IV)”.",
+"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (again for left, then right) · <kbd>Esc</kbd> clear selection, then zoom out · <kbd>V</kbd> voice commands · <kbd>H</kbd> hints · <kbd>X</kbd> x-ray · <kbd>B</kbd> bones · <kbd>C</kbd> clean view · <kbd>R</kbd> reset view",
+"peel_on": "Peel mode on: clicking a nerve hides it.",
+"layer_toast": [
+"",
+"",
+""
+],
+"injury": "Injury:"
+},
+"units": {
+"cn1": [
+"Olfactory nerve (I, smell)",
+"Olfactory nerve (I, smell)"
+],
+"cn2": [
+"Optic nerve (II, sight)",
+"Optic nerve (II, sight)"
+],
+"cn3": [
+"Oculomotor nerve (III, most eye movements)",
+"Oculomotor nerve (III, most eye movements)"
+],
+"cn4": [
+"Trochlear nerve (IV, looks down and in)",
+"Trochlear nerve (IV, looks down and in)"
+],
+"cn5": [
+"Trigeminal nerve (V, trunk)",
+"Trigeminal nerve (V, trunk)"
+],
+"cn5_sensory_root": [
+"Sensory root of the trigeminal nerve",
+"Sensory root of the trigeminal nerve"
+],
+"cn5_motor_root": [
+"Motor root of the trigeminal nerve",
+"Motor root of the trigeminal nerve"
+],
+"cn6": [
+"Abducens nerve (VI, looks outward)",
+"Abducens nerve (VI, looks outward)"
+],
+"cn7": [
+"Facial nerve (VII, trunk)",
+"Facial nerve (VII, trunk)"
+],
+"chorda_tympani": [
+"Chorda tympani (taste branch of the facial nerve)",
+"Chorda tympani (taste branch of the facial nerve)"
+],
+"cn8": [
+"Vestibulocochlear nerve (VIII, trunk)",
+"Vestibulocochlear nerve (VIII, trunk)"
+],
+"vestibular_n": [
+"Vestibular nerve (balance)",
+"Vestibular nerve (balance)"
+],
+"cochlear_n": [
+"Cochlear nerve (hearing)",
+"Cochlear nerve (hearing)"
+],
+"cn9": [
+"Glossopharyngeal nerve (IX, throat and taste at the back)",
+"Glossopharyngeal nerve (IX, throat and taste at the back)"
+],
+"cn10": [
+"Vagus nerve (X, the wandering nerve to heart and gut)",
+"Vagus nerve (X, the wandering nerve to heart and gut)"
+],
+"cn11": [
+"Accessory nerve (XI, shrugs and turns the head)",
+"Accessory nerve (XI, shrugs and turns the head)"
+],
+"cn12": [
+"Hypoglossal nerve (XII, moves the tongue)",
+"Hypoglossal nerve (XII, moves the tongue)"
+],
+"ophthalmic_n": [
+"Ophthalmic nerve (V1)",
+"Ophthalmic nerve (V1)"
+],
+"maxillary_n": [
+"Maxillary nerve (V2)",
+"Maxillary nerve (V2)"
+],
+"meningeal_maxillary": [
+"Meningeal branch of the maxillary nerve",
+"Meningeal branch of the maxillary nerve"
+],
+"mandibular_ant_div": [
+"Anterior division of the mandibular nerve (to the chewing muscles)",
+"Anterior division of the mandibular nerve (to the chewing muscles)"
+],
+"mandibular_post_div": [
+"Posterior division of the mandibular nerve (to tongue, teeth and chin)",
+"Posterior division of the mandibular nerve (to tongue, teeth and chin)"
+],
+"buccal_n": [
+"Buccal nerve (cheek)",
+"Buccal nerve (cheek)"
+],
+"lingual_n": [
+"Lingual nerve (feeling in the tongue)",
+"Lingual nerve (feeling in the tongue)"
+],
+"inferior_alveolar": [
+"Inferior alveolar nerve (lower teeth, the dentist’s nerve)",
+"Inferior alveolar nerve (lower teeth, the dentist’s nerve)"
+],
+"mental_n": [
+"Mental nerve (chin and lower lip)",
+"Mental nerve (chin and lower lip)"
+],
+"n_mylohyoid": [
+"Nerve to the mylohyoid (floor of the mouth)",
+"Nerve to the mylohyoid (floor of the mouth)"
+],
+"anterior_root": [
+"Anterior roots of the spinal nerves (motor, out of the cord)",
+"Anterior roots of the spinal nerves (motor, out of the cord)"
+],
+"posterior_root": [
+"Posterior roots of the spinal nerves (sensory, into the cord)",
+"Posterior roots of the spinal nerves (sensory, into the cord)"
+],
+"cauda_equina": [
+"Cauda equina (the horse’s tail of roots below the cord)",
+"Cauda equina (the horse’s tail of roots below the cord)"
+],
+"intercostal_nn": [
+"Intercostal nerves (between the ribs)",
+"Intercostal nerves (between the ribs)"
+],
+"sympathetic_trunk": [
+"Sympathetic trunk",
+"Sympathetic trunk"
+],
+"sympathetic_ganglia": [
+"Ganglia of the sympathetic trunk (the beads on the chain)",
+"Ganglia of the sympathetic trunk (the beads on the chain)"
+],
+"sympathetic_nn": [
+"Sympathetic nerves (branches off the trunk)",
+"Sympathetic nerves (branches off the trunk)"
+],
+"iliohypogastric": [
+"Iliohypogastric nerve (lower belly wall)",
+"Iliohypogastric nerve (lower belly wall)"
+],
+"ilioinguinal": [
+"Ilioinguinal nerve (groin)",
+"Ilioinguinal nerve (groin)"
+],
+"genitofemoral_n": [
+"Genitofemoral nerve (trunk)",
+"Genitofemoral nerve (trunk)"
+],
+"genital_br": [
+"Genital branch of the genitofemoral nerve",
+"Genital branch of the genitofemoral nerve"
+],
+"femoral_br_gf": [
+"Femoral branch of the genitofemoral nerve (skin below the groin crease)",
+"Femoral branch of the genitofemoral nerve (skin below the groin crease)"
+],
+"pudendal": [
+"Pudendal nerve (the perineum)",
+"Pudendal nerve (the perineum)"
+],
+"bp_roots": [
+"Roots of the brachial plexus (C5–T1)",
+"Roots of the brachial plexus (C5–T1)"
+],
+"bp_sup_trunk": [
+"Superior trunk of the brachial plexus (C5–C6)",
+"Superior trunk of the brachial plexus (C5–C6)"
+],
+"bp_mid_trunk": [
+"Middle trunk of the brachial plexus (C7)",
+"Middle trunk of the brachial plexus (C7)"
+],
+"bp_inf_trunk": [
+"Inferior trunk of the brachial plexus (C8–T1)",
+"Inferior trunk of the brachial plexus (C8–T1)"
+],
+"bp_sup_ant": [
+"Anterior division of the superior trunk",
+"Anterior division of the superior trunk"
+],
+"bp_sup_post": [
+"Posterior division of the superior trunk",
+"Posterior division of the superior trunk"
+],
+"bp_mid_ant": [
+"Anterior division of the middle trunk",
+"Anterior division of the middle trunk"
+],
+"bp_mid_post": [
+"Posterior division of the middle trunk",
+"Posterior division of the middle trunk"
+],
+"bp_inf_ant": [
+"Anterior division of the inferior trunk",
+"Anterior division of the inferior trunk"
+],
+"bp_inf_post": [
+"Posterior division of the inferior trunk",
+"Posterior division of the inferior trunk"
+],
+"posterior_cord": [
+"Posterior cord of the brachial plexus (gives the radial and axillary nerves)",
+"Posterior cord of the brachial plexus (gives the radial and axillary nerves)"
+],
+"dorsal_scapular": [
+"Dorsal scapular nerve (rhomboids)",
+"Dorsal scapular nerve (rhomboids)"
+],
+"long_thoracic": [
+"Long thoracic nerve (serratus anterior, winged scapula)",
+"Long thoracic nerve (serratus anterior, winged scapula)"
+],
+"suprascapular": [
+"Suprascapular nerve (supraspinatus and infraspinatus)",
+"Suprascapular nerve (supraspinatus and infraspinatus)"
+],
+"subclavian_n": [
+"Subclavian nerve (the subclavius muscle)",
+"Subclavian nerve (the subclavius muscle)"
+],
+"lateral_pectoral": [
+"Lateral pectoral nerve (pec major)",
+"Lateral pectoral nerve (pec major)"
+],
+"medial_pectoral": [
+"Medial pectoral nerve (pec minor and major)",
+"Medial pectoral nerve (pec minor and major)"
+],
+"sup_subscapular": [
+"Superior subscapular nerve (subscapularis)",
+"Superior subscapular nerve (subscapularis)"
+],
+"inf_subscapular": [
+"Inferior subscapular nerve (subscapularis and teres major)",
+"Inferior subscapular nerve (subscapularis and teres major)"
+],
+"thoracodorsal": [
+"Thoracodorsal nerve (lats)",
+"Thoracodorsal nerve (lats)"
+],
+"axillary_n": [
+"Axillary nerve (trunk)",
+"Axillary nerve (trunk)"
+],
+"axillary_muscular": [
+"Muscular branches of the axillary nerve (deltoid, teres minor)",
+"Muscular branches of the axillary nerve (deltoid, teres minor)"
+],
+"sup_lat_brachial_cut": [
+"Superior lateral brachial cutaneous nerve (skin over the deltoid)",
+"Superior lateral brachial cutaneous nerve (skin over the deltoid)"
+],
+"musculocutaneous_n": [
+"Musculocutaneous nerve (trunk)",
+"Musculocutaneous nerve (trunk)"
+],
+"lat_antebrachial_cut": [
+"Lateral antebrachial cutaneous nerve (outer forearm skin)",
+"Lateral antebrachial cutaneous nerve (outer forearm skin)"
+],
+"median_n": [
+"Median nerve (trunk)",
+"Median nerve (trunk)"
+],
+"ulnar_n": [
+"Ulnar nerve (trunk)",
+"Ulnar nerve (trunk)"
+],
+"radial_n": [
+"Radial nerve (trunk)",
+"Radial nerve (trunk)"
+],
+"radial_muscular": [
+"Muscular branches of the radial nerve (triceps)",
+"Muscular branches of the radial nerve (triceps)"
+],
+"inf_lat_brachial_cut": [
+"Inferior lateral brachial cutaneous nerve (outer lower arm skin)",
+"Inferior lateral brachial cutaneous nerve (outer lower arm skin)"
+],
+"post_antebrachial_cut": [
+"Posterior antebrachial cutaneous nerve (back of the forearm skin)",
+"Posterior antebrachial cutaneous nerve (back of the forearm skin)"
+],
+"medial_brachial_cut": [
+"Medial brachial cutaneous nerve (inner upper arm skin)",
+"Medial brachial cutaneous nerve (inner upper arm skin)"
+],
+"med_antebrachial_cut_n": [
+"Medial antebrachial cutaneous nerve (trunk)",
+"Medial antebrachial cutaneous nerve (trunk)"
+],
+"med_antebrachial_ant": [
+"Anterior branch of the medial antebrachial cutaneous nerve",
+"Anterior branch of the medial antebrachial cutaneous nerve"
+],
+"med_antebrachial_post": [
+"Posterior branch of the medial antebrachial cutaneous nerve",
+"Posterior branch of the medial antebrachial cutaneous nerve"
+],
+"ant_interosseous": [
+"Anterior interosseous nerve (deep forearm flexors)",
+"Anterior interosseous nerve (deep forearm flexors)"
+],
+"median_muscular": [
+"Muscular branches of the median nerve (forearm flexors, thumb muscles)",
+"Muscular branches of the median nerve (forearm flexors, thumb muscles)"
+],
+"palmar_br_median": [
+"Palmar branch of the median nerve (skin of the palm)",
+"Palmar branch of the median nerve (skin of the palm)"
+],
+"common_palmar_median": [
+"Common palmar digital branches of the median nerve",
+"Common palmar digital branches of the median nerve"
+],
+"proper_palmar_median": [
+"Proper palmar digital branches of the median nerve (thumb to half the ring finger)",
+"Proper palmar digital branches of the median nerve (thumb to half the ring finger)"
+],
+"median_ulnar_comm": [
+"Communicating branch between the median and ulnar nerves",
+"Communicating branch between the median and ulnar nerves"
+],
+"ulnar_muscular": [
+"Muscular branches of the ulnar nerve (flexor carpi ulnaris)",
+"Muscular branches of the ulnar nerve (flexor carpi ulnaris)"
+],
+"palmar_br_ulnar": [
+"Palmar branch of the ulnar nerve",
+"Palmar branch of the ulnar nerve"
+],
+"dorsal_br_ulnar": [
+"Dorsal branch of the ulnar nerve (back of the hand)",
+"Dorsal branch of the ulnar nerve (back of the hand)"
+],
+"dorsal_digital_ulnar": [
+"Dorsal digital branches of the ulnar nerve",
+"Dorsal digital branches of the ulnar nerve"
+],
+"superficial_br_ulnar": [
+"Superficial branch of the ulnar nerve (skin of the little finger side)",
+"Superficial branch of the ulnar nerve (skin of the little finger side)"
+],
+"deep_br_ulnar": [
+"Deep branch of the ulnar nerve (the small hand muscles)",
+"Deep branch of the ulnar nerve (the small hand muscles)"
+],
+"common_palmar_ulnar": [
+"Common palmar digital branches of the ulnar nerve",
+"Common palmar digital branches of the ulnar nerve"
+],
+"proper_palmar_ulnar": [
+"Proper palmar digital branches of the ulnar nerve (little finger, half the ring finger)",
+"Proper palmar digital branches of the ulnar nerve (little finger, half the ring finger)"
+],
+"deep_br_radial": [
+"Deep branch of the radial nerve (into the supinator)",
+"Deep branch of the radial nerve (into the supinator)"
+],
+"post_interosseous": [
+"Posterior interosseous nerve (forearm extensors)",
+"Posterior interosseous nerve (forearm extensors)"
+],
+"superficial_br_radial": [
+"Superficial branch of the radial nerve (back of the thumb side)",
+"Superficial branch of the radial nerve (back of the thumb side)"
+],
+"dorsal_digital_radial": [
+"Dorsal digital branches of the radial nerve",
+"Dorsal digital branches of the radial nerve"
+],
+"femoral_n": [
+"Femoral nerve (trunk)",
+"Femoral nerve (trunk)"
+],
+"ant_cut_femoral": [
+"Anterior cutaneous branches of the femoral nerve (front-of-thigh skin)",
+"Anterior cutaneous branches of the femoral nerve (front-of-thigh skin)"
+],
+"lat_fem_cut": [
+"Lateral femoral cutaneous nerve (outer-thigh skin)",
+"Lateral femoral cutaneous nerve (outer-thigh skin)"
+],
+"obturator_n": [
+"Obturator nerve (trunk)",
+"Obturator nerve (trunk)"
+],
+"obturator_ant": [
+"Anterior branch of the obturator nerve",
+"Anterior branch of the obturator nerve"
+],
+"obturator_post": [
+"Posterior branch of the obturator nerve",
+"Posterior branch of the obturator nerve"
+],
+"sciatic": [
+"Sciatic nerve (the big nerve down the back of the thigh)",
+"Sciatic nerve (the big nerve down the back of the thigh)"
+],
+"post_fem_cut_n": [
+"Posterior femoral cutaneous nerve (trunk)",
+"Posterior femoral cutaneous nerve (trunk)"
+],
+"post_fem_cut_ant_root": [
+"Anterior root of the posterior femoral cutaneous nerve",
+"Anterior root of the posterior femoral cutaneous nerve"
+],
+"post_fem_cut_post_root": [
+"Posterior root of the posterior femoral cutaneous nerve",
+"Posterior root of the posterior femoral cutaneous nerve"
+],
+"superior_gluteal": [
+"Superior gluteal nerve (glute med and min, the hip-drop nerve)",
+"Superior gluteal nerve (glute med and min, the hip-drop nerve)"
+],
+"n_piriformis": [
+"Nerve to the piriformis",
+"Nerve to the piriformis"
+],
+"n_quadratus_femoris": [
+"Nerve to the quadratus femoris",
+"Nerve to the quadratus femoris"
+],
+"saphenous_n": [
+"Saphenous nerve (trunk)",
+"Saphenous nerve (trunk)"
+],
+"infrapatellar_saph": [
+"Infrapatellar branch of the saphenous nerve (skin below the kneecap)",
+"Infrapatellar branch of the saphenous nerve (skin below the kneecap)"
+],
+"medial_crural_cut": [
+"Medial crural cutaneous branches of the saphenous nerve (inner shin skin)",
+"Medial crural cutaneous branches of the saphenous nerve (inner shin skin)"
+],
+"tibial_n": [
+"Tibial nerve (trunk)",
+"Tibial nerve (trunk)"
+],
+"medial_sural_cut": [
+"Medial sural cutaneous nerve (from the tibial, joins the sural)",
+"Medial sural cutaneous nerve (from the tibial, joins the sural)"
+],
+"common_fibular_n": [
+"Common fibular nerve (trunk, round the neck of the fibula)",
+"Common fibular nerve (trunk, round the neck of the fibula)"
+],
+"sural_comm": [
+"Sural communicating branch of the common fibular nerve",
+"Sural communicating branch of the common fibular nerve"
+],
+"sural_n": [
+"Sural nerve (trunk)",
+"Sural nerve (trunk)"
+],
+"superficial_fibular_n": [
+"Superficial fibular nerve (trunk)",
+"Superficial fibular nerve (trunk)"
+],
+"deep_fibular_n": [
+"Deep fibular nerve (trunk)",
+"Deep fibular nerve (trunk)"
+],
+"deep_fibular_muscular": [
+"Muscular branches of the deep fibular nerve (tibialis anterior, toe extensors)",
+"Muscular branches of the deep fibular nerve (tibialis anterior, toe extensors)"
+],
+"medial_dorsal_cut_foot": [
+"Medial dorsal cutaneous nerve of the foot",
+"Medial dorsal cutaneous nerve of the foot"
+],
+"intermediate_dorsal_cut_foot": [
+"Intermediate dorsal cutaneous nerve of the foot",
+"Intermediate dorsal cutaneous nerve of the foot"
+],
+"dorsal_digital_sup_fib": [
+"Dorsal digital branches of the superficial fibular nerve",
+"Dorsal digital branches of the superficial fibular nerve"
+],
+"dorsal_digital_deep_fib": [
+"Dorsal digital branches of the deep fibular nerve (the web between the big and second toes)",
+"Dorsal digital branches of the deep fibular nerve (the web between the big and second toes)"
+],
+"medial_plantar_n": [
+"Medial plantar nerve (trunk)",
+"Medial plantar nerve (trunk)"
+],
+"common_plantar_medial": [
+"Common plantar digital branches of the medial plantar nerve",
+"Common plantar digital branches of the medial plantar nerve"
+],
+"proper_plantar_medial": [
+"Proper plantar digital branches of the medial plantar nerve (big toe to half the fourth)",
+"Proper plantar digital branches of the medial plantar nerve (big toe to half the fourth)"
+],
+"lateral_plantar_n": [
+"Lateral plantar nerve (trunk)",
+"Lateral plantar nerve (trunk)"
+],
+"common_plantar_lateral": [
+"Common plantar digital branches of the lateral plantar nerve",
+"Common plantar digital branches of the lateral plantar nerve"
+],
+"proper_plantar_lateral": [
+"Proper plantar digital branches of the lateral plantar nerve (little toe, half the fourth)",
+"Proper plantar digital branches of the lateral plantar nerve (little toe, half the fourth)"
+]
+},
+"groups": {
+"cn1": [
+"Olfactory nerve (I, smell)",
+"Olfactory nerve (I, smell)"
+],
+"cn2": [
+"Optic nerve (II, sight)",
+"Optic nerve (II, sight)"
+],
+"cn3": [
+"Oculomotor nerve (III, most eye movements)",
+"Oculomotor nerve (III, most eye movements)"
+],
+"cn4": [
+"Trochlear nerve (IV, looks down and in)",
+"Trochlear nerve (IV, looks down and in)"
+],
+"trigeminal": [
+"Trigeminal nerve (V, feeling in the face, chewing)",
+"Trigeminal nerve (V, feeling in the face, chewing)"
+],
+"cn6": [
+"Abducens nerve (VI, looks outward)",
+"Abducens nerve (VI, looks outward)"
+],
+"facial": [
+"Facial nerve (VII, face movement, taste)",
+"Facial nerve (VII, face movement, taste)"
+],
+"vestibulocochlear": [
+"Vestibulocochlear nerve (VIII, hearing and balance)",
+"Vestibulocochlear nerve (VIII, hearing and balance)"
+],
+"cn9": [
+"Glossopharyngeal nerve (IX, throat and taste at the back)",
+"Glossopharyngeal nerve (IX, throat and taste at the back)"
+],
+"cn10": [
+"Vagus nerve (X, the wandering nerve to heart and gut)",
+"Vagus nerve (X, the wandering nerve to heart and gut)"
+],
+"cn11": [
+"Accessory nerve (XI, shrugs and turns the head)",
+"Accessory nerve (XI, shrugs and turns the head)"
+],
+"cn12": [
+"Hypoglossal nerve (XII, moves the tongue)",
+"Hypoglossal nerve (XII, moves the tongue)"
+],
+"ophthalmic": [
+"Ophthalmic nerve (V1, forehead and eye)",
+"Ophthalmic nerve (V1, forehead and eye)"
+],
+"maxillary": [
+"Maxillary nerve (V2, cheek and upper teeth)",
+"Maxillary nerve (V2, cheek and upper teeth)"
+],
+"mandibular": [
+"Mandibular nerve (V3, jaw, lower teeth, chewing muscles)",
+"Mandibular nerve (V3, jaw, lower teeth, chewing muscles)"
+],
+"spinal_roots": [
+"Roots of the spinal nerves",
+"Roots of the spinal nerves"
+],
+"cauda_equina": [
+"Cauda equina (the horse’s tail of roots below the cord)",
+"Cauda equina (the horse’s tail of roots below the cord)"
+],
+"intercostal_nn": [
+"Intercostal nerves (between the ribs)",
+"Intercostal nerves (between the ribs)"
+],
+"sympathetic": [
+"Sympathetic trunk (the fight-or-flight chain)",
+"Sympathetic trunk (the fight-or-flight chain)"
+],
+"iliohypogastric": [
+"Iliohypogastric nerve (lower belly wall)",
+"Iliohypogastric nerve (lower belly wall)"
+],
+"ilioinguinal": [
+"Ilioinguinal nerve (groin)",
+"Ilioinguinal nerve (groin)"
+],
+"genitofemoral": [
+"Genitofemoral nerve",
+"Genitofemoral nerve"
+],
+"pudendal": [
+"Pudendal nerve (the perineum)",
+"Pudendal nerve (the perineum)"
+],
+"bp_roots": [
+"Roots of the brachial plexus (C5–T1)",
+"Roots of the brachial plexus (C5–T1)"
+],
+"bp_trunks": [
+"Trunks of the brachial plexus (superior, middle, inferior)",
+"Trunks of the brachial plexus (superior, middle, inferior)"
+],
+"posterior_cord": [
+"Posterior cord of the brachial plexus (gives the radial and axillary nerves)",
+"Posterior cord of the brachial plexus (gives the radial and axillary nerves)"
+],
+"dorsal_scapular": [
+"Dorsal scapular nerve (rhomboids)",
+"Dorsal scapular nerve (rhomboids)"
+],
+"long_thoracic": [
+"Long thoracic nerve (serratus anterior, winged scapula)",
+"Long thoracic nerve (serratus anterior, winged scapula)"
+],
+"suprascapular": [
+"Suprascapular nerve (supraspinatus and infraspinatus)",
+"Suprascapular nerve (supraspinatus and infraspinatus)"
+],
+"subclavian_n": [
+"Subclavian nerve (the subclavius muscle)",
+"Subclavian nerve (the subclavius muscle)"
+],
+"pectoral_nn": [
+"Pectoral nerves (medial and lateral)",
+"Pectoral nerves (medial and lateral)"
+],
+"subscapular_nn": [
+"Subscapular and thoracodorsal nerves",
+"Subscapular and thoracodorsal nerves"
+],
+"axillary": [
+"Axillary nerve (deltoid and shoulder skin)",
+"Axillary nerve (deltoid and shoulder skin)"
+],
+"musculocutaneous": [
+"Musculocutaneous nerve (biceps nerve)",
+"Musculocutaneous nerve (biceps nerve)"
+],
+"median": [
+"Median nerve (carpal-tunnel nerve)",
+"Median nerve (carpal-tunnel nerve)"
+],
+"ulnar": [
+"Ulnar nerve (funny-bone nerve)",
+"Ulnar nerve (funny-bone nerve)"
+],
+"radial": [
+"Radial nerve (wrist-drop nerve)",
+"Radial nerve (wrist-drop nerve)"
+],
+"medial_brachial_cut": [
+"Medial brachial cutaneous nerve (inner upper arm skin)",
+"Medial brachial cutaneous nerve (inner upper arm skin)"
+],
+"med_antebrachial_cut": [
+"Medial antebrachial cutaneous nerve (inner forearm skin)",
+"Medial antebrachial cutaneous nerve (inner forearm skin)"
+],
+"femoral": [
+"Femoral nerve (quads nerve)",
+"Femoral nerve (quads nerve)"
+],
+"lat_fem_cut": [
+"Lateral femoral cutaneous nerve (outer-thigh skin)",
+"Lateral femoral cutaneous nerve (outer-thigh skin)"
+],
+"obturator": [
+"Obturator nerve (inner-thigh nerve)",
+"Obturator nerve (inner-thigh nerve)"
+],
+"sciatic": [
+"Sciatic nerve (the big nerve down the back of the thigh)",
+"Sciatic nerve (the big nerve down the back of the thigh)"
+],
+"post_fem_cut": [
+"Posterior femoral cutaneous nerve (back-of-thigh skin)",
+"Posterior femoral cutaneous nerve (back-of-thigh skin)"
+],
+"superior_gluteal": [
+"Superior gluteal nerve (glute med and min, the hip-drop nerve)",
+"Superior gluteal nerve (glute med and min, the hip-drop nerve)"
+],
+"n_piriformis": [
+"Nerve to the piriformis",
+"Nerve to the piriformis"
+],
+"n_quadratus_femoris": [
+"Nerve to the quadratus femoris",
+"Nerve to the quadratus femoris"
+],
+"saphenous": [
+"Saphenous nerve (inner shin skin)",
+"Saphenous nerve (inner shin skin)"
+],
+"tibial": [
+"Tibial nerve (calf and sole)",
+"Tibial nerve (calf and sole)"
+],
+"common_fibular": [
+"Common fibular nerve (foot-drop nerve)",
+"Common fibular nerve (foot-drop nerve)"
+],
+"sural": [
+"Sural nerve (outer ankle skin)",
+"Sural nerve (outer ankle skin)"
+],
+"superficial_fibular": [
+"Superficial fibular nerve (top-of-foot skin)",
+"Superficial fibular nerve (top-of-foot skin)"
+],
+"deep_fibular": [
+"Deep fibular nerve (lifts the foot)",
+"Deep fibular nerve (lifts the foot)"
+],
+"medial_plantar": [
+"Medial plantar nerve (inner sole)",
+"Medial plantar nerve (inner sole)"
+],
+"lateral_plantar": [
+"Lateral plantar nerve (outer sole)",
+"Lateral plantar nerve (outer sole)"
+]
+},
+"regions": {
+"head": "Head & neck",
+"torso": "Torso",
+"arm": "Arm",
+"leg": "Leg"
+},
+"subs": {
+"cranial": "Cranial nerves",
+"face": "Face & jaw",
+"spine": "Spinal cord & roots",
+"chest": "Chest",
+"pelvis": "Abdomen & pelvis",
+"plexus": "Brachial plexus",
+"upperarm": "Shoulder & arm",
+"hand": "Forearm & hand",
+"thigh": "Hip & thigh",
+"lowerleg": "Lower leg",
+"foot": "Foot"
+},
+"tips": {}
+}
