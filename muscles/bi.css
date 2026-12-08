@@ -1,0 +1,29 @@
+/* Bilingual labels: the Arabic on its own line, the English under it, smaller and lighter.
+   bi.js splits every "Arabic ¦ English" text into the two spans these rules style. */
+.bi-ar, .bi-en { display: block; }
+
+.bi-en {
+  font-size: .68em;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: .01em;
+  opacity: .6;
+  text-transform: none;
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: match-parent;   /* the English sits under the Arabic on the same side */
+  white-space: normal;
+}
+
+/* the name on the card, the callout and a list row: a little air between the two lines */
+.pname .bi-en, .callout .bi-en, .search-row .bi-en, li .bi-en { margin-top: 1px; }
+
+/* the English of a bone name is never the thing being read first: it keeps its own smaller size */
+.pname .bi-ar { line-height: 1.15; }
+
+/* the prompt's English pill under the name */
+.phint { max-width: min(100%, 34ch); }
+
+@media (max-width: 720px) {
+  .bi-en { font-size: .66em; }
+}
