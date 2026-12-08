@@ -1882,699 +1882,706 @@
  "tips": {},
  "notes": {
   "frontalis": {
-   "does": "يرفع الحاجبين ويُجعد الجبهة، كما في الدهشة."
+   "does": "يرفع الحاجبين ويُجعد الجبهة، كما في الدهشة. ¦ Raises the eyebrows and wrinkles the forehead, as in surprise."
   },
   "occipitalis": {
-   "does": "يشد فروة الرأس للخلف بالتعاون مع العضلة الجبهية."
+   "does": "يشد فروة الرأس للخلف بالتعاون مع العضلة الجبهية. ¦ Pulls the scalp back, working with the frontalis."
   },
   "temporoparietalis": {
-   "does": "يشد فروة الرأس؛ صفيحة رقيقة فوق الأذن."
+   "does": "يشد فروة الرأس؛ صفيحة رقيقة فوق الأذن. ¦ Tightens the scalp; a thin sheet above the ear."
   },
   "orbicularis_oculi": {
-   "does": "يغلق الجفنين: برفق عند الرمش، وبقوة عند إغماض العينين."
+   "does": "يغلق الجفنين: برفق عند الرمش، وبقوة عند إغماض العينين. ¦ Closes the eyelids: gently to blink, tightly to squeeze the eyes shut."
   },
   "corrugator": {
-   "does": "يسحب الحاجبين للأسفل وللداخل، كما في العبوس."
+   "does": "يسحب الحاجبين للأسفل وللداخل، كما في العبوس. ¦ Pulls the eyebrows down and together, as in a frown."
   },
   "procerus": {
-   "does": "يسحب الحاجبين الداخليين للأسفل ويُجعد جسر الأنف."
+   "does": "يسحب الحاجبين الداخليين للأسفل ويُجعد جسر الأنف. ¦ Pulls the inner eyebrows down, wrinkling the bridge of the nose."
   },
   "nasalis": {
-   "does": "يضيّق المنخرين ويوسّعهما."
+   "does": "يضيّق المنخرين ويوسّعهما. ¦ Narrows and flares the nostrils."
   },
   "depressor_septi": {
-   "does": "يسحب طرف الأنف للأسفل."
+   "does": "يسحب طرف الأنف للأسفل. ¦ Pulls the tip of the nose down."
   },
   "llsan": {
-   "does": "يرفع الشفة العليا ويوسّع المنخر، كما في التكشير."
+   "does": "يرفع الشفة العليا ويوسّع المنخر، كما في التكشير. ¦ Lifts the upper lip and flares the nostril, as in a snarl."
   },
   "lls": {
-   "does": "يرفع الشفة العليا."
+   "does": "يرفع الشفة العليا. ¦ Lifts the upper lip."
   },
   "zyg_minor": {
-   "does": "يرفع الشفة العليا فيُظهر الأسنان العلوية."
+   "does": "يرفع الشفة العليا فيُظهر الأسنان العلوية. ¦ Lifts the upper lip, showing the upper teeth."
   },
   "zyg_major": {
-   "does": "يسحب زاويتي الفم لأعلى وللخارج؛ العضلة الرئيسية في الابتسام."
+   "does": "يسحب زاويتي الفم لأعلى وللخارج؛ العضلة الرئيسية في الابتسام. ¦ Pulls the corners of the mouth up and out; the main smiling muscle."
   },
   "lao": {
-   "does": "يرفع زاويتي الفم."
+   "does": "يرفع زاويتي الفم. ¦ Lifts the corners of the mouth."
   },
   "risorius": {
-   "does": "يسحب زاويتي الفم للجانبين، كما في تكشيرة الامتعاض."
+   "does": "يسحب زاويتي الفم للجانبين، كما في تكشيرة الامتعاض. ¦ Pulls the corners of the mouth sideways, as in a grimace."
   },
   "orbicularis_oris": {
-   "does": "يغلق الشفتين ويضمّهما، كما في القبلة."
+   "does": "يغلق الشفتين ويضمّهما، كما في القبلة. ¦ Closes and purses the lips, as in a kiss."
   },
   "buccinator": {
-   "does": "يضغط الخدين على الأسنان عند المضغ أو النفخ."
+   "does": "يضغط الخدين على الأسنان عند المضغ أو النفخ. ¦ Presses the cheeks against the teeth when chewing or blowing."
   },
   "dao": {
-   "does": "يسحب زاويتي الفم للأسفل، كما في الحزن."
+   "does": "يسحب زاويتي الفم للأسفل، كما في الحزن. ¦ Pulls the corners of the mouth down, as in a sad face."
   },
   "dli": {
-   "does": "يسحب الشفة السفلى للأسفل."
+   "does": "يسحب الشفة السفلى للأسفل. ¦ Pulls the lower lip down."
   },
   "mentalis": {
-   "does": "يرفع الذقن ويُجعدها ويدفع الشفة السفلى للخارج، كما في العبوس بالشفة."
+   "does": "يرفع الذقن ويُجعدها ويدفع الشفة السفلى للخارج، كما في العبوس بالشفة. ¦ Raises and wrinkles the chin and pushes the lower lip out, as in a pout."
   },
   "lps": {
-   "does": "يرفع الجفن العلوي."
+   "does": "يرفع الجفن العلوي. ¦ Lifts the upper eyelid."
   },
   "sup_rectus": {
-   "does": "يحرك العين لأعلى (وإلى الداخل قليلًا)."
+   "does": "يحرك العين لأعلى (وإلى الداخل قليلًا). ¦ Turns the eye up (and slightly inward)."
   },
   "inf_rectus": {
-   "does": "يحرك العين لأسفل (وإلى الداخل قليلًا)."
+   "does": "يحرك العين لأسفل (وإلى الداخل قليلًا). ¦ Turns the eye down (and slightly inward)."
   },
   "med_rectus": {
-   "does": "يحرك العين للداخل نحو الأنف."
+   "does": "يحرك العين للداخل نحو الأنف. ¦ Turns the eye inward, toward the nose."
   },
   "lat_rectus": {
-   "does": "يحرك العين للخارج بعيدًا عن الأنف."
+   "does": "يحرك العين للخارج بعيدًا عن الأنف. ¦ Turns the eye outward, away from the nose."
   },
   "sup_oblique": {
-   "does": "يحرك العين لأسفل وللخارج. وتره يمر عبر بكرة صغيرة (التروكليا)."
+   "does": "يحرك العين لأسفل وللخارج. وتره يمر عبر بكرة صغيرة (التروكليا). ¦ Turns the eye down and out. Its tendon runs through a pulley, the trochlea."
   },
   "inf_oblique": {
-   "does": "يحرك العين لأعلى وللخارج."
+   "does": "يحرك العين لأعلى وللخارج. ¦ Turns the eye up and out."
   },
   "masseter": {
-   "does": "يغلق الفك؛ العضلة الرئيسية في المضغ، وهي قوية جدًا بالنسبة لحجمها."
+   "does": "يغلق الفك؛ العضلة الرئيسية في المضغ، وهي قوية جدًا بالنسبة لحجمها. ¦ Closes the jaw; the main chewing muscle, and very strong for its size."
   },
   "temporalis": {
-   "does": "يغلق الفك ويسحبه للخلف."
+   "does": "يغلق الفك ويسحبه للخلف. ¦ Closes the jaw and pulls it back."
   },
   "med_pterygoid": {
-   "does": "يغلق الفك ويحركه جانبًا عند المضغ."
+   "does": "يغلق الفك ويحركه جانبًا عند المضغ. ¦ Closes the jaw and moves it side to side when chewing."
   },
   "lat_pterygoid": {
-   "does": "يفتح الفك ويحركه للأمام وإلى الجانبين."
+   "does": "يفتح الفك ويحركه للأمام وإلى الجانبين. ¦ Opens the jaw and moves it forward and side to side."
   },
   "genioglossus": {
-   "does": "يُخرج اللسان؛ ويشكل معظم كتلة اللسان."
+   "does": "يُخرج اللسان؛ ويشكل معظم كتلة اللسان. ¦ Sticks the tongue out; it makes up most of the tongue."
   },
   "hyoglossus": {
-   "does": "يسحب اللسان لأسفل وللخلف."
+   "does": "يسحب اللسان لأسفل وللخلف. ¦ Pulls the tongue down and back."
   },
   "platysma": {
-   "does": "يشد جلد الرقبة ويسحب زاويتي الفم للأسفل."
+   "does": "يشد جلد الرقبة ويسحب زاويتي الفم للأسفل. ¦ Tightens the skin of the neck and pulls the corners of the mouth down."
   },
   "scm": {
-   "does": "يدير الرأس للجهة المقابلة؛ والعضلتان معًا تثنيان الرقبة للأمام."
+   "does": "يدير الرأس للجهة المقابلة؛ والعضلتان معًا تثنيان الرقبة للأمام. ¦ Turns the head to the opposite side; the left and right muscles together bend the neck forward."
   },
   "digastric": {
-   "does": "يفتح الفك ويرفع العظم اللامي عند البلع."
+   "does": "يفتح الفك ويرفع العظم اللامي عند البلع. ¦ Opens the jaw and lifts the hyoid bone when swallowing."
   },
   "mylohyoid": {
-   "does": "يرفع أرضية الفم والعظم اللامي عند البلع."
+   "does": "يرفع أرضية الفم والعظم اللامي عند البلع. ¦ Raises the floor of the mouth and the hyoid bone when swallowing."
   },
   "stylohyoid": {
-   "does": "يسحب العظم اللامي لأعلى وللخلف عند البلع."
+   "does": "يسحب العظم اللامي لأعلى وللخلف عند البلع. ¦ Pulls the hyoid bone up and back when swallowing."
   },
   "geniohyoid": {
-   "does": "يسحب العظم اللامي للأمام ولأعلى."
+   "does": "يسحب العظم اللامي للأمام ولأعلى. ¦ Pulls the hyoid bone forward and up."
   },
   "sternohyoid": {
-   "does": "يسحب العظم اللامي لأسفل بعد البلع."
+   "does": "يسحب العظم اللامي لأسفل بعد البلع. ¦ Pulls the hyoid bone down after swallowing."
   },
   "omohyoid": {
-   "does": "يسحب العظم اللامي لأسفل. له بطنان يربطهما وتر."
+   "does": "يسحب العظم اللامي لأسفل. له بطنان يربطهما وتر. ¦ Pulls the hyoid bone down. It has two bellies joined by a tendon."
   },
   "sternothyroid": {
-   "does": "يسحب الحنجرة (صندوق الصوت) لأسفل."
+   "does": "يسحب الحنجرة (صندوق الصوت) لأسفل. ¦ Pulls the larynx (voice box) down."
   },
   "thyrohyoid": {
-   "does": "يسحب العظم اللامي لأسفل، أو يرفع الحنجرة."
+   "does": "يسحب العظم اللامي لأسفل، أو يرفع الحنجرة. ¦ Pulls the hyoid bone down, or lifts the larynx."
   },
   "scalene_ant": {
-   "does": "يثني الرقبة للجانب ويرفع الضلع الأول عند التنفس بعمق."
+   "does": "يثني الرقبة للجانب ويرفع الضلع الأول عند التنفس بعمق. ¦ Bends the neck to the side and lifts the first rib when breathing hard."
   },
   "scalene_mid": {
-   "does": "يثني الرقبة للجانب ويرفع الضلع الأول."
+   "does": "يثني الرقبة للجانب ويرفع الضلع الأول. ¦ Bends the neck to the side and lifts the first rib."
   },
   "scalene_post": {
-   "does": "يثني الرقبة للجانب ويرفع الضلع الثاني."
+   "does": "يثني الرقبة للجانب ويرفع الضلع الثاني. ¦ Bends the neck to the side and lifts the second rib."
   },
   "longus_colli": {
-   "does": "يثني الرقبة للأمام."
+   "does": "يثني الرقبة للأمام. ¦ Bends the neck forward."
   },
   "longus_capitis": {
-   "does": "يثني الرأس والرقبة للأمام."
+   "does": "يثني الرأس والرقبة للأمام. ¦ Bends the head and neck forward."
   },
   "rca": {
-   "does": "يحني الرأس للأمام."
+   "does": "يحني الرأس للأمام. ¦ Nods the head forward."
   },
   "rcl": {
-   "does": "يميل الرأس للجانب."
+   "does": "يميل الرأس للجانب. ¦ Tilts the head to the side."
   },
   "sup_constrictor": {
-   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأعلى من الثلاث."
+   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأعلى من الثلاث. ¦ Squeezes food down the throat when swallowing; the highest of the three."
   },
   "mid_constrictor": {
-   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأوسط من الثلاث."
+   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأوسط من الثلاث. ¦ Squeezes food down the throat when swallowing; the middle of the three."
   },
   "inf_constrictor": {
-   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأسفل من الثلاث."
+   "does": "يدفع الطعام لأسفل البلعوم عند البلع؛ الأسفل من الثلاث. ¦ Squeezes food down the throat when swallowing; the lowest of the three."
   },
   "stylopharyngeus": {
-   "does": "يرفع البلعوم ويوسّعه عند البلع."
+   "does": "يرفع البلعوم ويوسّعه عند البلع. ¦ Lifts and widens the throat when swallowing."
   },
   "palatopharyngeus": {
-   "does": "يرفع البلعوم ويساعد في إغلاق الأنف عند البلع."
+   "does": "يرفع البلعوم ويساعد في إغلاق الأنف عند البلع. ¦ Lifts the throat and helps close off the nose when swallowing."
   },
   "cricothyroid": {
-   "does": "يمدّ الحبال الصوتية لرفع حدة الصوت."
+   "does": "يمدّ الحبال الصوتية لرفع حدة الصوت. ¦ Stretches the vocal cords to raise the pitch of the voice."
   },
   "thyroarytenoid": {
-   "does": "يقصّر الحبال الصوتية ويرخيها فيخفض حدة الصوت."
+   "does": "يقصّر الحبال الصوتية ويرخيها فيخفض حدة الصوت. ¦ Shortens and relaxes the vocal cords, lowering the pitch."
   },
   "oblique_arytenoid": {
-   "does": "يضيّق مدخل الحنجرة عند البلع حتى لا ينزل الطعام إلى القصبة."
+   "does": "يضيّق مدخل الحنجرة عند البلع حتى لا ينزل الطعام إلى القصبة. ¦ Narrows the entrance to the larynx when swallowing, so food doesn’t go down the windpipe."
   },
   "transverse_arytenoid": {
-   "does": "يقرّب الحبلين الصوتيين من بعضهما."
+   "does": "يقرّب الحبلين الصوتيين من بعضهما. ¦ Brings the vocal cords together."
   },
   "lat_cricoarytenoid": {
-   "does": "يقرّب الحبلين الصوتيين للكلام."
+   "does": "يقرّب الحبلين الصوتيين للكلام. ¦ Brings the vocal cords together for speech."
   },
   "pec_major": {
-   "does": "يقرّب الذراع عبر الجسم ويلفّها للداخل.",
-   "trained": "الضغط بالبار، الضغط الأرضي، التفريج."
+   "does": "يقرّب الذراع عبر الجسم ويلفّها للداخل. ¦ Brings the arm across the body and rotates it inward.",
+   "trained": "الضغط بالبار، الضغط الأرضي، التفريج. ¦ bench press, push-ups, flyes."
   },
   "pec_major_clav": {
-   "does": "يرفع الذراع للأمام وعبر الجسم.",
-   "trained": "الضغط المائل، الضغط الأرضي."
+   "does": "يرفع الذراع للأمام وعبر الجسم. ¦ Raises the arm forward and across the body.",
+   "trained": "الضغط المائل، الضغط الأرضي. ¦ incline press, push-ups."
   },
   "pec_major_stern": {
-   "does": "يسحب الذراع لأسفل وعبر الجسم.",
-   "trained": "الضغط بالبار، الغطس."
+   "does": "يسحب الذراع لأسفل وعبر الجسم. ¦ Pulls the arm down and across the body.",
+   "trained": "الضغط بالبار، الغطس. ¦ bench press, dips."
   },
   "pec_minor": {
-   "does": "يسحب لوح الكتف للأمام ولأسفل."
+   "does": "يسحب لوح الكتف للأمام ولأسفل. ¦ Pulls the shoulder blade forward and down."
   },
   "subclavius": {
-   "does": "يثبّت الترقوة ويسحبها لأسفل وللداخل."
+   "does": "يثبّت الترقوة ويسحبها لأسفل وللداخل. ¦ Steadies the collarbone, pulling it down and in."
   },
   "serratus_ant": {
-   "does": "يسحب لوح الكتف للأمام حول الأضلاع ويساعد في رفع الذراع فوق الرأس.",
-   "trained": "الضغط الأرضي، اللكمات."
+   "does": "يسحب لوح الكتف للأمام حول الأضلاع ويساعد في رفع الذراع فوق الرأس. ¦ Pulls the shoulder blade forward around the ribs and helps raise the arm overhead.",
+   "trained": "الضغط الأرضي، اللكمات. ¦ push-ups, punches."
   },
   "ext_intercostals": {
-   "does": "ترفع الأضلاع للشهيق."
+   "does": "ترفع الأضلاع للشهيق. ¦ Lift the ribs to breathe in."
   },
   "int_intercostals": {
-   "does": "تسحب الأضلاع لأسفل للزفير القوي."
+   "does": "تسحب الأضلاع لأسفل للزفير القوي. ¦ Pull the ribs down to breathe out hard."
   },
   "innermost_intercostals": {
-   "does": "تساعد العضلات الوربية الداخلية في تحريك الأضلاع."
+   "does": "تساعد العضلات الوربية الداخلية في تحريك الأضلاع. ¦ Help the internal intercostals move the ribs."
   },
   "transversus_thoracis": {
-   "does": "يسحب مقدمة الأضلاع لأسفل ويساعد في الزفير."
+   "does": "يسحب مقدمة الأضلاع لأسفل ويساعد في الزفير. ¦ Pulls the front of the ribs down, helping you breathe out."
   },
   "levatores_costarum": {
-   "does": "ترفع الأضلاع."
+   "does": "ترفع الأضلاع. ¦ Lift the ribs."
   },
   "diaphragm": {
-   "does": "يتسطّح لسحب الهواء إلى الرئتين؛ العضلة الرئيسية في التنفس."
+   "does": "يتسطّح لسحب الهواء إلى الرئتين؛ العضلة الرئيسية في التنفس. ¦ Flattens to pull air into the lungs; the main breathing muscle."
   },
   "rectus_abdominis": {
-   "does": "يثني الجذع للأمام، كما في تمرين البطن.",
-   "trained": "تمرين البطن، رفع الساقين، البلانك."
+   "does": "يثني الجذع للأمام، كما في تمرين البطن. ¦ Bends the trunk forward, as in a sit-up.",
+   "trained": "تمرين البطن، رفع الساقين، البلانك. ¦ crunches, leg raises, planks."
   },
   "ext_oblique": {
-   "does": "يثني الجذع للجانب ويلفّه للجهة المقابلة.",
-   "trained": "البلانك الجانبي، تمرين تقطيع الخشب."
+   "does": "يثني الجذع للجانب ويلفّه للجهة المقابلة. ¦ Bends the trunk to the side and twists it to the opposite side.",
+   "trained": "البلانك الجانبي، تمرين تقطيع الخشب. ¦ side planks, woodchops."
   },
   "int_oblique": {
-   "does": "يثني الجذع للجانب ويلفّه لنفس الجهة.",
-   "trained": "البلانك الجانبي، تمرين تقطيع الخشب."
+   "does": "يثني الجذع للجانب ويلفّه لنفس الجهة. ¦ Bends the trunk to the side and twists it to the same side.",
+   "trained": "البلانك الجانبي، تمرين تقطيع الخشب. ¦ side planks, woodchops."
   },
   "transversus_abdominis": {
-   "does": "يسحب البطن للداخل ويدعم العمود الفقري.",
-   "trained": "البلانك، شفط البطن."
+   "does": "يسحب البطن للداخل ويدعم العمود الفقري. ¦ Pulls the belly in and braces the spine.",
+   "trained": "البلانك، شفط البطن. ¦ planks, stomach vacuums."
   },
   "pyramidalis": {
-   "does": "يشد الخط الأبيض. غائب عند بعض الناس."
+   "does": "يشد الخط الأبيض. غائب عند بعض الناس. ¦ Tightens the linea alba. Missing in some people."
   },
   "quadratus_lumborum": {
-   "does": "يثني الجذع للجانب ويرفع الحوض في نفس الجهة.",
-   "trained": "البلانك الجانبي، حمل الحقيبة بيد واحدة."
+   "does": "يثني الجذع للجانب ويرفع الحوض في نفس الجهة. ¦ Bends the trunk to the side and lifts the hip on the same side.",
+   "trained": "البلانك الجانبي، حمل الحقيبة بيد واحدة. ¦ side planks, suitcase carries."
   },
   "trapezius": {
-   "does": "يرفع لوحي الكتف ويخفضهما ويسحبهما للخلف ويدوّرهما.",
-   "trained": "رفع الأكتاف، السحب، سحب الحبل للوجه."
+   "does": "يرفع لوحي الكتف ويخفضهما ويسحبهما للخلف ويدوّرهما. ¦ Lifts, lowers, pulls back and rotates the shoulder blades.",
+   "trained": "رفع الأكتاف، السحب، سحب الحبل للوجه. ¦ shrugs, rows, face pulls."
   },
   "trap_upper": {
-   "does": "يرفع الكتفين ويساعد في إمالة الرأس للخلف.",
-   "trained": "رفع الأكتاف."
+   "does": "يرفع الكتفين ويساعد في إمالة الرأس للخلف. ¦ Shrugs the shoulders and helps tilt the head back.",
+   "trained": "رفع الأكتاف. ¦ shrugs."
   },
   "trap_middle": {
-   "does": "يقرّب لوحي الكتف من بعضهما.",
-   "trained": "السحب، سحب الحبل للوجه."
+   "does": "يقرّب لوحي الكتف من بعضهما. ¦ Pulls the shoulder blades together.",
+   "trained": "السحب، سحب الحبل للوجه. ¦ rows, face pulls."
   },
   "trap_lower": {
-   "does": "يسحب لوحي الكتف لأسفل ويدوّرهما مع رفع الذراع.",
-   "trained": "رفع الذراعين على شكل Y، العقلة."
+   "does": "يسحب لوحي الكتف لأسفل ويدوّرهما مع رفع الذراع. ¦ Pulls the shoulder blades down and rotates them as the arm goes up.",
+   "trained": "رفع الذراعين على شكل Y، العقلة. ¦ Y-raises, pull-ups."
   },
   "lat_dorsi": {
-   "does": "يسحب الذراع لأسفل وللخلف نحو الجسم ويلفّها للداخل.",
-   "trained": "العقلة، سحب البكرة العلوي، السحب."
+   "does": "يسحب الذراع لأسفل وللخلف نحو الجسم ويلفّها للداخل. ¦ Pulls the arm down and back toward the body and rotates it inward.",
+   "trained": "العقلة، سحب البكرة العلوي، السحب. ¦ pull-ups, lat pulldowns, rows."
   },
   "rhomboid_major": {
-   "does": "يسحب لوح الكتف نحو العمود الفقري.",
-   "trained": "السحب."
+   "does": "يسحب لوح الكتف نحو العمود الفقري. ¦ Pulls the shoulder blade toward the spine.",
+   "trained": "السحب. ¦ rows."
   },
   "rhomboid_minor": {
-   "does": "يسحب لوح الكتف نحو العمود الفقري.",
-   "trained": "السحب."
+   "does": "يسحب لوح الكتف نحو العمود الفقري. ¦ Pulls the shoulder blade toward the spine.",
+   "trained": "السحب. ¦ rows."
   },
   "levator_scapulae": {
-   "does": "يرفع لوح الكتف ويثني الرقبة للجانب.",
-   "trained": "رفع الأكتاف."
+   "does": "يرفع لوح الكتف ويثني الرقبة للجانب. ¦ Lifts the shoulder blade and bends the neck to the side.",
+   "trained": "رفع الأكتاف. ¦ shrugs."
   },
   "serratus_post_sup": {
-   "does": "يرفع الأضلاع العلوية ويساعد في الشهيق."
+   "does": "يرفع الأضلاع العلوية ويساعد في الشهيق. ¦ Lifts the upper ribs, helping you breathe in."
   },
   "serratus_post_inf": {
-   "does": "يسحب الأضلاع السفلية لأسفل وللخلف."
+   "does": "يسحب الأضلاع السفلية لأسفل وللخلف. ¦ Pulls the lower ribs down and back."
   },
   "splenius_capitis": {
-   "does": "يميل الرأس للخلف ويدوّره لنفس الجهة."
+   "does": "يميل الرأس للخلف ويدوّره لنفس الجهة. ¦ Tilts the head back and turns it to the same side."
   },
   "splenius_cervicis": {
-   "does": "يقوّم الرقبة ويدوّرها لنفس الجهة."
+   "does": "يقوّم الرقبة ويدوّرها لنفس الجهة. ¦ Straightens the neck and turns it to the same side."
   },
   "iliocostalis": {
-   "does": "يقوّم الظهر ويثنيه للجانب؛ العمود الخارجي من ناصبة الفقرات.",
-   "trained": "الرفعة الميتة، تمارين أسفل الظهر."
+   "does": "يقوّم الظهر ويثنيه للجانب؛ العمود الخارجي من ناصبة الفقرات. ¦ Straightens the back and bends it to the side; the outer column of the erector spinae.",
+   "trained": "الرفعة الميتة، تمارين أسفل الظهر. ¦ deadlifts, back extensions."
   },
   "longissimus": {
-   "does": "يقوّم الظهر والرقبة؛ العمود الأوسط من ناصبة الفقرات.",
-   "trained": "الرفعة الميتة، تمارين أسفل الظهر."
+   "does": "يقوّم الظهر والرقبة؛ العمود الأوسط من ناصبة الفقرات. ¦ Straightens the back and neck; the middle column of the erector spinae.",
+   "trained": "الرفعة الميتة، تمارين أسفل الظهر. ¦ deadlifts, back extensions."
   },
   "spinalis": {
-   "does": "يقوّم العمود الفقري؛ العمود الداخلي من ناصبة الفقرات.",
-   "trained": "الرفعة الميتة، تمارين أسفل الظهر."
+   "does": "يقوّم العمود الفقري؛ العمود الداخلي من ناصبة الفقرات. ¦ Straightens the spine; the inner column of the erector spinae.",
+   "trained": "الرفعة الميتة، تمارين أسفل الظهر. ¦ deadlifts, back extensions."
   },
   "semispinalis": {
-   "does": "يقوّم أعلى الظهر والرقبة ويدوّرهما للجهة المقابلة."
+   "does": "يقوّم أعلى الظهر والرقبة ويدوّرهما للجهة المقابلة. ¦ Straightens the upper back and neck and turns them to the opposite side."
   },
   "semispinalis_cap": {
-   "does": "يميل الرأس للخلف؛ العضلة السميكة في مؤخرة الرقبة تحت السبلينيوس."
+   "does": "يميل الرأس للخلف؛ العضلة السميكة في مؤخرة الرقبة تحت السبلينيوس. ¦ Tilts the head back; the thick muscle at the back of the neck, under the splenius."
   },
   "multifidus": {
-   "does": "يثبّت كل فقرة ويقوّم العمود الفقري؛ مهم للقوام."
+   "does": "يثبّت كل فقرة ويقوّم العمود الفقري؛ مهم للقوام. ¦ Steadies each vertebra and straightens the spine; important for posture."
   },
   "rotatores": {
-   "does": "تثبّت الفقرات وتدوّرها."
+   "does": "تثبّت الفقرات وتدوّرها. ¦ Steady and turn the vertebrae."
   },
   "interspinales": {
-   "does": "تساعد في تقويم العمود الفقري."
+   "does": "تساعد في تقويم العمود الفقري. ¦ Help straighten the spine."
   },
   "intertransversarii": {
-   "does": "تساعد في ثني العمود الفقري للجانب."
+   "does": "تساعد في ثني العمود الفقري للجانب. ¦ Help bend the spine to the side."
   },
   "rcp_major": {
-   "does": "يميل الرأس للخلف ويدوّره لنفس الجهة."
+   "does": "يميل الرأس للخلف ويدوّره لنفس الجهة. ¦ Tilts the head back and turns it to the same side."
   },
   "rcp_minor": {
-   "does": "يميل الرأس للخلف."
+   "does": "يميل الرأس للخلف. ¦ Tilts the head back."
   },
   "oc_superior": {
-   "does": "يميل الرأس للخلف وللجانب."
+   "does": "يميل الرأس للخلف وللجانب. ¦ Tilts the head back and to the side."
   },
   "oc_inferior": {
-   "does": "يدوّر الرأس لنفس الجهة بتدوير الفقرة الأولى (الأطلس) على الثانية (المحور)."
+   "does": "يدوّر الرأس لنفس الجهة بتدوير الفقرة الأولى (الأطلس) على الثانية (المحور). ¦ Turns the head to the same side by rotating the first vertebra (atlas) on the second (axis)."
   },
   "levator_ani": {
-   "does": "يرفع أعضاء الحوض ويساعد في التحكم بالبول والبراز.",
-   "trained": "تمارين كيجل."
+   "does": "يرفع أعضاء الحوض ويساعد في التحكم بالبول والبراز. ¦ Holds up the pelvic organs and helps control urine and stool.",
+   "trained": "تمارين كيجل. ¦ Kegel exercises."
   },
   "coccygeus": {
-   "does": "يدعم أرضية الحوض ويسحب العصعص للأمام."
+   "does": "يدعم أرضية الحوض ويسحب العصعص للأمام. ¦ Supports the pelvic floor and pulls the tailbone forward."
   },
   "ext_anal_sphincter": {
-   "does": "يُبقي الشرج مغلقًا حتى تختار فتحه."
+   "does": "يُبقي الشرج مغلقًا حتى تختار فتحه. ¦ Keeps the anus closed until you choose to open it."
   },
   "deltoid": {
-   "does": "يرفع الذراع للأمام وللجانب وللخلف.",
-   "trained": "الضغط فوق الرأس، الرفع الجانبي."
+   "does": "يرفع الذراع للأمام وللجانب وللخلف. ¦ Raises the arm to the front, the side and the back.",
+   "trained": "الضغط فوق الرأس، الرفع الجانبي. ¦ overhead press, lateral raises."
   },
   "delt_ant": {
-   "does": "يرفع الذراع للأمام.",
-   "trained": "الضغط فوق الرأس، الرفع الأمامي."
+   "does": "يرفع الذراع للأمام. ¦ Raises the arm forward.",
+   "trained": "الضغط فوق الرأس، الرفع الأمامي. ¦ overhead press, front raises."
   },
   "delt_mid": {
-   "does": "يرفع الذراع للجانب.",
-   "trained": "الرفع الجانبي."
+   "does": "يرفع الذراع للجانب. ¦ Raises the arm out to the side.",
+   "trained": "الرفع الجانبي. ¦ lateral raises."
   },
   "delt_post": {
-   "does": "يسحب الذراع للخلف.",
-   "trained": "التفريج العكسي، سحب الحبل للوجه."
+   "does": "يسحب الذراع للخلف. ¦ Pulls the arm back.",
+   "trained": "التفريج العكسي، سحب الحبل للوجه. ¦ reverse flyes, face pulls."
   },
   "supraspinatus": {
-   "does": "يبدأ رفع الذراع للجانب ويثبّت الكتف.",
-   "trained": "رفع الذراع بزاوية 45 درجة."
+   "does": "يبدأ رفع الذراع للجانب ويثبّت الكتف. ¦ Starts raising the arm to the side and steadies the shoulder.",
+   "trained": "رفع الذراع بزاوية 45 درجة. ¦ scaption raises."
   },
   "infraspinatus": {
-   "does": "يلفّ الذراع للخارج ويثبّت الكتف.",
-   "trained": "التدوير الخارجي، سحب الحبل للوجه."
+   "does": "يلفّ الذراع للخارج ويثبّت الكتف. ¦ Rotates the arm outward and steadies the shoulder.",
+   "trained": "التدوير الخارجي، سحب الحبل للوجه. ¦ external rotations, face pulls."
   },
   "teres_minor": {
-   "does": "يلفّ الذراع للخارج ويثبّت الكتف.",
-   "trained": "التدوير الخارجي."
+   "does": "يلفّ الذراع للخارج ويثبّت الكتف. ¦ Rotates the arm outward and steadies the shoulder.",
+   "trained": "التدوير الخارجي. ¦ external rotations."
   },
   "subscapularis": {
-   "does": "يلفّ الذراع للداخل ويثبّت الكتف.",
-   "trained": "التدوير الداخلي."
+   "does": "يلفّ الذراع للداخل ويثبّت الكتف. ¦ Rotates the arm inward and steadies the shoulder.",
+   "trained": "التدوير الداخلي. ¦ internal rotations."
   },
   "teres_major": {
-   "does": "يسحب الذراع لأسفل وللخلف ويلفّها للداخل.",
-   "trained": "السحب، العقلة."
+   "does": "يسحب الذراع لأسفل وللخلف ويلفّها للداخل. ¦ Pulls the arm down and back and rotates it inward.",
+   "trained": "السحب، العقلة. ¦ rows, pull-ups."
   },
   "biceps": {
-   "does": "يثني المرفق ويقلب الكف لأعلى.",
-   "trained": "ثني الذراع، العقلة بالكفين."
+   "does": "يثني المرفق ويقلب الكف لأعلى. ¦ Bends the elbow and turns the palm up.",
+   "trained": "ثني الذراع، العقلة بالكفين. ¦ curls, chin-ups."
   },
   "biceps_long": {
-   "does": "يثني المرفق ويقلب الكف لأعلى. وتره يمر داخل مفصل الكتف فوق عظم العضد.",
-   "trained": "ثني الذراع، العقلة بالكفين."
+   "does": "يثني المرفق ويقلب الكف لأعلى. وتره يمر داخل مفصل الكتف فوق عظم العضد. ¦ Bends the elbow and turns the palm up. Its tendon runs inside the shoulder joint, over the top of the upper arm bone.",
+   "trained": "ثني الذراع، العقلة بالكفين. ¦ curls, chin-ups."
   },
   "biceps_short": {
-   "does": "يثني المرفق ويقلب الكف لأعلى.",
-   "trained": "ثني الذراع، العقلة بالكفين."
+   "does": "يثني المرفق ويقلب الكف لأعلى. ¦ Bends the elbow and turns the palm up.",
+   "trained": "ثني الذراع، العقلة بالكفين. ¦ curls, chin-ups."
   },
   "brachialis": {
-   "does": "يثني المرفق أيًّا كان اتجاه الكف.",
-   "trained": "ثني الذراع بالمطرقة، الثني العكسي."
+   "does": "يثني المرفق أيًّا كان اتجاه الكف. ¦ Bends the elbow, whichever way the palm faces.",
+   "trained": "ثني الذراع بالمطرقة، الثني العكسي. ¦ hammer curls, reverse curls."
   },
   "coracobrachialis": {
-   "does": "يرفع الذراع للأمام ونحو الجسم."
+   "does": "يرفع الذراع للأمام ونحو الجسم. ¦ Raises the arm forward and toward the body."
   },
   "triceps": {
-   "does": "يمدّ المرفق.",
-   "trained": "دفع الكابل لأسفل، الغطس، الضغط بقبضة ضيقة."
+   "does": "يمدّ المرفق. ¦ Straightens the elbow.",
+   "trained": "دفع الكابل لأسفل، الغطس، الضغط بقبضة ضيقة. ¦ push-downs, dips, close-grip bench press."
   },
   "triceps_long": {
-   "does": "يمدّ المرفق ويسحب الذراع للخلف؛ الرأس الوحيد الذي يعبر الكتف.",
-   "trained": "التمديد فوق الرأس."
+   "does": "يمدّ المرفق ويسحب الذراع للخلف؛ الرأس الوحيد الذي يعبر الكتف. ¦ Straightens the elbow and pulls the arm back; the only head that crosses the shoulder.",
+   "trained": "التمديد فوق الرأس. ¦ overhead extensions."
   },
   "triceps_lat": {
-   "does": "يمدّ المرفق.",
-   "trained": "دفع الكابل لأسفل، الغطس."
+   "does": "يمدّ المرفق. ¦ Straightens the elbow.",
+   "trained": "دفع الكابل لأسفل، الغطس. ¦ push-downs, dips."
   },
   "triceps_med": {
-   "does": "يمدّ المرفق.",
-   "trained": "دفع الكابل لأسفل، الغطس."
+   "does": "يمدّ المرفق. ¦ Straightens the elbow.",
+   "trained": "دفع الكابل لأسفل، الغطس. ¦ push-downs, dips."
   },
   "pronator_teres": {
-   "does": "يقلب الكف لأسفل ويساعد في ثني المرفق."
+   "does": "يقلب الكف لأسفل ويساعد في ثني المرفق. ¦ Turns the palm down and helps bend the elbow."
   },
   "fcr": {
-   "does": "يثني الرسغ ويميله نحو الإبهام.",
-   "trained": "ثني الرسغ."
+   "does": "يثني الرسغ ويميله نحو الإبهام. ¦ Bends the wrist and tilts it toward the thumb.",
+   "trained": "ثني الرسغ. ¦ wrist curls."
   },
   "palmaris_longus": {
-   "does": "يثني الرسغ. غائب عند نحو شخص من كل سبعة."
+   "does": "يثني الرسغ. غائب عند نحو شخص من كل سبعة. ¦ Bends the wrist. Missing in about 1 in 7 people."
   },
   "fcu": {
-   "does": "يثني الرسغ ويميله نحو الخنصر.",
-   "trained": "ثني الرسغ."
+   "does": "يثني الرسغ ويميله نحو الخنصر. ¦ Bends the wrist and tilts it toward the little finger.",
+   "trained": "ثني الرسغ. ¦ wrist curls."
   },
   "fds": {
-   "does": "يثني الأصابع عند مفاصلها الوسطى.",
-   "trained": "حمل الأثقال باليدين، التعليق على البار."
+   "does": "يثني الأصابع عند مفاصلها الوسطى. ¦ Bends the fingers at their middle joints.",
+   "trained": "حمل الأثقال باليدين، التعليق على البار. ¦ farmer’s carries, dead hangs."
   },
   "fdp": {
-   "does": "يثني أطراف الأصابع؛ العضلة الوحيدة التي تفعل ذلك.",
-   "trained": "حمل الأثقال باليدين، التعليق على البار."
+   "does": "يثني أطراف الأصابع؛ العضلة الوحيدة التي تفعل ذلك. ¦ Bends the fingertips; the only muscle that does.",
+   "trained": "حمل الأثقال باليدين، التعليق على البار. ¦ farmer’s carries, dead hangs."
   },
   "fpl": {
-   "does": "يثني طرف الإبهام."
+   "does": "يثني طرف الإبهام. ¦ Bends the tip of the thumb."
   },
   "pronator_quadratus": {
-   "does": "يقلب الكف لأسفل؛ العضلة الرئيسية لذلك."
+   "does": "يقلب الكف لأسفل؛ العضلة الرئيسية لذلك. ¦ Turns the palm down; the main muscle that does."
   },
   "brachioradialis": {
-   "does": "يثني المرفق، وأقوى ما يكون والإبهام لأعلى.",
-   "trained": "ثني الذراع بالمطرقة."
+   "does": "يثني المرفق، وأقوى ما يكون والإبهام لأعلى. ¦ Bends the elbow, most strongly with the thumb pointing up.",
+   "trained": "ثني الذراع بالمطرقة. ¦ hammer curls."
   },
   "ecrl": {
-   "does": "يمدّ الرسغ للخلف ويميله نحو الإبهام.",
-   "trained": "ثني الرسغ العكسي."
+   "does": "يمدّ الرسغ للخلف ويميله نحو الإبهام. ¦ Bends the wrist back and tilts it toward the thumb.",
+   "trained": "ثني الرسغ العكسي. ¦ reverse wrist curls."
   },
   "ecrb": {
-   "does": "يمدّ الرسغ للخلف؛ أكثر عضلة تُصاب في مرفق التنس."
+   "does": "يمدّ الرسغ للخلف؛ أكثر عضلة تُصاب في مرفق التنس. ¦ Bends the wrist back; the muscle most often involved in tennis elbow."
   },
   "extensor_digitorum": {
-   "does": "يمدّ الأصابع ويثني الرسغ للخلف.",
-   "trained": "فرد الأصابع بالمطاط، ثني الرسغ العكسي."
+   "does": "يمدّ الأصابع ويثني الرسغ للخلف. ¦ Straightens the fingers and bends the wrist back.",
+   "trained": "فرد الأصابع بالمطاط، ثني الرسغ العكسي. ¦ rubber band finger extensions, reverse wrist curls."
   },
   "edm": {
-   "does": "يمدّ الخنصر."
+   "does": "يمدّ الخنصر. ¦ Straightens the little finger."
   },
   "ecu": {
-   "does": "يمدّ الرسغ للخلف ويميله نحو الخنصر.",
-   "trained": "ثني الرسغ العكسي."
+   "does": "يمدّ الرسغ للخلف ويميله نحو الخنصر. ¦ Bends the wrist back and tilts it toward the little finger.",
+   "trained": "ثني الرسغ العكسي. ¦ reverse wrist curls."
   },
   "anconeus": {
-   "does": "يساعد في مدّ المرفق ويثبّته."
+   "does": "يساعد في مدّ المرفق ويثبّته. ¦ Helps straighten the elbow and steadies it."
   },
   "supinator": {
-   "does": "يقلب الكف لأعلى."
+   "does": "يقلب الكف لأعلى. ¦ Turns the palm up."
   },
   "apl": {
-   "does": "يبعد الإبهام عن الكف للخارج."
+   "does": "يبعد الإبهام عن الكف للخارج. ¦ Moves the thumb away from the palm and out to the side."
   },
   "epb": {
-   "does": "يمدّ الإبهام عند قاعدته."
+   "does": "يمدّ الإبهام عند قاعدته. ¦ Straightens the thumb at its base."
   },
   "epl": {
-   "does": "يمدّ طرف الإبهام، كما في إشارة الإعجاب."
+   "does": "يمدّ طرف الإبهام، كما في إشارة الإعجاب. ¦ Straightens the tip of the thumb, as in a thumbs-up."
   },
   "extensor_indicis": {
-   "does": "يمدّ السبابة، لأجل الإشارة."
+   "does": "يمدّ السبابة، لأجل الإشارة. ¦ Straightens the index finger, for pointing."
   },
   "apb": {
-   "does": "يبعد الإبهام عن الكف."
+   "does": "يبعد الإبهام عن الكف. ¦ Moves the thumb away from the palm."
   },
   "fpb": {
-   "does": "يثني الإبهام عند قاعدته."
+   "does": "يثني الإبهام عند قاعدته. ¦ Bends the thumb at its base."
   },
   "opponens_pollicis": {
-   "does": "يجلب الإبهام عبر الكف ليلامس أطراف الأصابع."
+   "does": "يجلب الإبهام عبر الكف ليلامس أطراف الأصابع. ¦ Brings the thumb across the palm to meet the fingertips."
   },
   "adductor_pollicis": {
-   "does": "يضغط الإبهام على الكف، كما في قبضة القرص."
+   "does": "يضغط الإبهام على الكف، كما في قبضة القرص. ¦ Pulls the thumb against the palm, as in a pinch grip."
   },
   "adm_hand": {
-   "does": "يبعد الخنصر عن بقية الأصابع."
+   "does": "يبعد الخنصر عن بقية الأصابع. ¦ Spreads the little finger away from the others."
   },
   "fdm_hand": {
-   "does": "يثني الخنصر عند قاعدته."
+   "does": "يثني الخنصر عند قاعدته. ¦ Bends the little finger at its base."
   },
   "odm_hand": {
-   "does": "يُقوّس الكف بجلب الخنصر نحو الإبهام."
+   "does": "يُقوّس الكف بجلب الخنصر نحو الإبهام. ¦ Cups the palm, bringing the little finger toward the thumb."
   },
   "lumbricals_hand": {
-   "does": "تثني السلاميات مع إبقاء الأصابع مستقيمة، كما عند حمل صينية."
+   "does": "تثني السلاميات مع إبقاء الأصابع مستقيمة، كما عند حمل صينية. ¦ Bend the knuckles while keeping the fingers straight, as when holding a tray."
   },
   "dorsal_interossei_hand": {
-   "does": "تباعد الأصابع."
+   "does": "تباعد الأصابع. ¦ Spread the fingers apart."
   },
   "palmar_interossei": {
-   "does": "تقرّب الأصابع. يعرض النموذج واحدة فقط للخنصر؛ وهناك اثنتان للسبابة والبنصر."
+   "does": "تقرّب الأصابع. يعرض النموذج واحدة فقط للخنصر؛ وهناك اثنتان للسبابة والبنصر. ¦ Bring the fingers together. The model shows only the one for the little finger; two more serve the index and ring fingers."
   },
   "glute_max": {
-   "does": "يمدّ الورك، كما في الوقوف أو الصعود؛ أكبر عضلة في الجسم.",
-   "trained": "القرفصاء، دفع الحوض، الرفعة الميتة."
+   "does": "يمدّ الورك، كما في الوقوف أو الصعود؛ أكبر عضلة في الجسم. ¦ Straightens the hip, as in standing up or climbing; the body’s largest muscle.",
+   "trained": "القرفصاء، دفع الحوض، الرفعة الميتة. ¦ squats, hip thrusts, deadlifts."
   },
   "glute_med": {
-   "does": "يبعد الفخذ للجانب ويحفظ الحوض مستويًا عند المشي.",
-   "trained": "المشي الجانبي بالمطاط، رفع الساق جانبيًا."
+   "does": "يبعد الفخذ للجانب ويحفظ الحوض مستويًا عند المشي. ¦ Moves the thigh out to the side and keeps the hips level when you walk.",
+   "trained": "المشي الجانبي بالمطاط، رفع الساق جانبيًا. ¦ banded side walks, side-lying leg raises."
   },
   "glute_min": {
-   "does": "يبعد الفخذ للجانب ويلفّه للداخل.",
-   "trained": "المشي الجانبي بالمطاط."
+   "does": "يبعد الفخذ للجانب ويلفّه للداخل. ¦ Moves the thigh out to the side and turns it inward.",
+   "trained": "المشي الجانبي بالمطاط. ¦ banded side walks."
   },
   "tfl": {
-   "does": "يرفع الفخذ للأمام وللخارج ويشد الشريط الظنبوبي الحرقفي."
+   "does": "يرفع الفخذ للأمام وللخارج ويشد الشريط الظنبوبي الحرقفي. ¦ Lifts the thigh forward and out, and tightens the iliotibial band (IT band)."
   },
   "piriformis": {
-   "does": "يلفّ الفخذ للخارج."
+   "does": "يلفّ الفخذ للخارج. ¦ Turns the thigh outward."
   },
   "sup_gemellus": {
-   "does": "يساعد في لفّ الفخذ للخارج."
+   "does": "يساعد في لفّ الفخذ للخارج. ¦ Helps turn the thigh outward."
   },
   "obturator_internus": {
-   "does": "يلفّ الفخذ للخارج ويثبّت الورك."
+   "does": "يلفّ الفخذ للخارج ويثبّت الورك. ¦ Turns the thigh outward and steadies the hip."
   },
   "inf_gemellus": {
-   "does": "يساعد في لفّ الفخذ للخارج."
+   "does": "يساعد في لفّ الفخذ للخارج. ¦ Helps turn the thigh outward."
   },
   "quadratus_femoris": {
-   "does": "يلفّ الفخذ للخارج."
+   "does": "يلفّ الفخذ للخارج. ¦ Turns the thigh outward."
   },
   "obturator_externus": {
-   "does": "يلفّ الفخذ للخارج."
+   "does": "يلفّ الفخذ للخارج. ¦ Turns the thigh outward."
   },
   "iliacus": {
-   "does": "يرفع الفخذ نحو الصدر.",
-   "trained": "رفع الركبتين معلقًا."
+   "does": "يرفع الفخذ نحو الصدر. ¦ Lifts the thigh toward the chest.",
+   "trained": "رفع الركبتين معلقًا. ¦ hanging knee raises."
   },
   "psoas_major": {
-   "does": "يرفع الفخذ نحو الصدر ويساعد في ثني الجذع للأمام.",
-   "trained": "رفع الساقين معلقًا."
+   "does": "يرفع الفخذ نحو الصدر ويساعد في ثني الجذع للأمام. ¦ Lifts the thigh toward the chest and helps bend the trunk forward.",
+   "trained": "رفع الساقين معلقًا. ¦ hanging leg raises."
   },
   "rectus_femoris": {
-   "does": "يمدّ الركبة ويرفع الفخذ؛ الرأس الوحيد من الرباعية الذي يعبر الورك.",
-   "trained": "القرفصاء، تمديد الساق."
+   "does": "يمدّ الركبة ويرفع الفخذ؛ الرأس الوحيد من الرباعية الذي يعبر الورك. ¦ Straightens the knee and lifts the thigh; the only quad that crosses the hip.",
+   "trained": "القرفصاء، تمديد الساق. ¦ squats, leg extensions."
   },
   "vastus_lateralis": {
-   "does": "يمدّ الركبة؛ الأكبر في الرباعية.",
-   "trained": "القرفصاء، دفع الأثقال بالقدمين."
+   "does": "يمدّ الركبة؛ الأكبر في الرباعية. ¦ Straightens the knee; the largest of the quads.",
+   "trained": "القرفصاء، دفع الأثقال بالقدمين. ¦ squats, leg press."
   },
   "vastus_medialis": {
-   "does": "يمدّ الركبة؛ النتوء الدمعة الشكل فوق الركبة الداخلية.",
-   "trained": "القرفصاء، الطعن."
+   "does": "يمدّ الركبة؛ النتوء الدمعة الشكل فوق الركبة الداخلية. ¦ Straightens the knee; the teardrop-shaped bulge above the inner knee.",
+   "trained": "القرفصاء، الطعن. ¦ squats, lunges."
   },
   "vastus_intermedius": {
-   "does": "يمدّ الركبة؛ يقع تحت العضلة المستقيمة الفخذية.",
-   "trained": "القرفصاء، دفع الأثقال بالقدمين."
+   "does": "يمدّ الركبة؛ يقع تحت العضلة المستقيمة الفخذية. ¦ Straightens the knee; it lies under the rectus femoris.",
+   "trained": "القرفصاء، دفع الأثقال بالقدمين. ¦ squats, leg press."
   },
   "sartorius": {
-   "does": "يثني الورك والركبة ويلفّ الفخذ للخارج، كما في التربع؛ أطول عضلة في الجسم."
+   "does": "يثني الورك والركبة ويلفّ الفخذ للخارج، كما في التربع؛ أطول عضلة في الجسم. ¦ Bends the hip and knee and turns the thigh outward, as when sitting cross-legged; the longest muscle in the body."
   },
   "gracilis": {
-   "does": "يسحب الفخذ للداخل ويساعد في ثني الركبة."
+   "does": "يسحب الفخذ للداخل ويساعد في ثني الركبة. ¦ Pulls the thigh inward and helps bend the knee."
   },
   "pectineus": {
-   "does": "يسحب الفخذ للداخل وللأمام."
+   "does": "يسحب الفخذ للداخل وللأمام. ¦ Pulls the thigh inward and forward."
   },
   "adductor_longus": {
-   "does": "يسحب الفخذ للداخل.",
-   "trained": "بلانك كوبنهاجن، جهاز المقربات."
+   "does": "يسحب الفخذ للداخل. ¦ Pulls the thigh inward.",
+   "trained": "بلانك كوبنهاجن، جهاز المقربات. ¦ Copenhagen planks, adductor machine."
   },
   "adductor_brevis": {
-   "does": "يسحب الفخذ للداخل.",
-   "trained": "جهاز المقربات."
+   "does": "يسحب الفخذ للداخل. ¦ Pulls the thigh inward.",
+   "trained": "جهاز المقربات. ¦ adductor machine."
   },
   "adductor_magnus": {
-   "does": "يسحب الفخذ للداخل ويساعد في مدّ الورك.",
-   "trained": "القرفصاء، جهاز المقربات."
+   "does": "يسحب الفخذ للداخل ويساعد في مدّ الورك. ¦ Pulls the thigh inward and helps straighten the hip.",
+   "trained": "القرفصاء، جهاز المقربات. ¦ squats, adductor machine."
   },
   "biceps_femoris": {
-   "does": "يثني الركبة ويمدّ الورك.",
-   "trained": "الرفعة الرومانية، ثني الساق."
+   "does": "يثني الركبة ويمدّ الورك. ¦ Bends the knee and straightens the hip.",
+   "trained": "الرفعة الرومانية، ثني الساق. ¦ Romanian deadlifts, leg curls."
   },
   "biceps_femoris_long": {
-   "does": "يثني الركبة ويمدّ الورك.",
-   "trained": "الرفعة الرومانية، ثني الساق."
+   "does": "يثني الركبة ويمدّ الورك. ¦ Bends the knee and straightens the hip.",
+   "trained": "الرفعة الرومانية، ثني الساق. ¦ Romanian deadlifts, leg curls."
   },
   "biceps_femoris_short": {
-   "does": "يثني الركبة؛ الجزء الوحيد من المأبضية الذي لا يعبر الورك.",
-   "trained": "ثني الساق."
+   "does": "يثني الركبة؛ الجزء الوحيد من المأبضية الذي لا يعبر الورك. ¦ Bends the knee; the only hamstring part that doesn’t cross the hip.",
+   "trained": "ثني الساق. ¦ leg curls."
   },
   "semitendinosus": {
-   "does": "يثني الركبة ويمدّ الورك.",
-   "trained": "الرفعة الرومانية، ثني الساق."
+   "does": "يثني الركبة ويمدّ الورك. ¦ Bends the knee and straightens the hip.",
+   "trained": "الرفعة الرومانية، ثني الساق. ¦ Romanian deadlifts, leg curls."
   },
   "semimembranosus": {
-   "does": "يثني الركبة ويمدّ الورك.",
-   "trained": "الرفعة الرومانية، ثني الساق."
+   "does": "يثني الركبة ويمدّ الورك. ¦ Bends the knee and straightens the hip.",
+   "trained": "الرفعة الرومانية، ثني الساق. ¦ Romanian deadlifts, leg curls."
   },
   "tibialis_anterior": {
-   "does": "يرفع القدم نحو الساق ويميل الباطن للداخل.",
-   "trained": "رفع مشط القدم."
+   "does": "يرفع القدم نحو الساق ويميل الباطن للداخل. ¦ Lifts the foot toward the shin and tilts the sole inward.",
+   "trained": "رفع مشط القدم. ¦ tibialis raises."
   },
   "edl": {
-   "does": "يرفع الأصابع الأربعة الصغيرة والقدم."
+   "does": "يرفع الأصابع الأربعة الصغيرة والقدم. ¦ Lifts the four smaller toes and the foot."
   },
   "ehl": {
-   "does": "يرفع الإصبع الكبير."
+   "does": "يرفع الإصبع الكبير. ¦ Lifts the big toe."
   },
   "fibularis_tertius": {
-   "does": "يرفع القدم ويميل الباطن للخارج."
+   "does": "يرفع القدم ويميل الباطن للخارج. ¦ Lifts the foot and tilts the sole outward."
   },
   "fibularis_longus": {
-   "does": "يبسط القدم ويميل الباطن للخارج ويدعم القوس."
+   "does": "يبسط القدم ويميل الباطن للخارج ويدعم القوس. ¦ Points the foot, tilts the sole outward and supports the arch."
   },
   "fibularis_brevis": {
-   "does": "يبسط القدم ويميل الباطن للخارج."
+   "does": "يبسط القدم ويميل الباطن للخارج. ¦ Points the foot and tilts the sole outward."
   },
   "gastrocnemius": {
-   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة.",
-   "trained": "رفع السمانة واقفًا، القفز."
+   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة. ¦ Points the foot, raising the heel, and helps bend the knee.",
+   "trained": "رفع السمانة واقفًا، القفز. ¦ standing calf raises, jumping."
   },
   "gastroc_med": {
-   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة.",
-   "trained": "رفع السمانة واقفًا."
+   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة. ¦ Points the foot, raising the heel, and helps bend the knee.",
+   "trained": "رفع السمانة واقفًا. ¦ standing calf raises."
   },
   "gastroc_lat": {
-   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة.",
-   "trained": "رفع السمانة واقفًا."
+   "does": "يبسط القدم رافعًا الكعب ويساعد في ثني الركبة. ¦ Points the foot, raising the heel, and helps bend the knee.",
+   "trained": "رفع السمانة واقفًا. ¦ standing calf raises."
   },
   "soleus": {
-   "does": "يبسط القدم، وأكثر ما يكون والركبة مثنية، ويحفظ توازنك عند الوقوف.",
-   "trained": "رفع السمانة جالسًا."
+   "does": "يبسط القدم، وأكثر ما يكون والركبة مثنية، ويحفظ توازنك عند الوقوف. ¦ Points the foot, most of all with the knee bent, and keeps you steady when standing.",
+   "trained": "رفع السمانة جالسًا. ¦ seated calf raises."
   },
   "plantaris": {
-   "does": "يساعد عضلات السمانة في بسط القدم. عضلة صغيرة بوتر طويل جدًا؛ غائبة عند بعض الناس."
+   "does": "يساعد عضلات السمانة في بسط القدم. عضلة صغيرة بوتر طويل جدًا؛ غائبة عند بعض الناس. ¦ Helps the calf muscles point the foot. A small muscle with a very long tendon; missing in some people."
   },
   "popliteus": {
-   "does": "يفتح قفل الركبة الممدودة لتتمكن من الثني."
+   "does": "يفتح قفل الركبة الممدودة لتتمكن من الثني. ¦ Unlocks the straightened knee so it can bend."
   },
   "tibialis_posterior": {
-   "does": "يبسط القدم ويميل الباطن للداخل ويدعم القوس."
+   "does": "يبسط القدم ويميل الباطن للداخل ويدعم القوس. ¦ Points the foot, tilts the sole inward and supports the arch."
   },
   "fdl": {
-   "does": "يثني الأصابع الأربعة الصغيرة."
+   "does": "يثني الأصابع الأربعة الصغيرة. ¦ Curls the four smaller toes."
   },
   "fhl": {
-   "does": "يثني الإصبع الكبير ويساعد في الدفع عند المشي."
+   "does": "يثني الإصبع الكبير ويساعد في الدفع عند المشي. ¦ Curls the big toe and helps push off when you walk."
   },
   "edb": {
-   "does": "يرفع الأصابع الثاني إلى الرابع."
+   "does": "يرفع الأصابع الثاني إلى الرابع. ¦ Lifts the 2nd to 4th toes."
   },
   "ehb": {
-   "does": "يرفع الإصبع الكبير عند قاعدته."
+   "does": "يرفع الإصبع الكبير عند قاعدته. ¦ Lifts the big toe at its base."
   },
   "abductor_hallucis": {
-   "does": "يبعد الإصبع الكبير عن بقية الأصابع ويدعم القوس."
+   "does": "يبعد الإصبع الكبير عن بقية الأصابع ويدعم القوس. ¦ Moves the big toe away from the others and supports the arch."
   },
   "fdb": {
-   "does": "يثني الأصابع الأربعة الصغيرة عند مفاصلها الوسطى."
+   "does": "يثني الأصابع الأربعة الصغيرة عند مفاصلها الوسطى. ¦ Bends the four smaller toes at their middle joints."
   },
   "adm_foot": {
-   "does": "يبعد الإصبع الصغير عن بقية الأصابع."
+   "does": "يبعد الإصبع الصغير عن بقية الأصابع. ¦ Moves the little toe away from the others."
   },
   "quadratus_plantae": {
-   "does": "يساعد العضلة المثنية الطويلة للأصابع في ثني الأصابع الأربعة الصغيرة."
+   "does": "يساعد العضلة المثنية الطويلة للأصابع في ثني الأصابع الأربعة الصغيرة. ¦ Helps the flexor digitorum longus curl the four smaller toes."
   },
   "lumbricals_foot": {
-   "does": "تثني الأصابع عند قواعدها مع إبقاء أطرافها مستقيمة."
+   "does": "تثني الأصابع عند قواعدها مع إبقاء أطرافها مستقيمة. ¦ Bend the toes at their base while keeping the tips straight."
   },
   "fhb": {
-   "does": "يثني الإصبع الكبير عند قاعدته."
+   "does": "يثني الإصبع الكبير عند قاعدته. ¦ Bends the big toe at its base."
   },
   "adductor_hallucis": {
-   "does": "يسحب الإصبع الكبير نحو بقية الأصابع."
+   "does": "يسحب الإصبع الكبير نحو بقية الأصابع. ¦ Pulls the big toe toward the other toes."
   },
   "fdm_foot": {
-   "does": "يثني الإصبع الصغير عند قاعدته."
+   "does": "يثني الإصبع الصغير عند قاعدته. ¦ Bends the little toe at its base."
   },
   "odm_foot": {
-   "does": "يسحب المشط الخامس لأسفل وللداخل. غائب عند بعض الناس."
+   "does": "يسحب المشط الخامس لأسفل وللداخل. غائب عند بعض الناس. ¦ Pulls the fifth metatarsal down and in. Missing in some people."
   },
   "dorsal_interossei_foot": {
-   "does": "تباعد الأصابع."
+   "does": "تباعد الأصابع. ¦ Spread the toes apart."
   },
   "plantar_interossei": {
-   "does": "تقرّب الأصابع."
+   "does": "تقرّب الأصابع. ¦ Bring the toes together."
   },
   "post_cricoarytenoid": {
-   "does": "يباعد الحبلين الصوتيين لفتح الممر للتنفس؛ العضلة الوحيدة التي تفتحهما."
+   "does": "يباعد الحبلين الصوتيين لفتح الممر للتنفس؛ العضلة الوحيدة التي تفتحهما. ¦ Pulls the vocal cords apart to open the airway; the only muscle that does."
   }
+ },
+ "tendonNotes": {
+  "calcaneal_tendon": "هذا وتر أخيل (الوتر العقبي). يربط عضلات السمانة بعظم الكعب. وهو ليس عضلة. ¦ That’s the Achilles (calcaneal) tendon. It joins the calf muscles to the heel bone. It isn’t a muscle.",
+  "it_band": "هذا هو الشريط الظنبوبي الحرقفي، شريط سميك من اللفافة على الجزء الخارجي من الفخذ. وهو ليس عضلة. ¦ That’s the iliotibial band (IT band), a thick strip of fascia down the outside of the thigh. It isn’t a muscle.",
+  "epicranial_aponeurosis": "هذا هو السفاق فوق القحف، صفيحة وترية فوق أعلى الجمجمة تربط العضلة الجبهية بالقذالية. وليس عضلة. ¦ That’s the epicranial aponeurosis, a sheet of tendon over the top of the skull that joins the frontalis and occipitalis. It isn’t a muscle.",
+  "linea_alba": "هذا هو الخط الأبيض، شريط وتري في منتصف البطن. وليس عضلة. ¦ That’s the linea alba, the band of tendon down the middle of the abdomen. It isn’t a muscle.",
+  "inguinal_ligament": "هذا هو الرباط الإربي، يمتد من النقطة العظمية في مقدمة الورك إلى عظم العانة. ¦ That’s the inguinal ligament, which runs from the bony point at the front of the hip to the pubic bone. It isn’t a muscle."
  }
 }
