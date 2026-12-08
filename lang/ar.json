@@ -1,0 +1,1394 @@
+{
+"ui": {
+"answer_aria": "إجابتك",
+"answered": "{a}/{t} تمت الإجابة ¦ {a}/{t} answered",
+"back": "الخلف ¦ Back",
+"best_here": "الأفضل هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_none": "لا نتيجة محفوظة لهذا الاختيار بعد. ¦ No saved result for this selection yet.",
+"best_test": "أفضل اختبار هنا: <b>{s}/{t}</b> في <b>{time}</b> ¦ Best test here: <b>{s}/{t}</b> in <b>{time}</b>",
+"best_test_none": "لم يُجرَّب اختبار هنا بعد. ¦ No test taken here yet.",
+"bones": "العظام ¦ Bones",
+"bones_btn": "العظام ¦ Bones",
+"both": "كلتاهما ¦ Both",
+"canvas_aria": "هيكل عظمي ثلاثي الأبعاد. اسحب للتدوير، ومرّر أو اقرص للتكبير، وانقر على عظم لتحديده.",
+"card_bottom": "أسفل ¦ Bottom",
+"card_card": "بطاقة ¦ Card",
+"card_close": "إغلاق ¦ Close",
+"card_flat": "تدرّج ¦ Gradient",
+"card_options": "العرض ¦ Display",
+"card_place": "الموضع ¦ Place",
+"card_size": "الحجم ¦ Size",
+"card_style": "النمط ¦ Style",
+"card_title": "بطاقة الاسم",
+"card_top": "أعلى ¦ Top",
+"clean": "عرض نقي ¦ Clean view",
+"cleared_meta": "لا شيء محدد ¦ Nothing selected",
+"clue": "تلميح ¦ Clue",
+"confirm_msg": "أجبت عن {a} من {n} ({sec}). {what} يُنهي هذا الاختبار، ولن يُحتسب في أفضل نتيجة. ¦ You’ve answered {a} of {n} ({sec}). {what} ends this test, and it won’t count toward your best score.",
+"confirm_no": "المتابعة ¦ Keep going",
+"confirm_title": "إنهاء هذا الاختبار؟ ¦ End this test?",
+"confirm_yes": "إنهِ الاختبار ¦ End test",
+"credit": "المجسّم: {za}، عن {bp} © The Database Center for Life Science، {cc}. من صنع @samplesize_1. ¦ 3D model: {za}, based on {bp} © The Database Center for Life Science, {cc}. Made by @samplesize_1.",
+"ctx_bone": "هذا هو {name}، وهو عظم. في أطلس العظام كل الـ206. ¦ That’s the {name}, a bone. The Bone Atlas has all 206.",
+"ctx_cartilage": "هذا غضروف ضلعي يصل الضلع بـsternum. ليس عظمًا. ¦ That’s costal cartilage, which joins a rib to the sternum. It isn’t bone.",
+"ctx_cns": "هذا هو {name}. ¦ That’s the {name}.",
+"ctx_disc": "هذا قرص غضروفي بين العظام، وليس عظمًا. ¦ That’s a disc of cartilage between bones, not a bone.",
+"ctx_other": "هذا ليس من العظام الـ206. ¦ That’s not one of the 206 bones.",
+"ctx_tooth": "هذه سن. الأسنان ليست عظامًا، لذا ليست من الـ206. ¦ That’s a tooth. Teeth aren’t bones, so they’re not part of the 206.",
+"does": "وظيفته: ¦ What it does:",
+"done": "تم ¦ Done",
+"exit_clean": "الخروج من العرض النقي ¦ Exit clean view",
+"find": "بحث ¦ Find",
+"find_bone": "ابحث عن عظم ¦ Find a bone",
+"find_the": "جِد ¦ Find the",
+"floor_ant": "أمامي ¦ ANTERIOR",
+"floor_l": "يسار ¦ L",
+"floor_r": "يمين ¦ R",
+"from": "المنشأ: ¦ From:",
+"front": "الأمام ¦ Front",
+"go_again": "مرة أخرى ¦ Go again",
+"help_aria": "ما الذي يفعله هذا",
+"help_notes": "في الاستكشاف، أسطر قليلة عن كل عظم تحت اسمه؛ وفي التعلّم، الأسطر نفسها بعد ظهور الإجابة. والإيقاف يُظهر الاسم وحده. ¦ In Explore, a few lines about each piece under its name; in Learn, the same lines once the answer is shown. Off shows the name alone.",
+"help_words": "معنى كل كلمة في الاسم تحت الكلمة نفسها. في الاستكشاف؛ وفي التعلّم ما دام العظم جديدًا عليك، وكلما ظهرت إجابته؛ ولا في الاختبار أبدًا. بالإنجليزية فقط حاليًا. ¦ What each word of the name means (from Anatomy Words), under the word. In Explore; in Learn while a piece is new to you, and whenever its answer is shown; never in a test. English only for now.",
+"hid": "أُخفي {name}. استخدم «إظهار المخفي» لإرجاعه. ¦ Hid the {name}. Use “Show hidden” to bring it back.",
+"hint_name_practice": "اكتب كل اسم؛ والأخطاء الإملائية البسيطة تُقبل. الاسم الجديد عليك يُعرض لتنسخه. وكلما عاد كان العون أقل: حرفه الأول وطوله، ثم طوله، ثم لا شيء. والتلميح يعطي أكثر قليلًا. والخطأ يعود مرتين. ¦ Type each name; close spellings count. A name that is new to you is shown to copy. Each time it comes back you get less help: its first letter and length, then its length, then nothing. A clue gives a little more. A miss comes back twice.",
+"hint_name_test": "كل اسم مرة واحدة، مع الوقت، وبلا تلميحات. تُحفظ أفضل نتيجة في هذا المتصفح. ¦ Every name once, timed, no clues. Your best score is saved in this browser.",
+"hint_practice": "جد كل عظم. الأخطاء تعود بعد بضعة أسئلة حتى تصيبها. ¦ Find each bone. Misses come back a few questions later until you get them right.",
+"hint_study": "تنقّل بين العظام بالأسهم أو انقر على أي عظم لترى اسمه. بلا نقاط. ¦ Go through each bone with the arrows or click any bone to see its name. No score.",
+"hint_test": "كل عظم مرة واحدة، مع احتساب الوقت، وبلا مساعدة. تُحفظ أفضل نتيجة لك في هذا المتصفح. ¦ Every bone once, timed, no help. Your best score is saved in this browser.",
+"hints": "التلميحات ¦ Hints",
+"hints_hint_off": "الأسماء العلمية وحدها، مثل “Patella” و“Distal phalanx of the 5th toe”. تُعدّ الأصابع من الإبهام وإبهام القدم بوصفهما 1st. ¦ Technical names only, like “Patella” and “Distal phalanx of the 5th toe”. Digits count from the thumb and big toe as 1st.",
+"hints_hint_on": "الأسماء تحمل مساعدات يومية، مثل “Patella (الرضفة)” و“5th metacarpal (الخنصر)”. ¦ Names include everyday helpers, like “Patella (kneecap)” and “5th metacarpal (little finger)”.",
+"hints_off": "التلميحات معطّلة ¦ Hints off",
+"hints_on": "التلميحات مفعّلة ¦ Hints on",
+"home_aria": "الصفحة الرئيسية لـ SampleSize_1",
+"injury": "سريريًا: ¦ Clinical:",
+"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>V</kbd> الأوامر الصوتية · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض ¦ <kbd>1</kbd>–<kbd>0</kbd> zoom (again for left, then right) · <kbd>Esc</kbd> clear selection, then zoom out · <kbd>V</kbd> voice commands · <kbd>H</kbd> hints · <kbd>X</kbd> x-ray · <kbd>C</kbd> clean view · <kbd>R</kbd> reset view",
+"keys_name_practice": "<kbd>Enter</kbd> تحقّق · <kbd>Enter</kbd> بلا كتابة: تلميح ¦ <kbd>Enter</kbd> check · <kbd>Enter</kbd> with nothing typed: a clue",
+"keys_name_test": "<kbd>Enter</kbd> تحقّق ¦ <kbd>Enter</kbd> check",
+"keys_quiz": "<kbd>S</kbd> أرِني / تخطٍّ ¦ <kbd>S</kbd> show me / skip",
+"keys_sound": "<kbd>M</kbd> الصوت ¦ <kbd>M</kbd> sound",
+"keys_study": "<kbd>←</kbd> <kbd>→</kbd> السابق / التالي ¦ <kbd>←</kbd> <kbd>→</kbd> previous / next",
+"keys_title": "المفاتيح",
+"keys_turn": "<kbd>Ctrl</kbd> أدر العرض 90° ¦ <kbd>Ctrl</kbd> turn the view 90°",
+"layer_1": "الكل ¦ All",
+"layer_auto": "تغيّرت الطبقات لإظهار {name}. ¦ Layers changed to show the {name}.",
+"layers": "الطبقات ¦ Layers",
+"learned": "{a}/{t} متعلَّم ¦ {a}/{t} learned",
+"left": "يسار ¦ Left",
+"left_title": "يسار الهيكل نفسه",
+"loading_eyebrow": "جارٍ التحميل ¦ Loading",
+"loading_name": "الهيكل العظمي ¦ Skeleton",
+"look_below": "أسفل ¦ Below",
+"look_from": "انظر من ¦ Look from",
+"look_left": "اليسار ¦ Left",
+"look_left_title": "انظر إلى الجهة اليسرى من الهيكل",
+"look_right": "اليمين ¦ Right",
+"look_right_title": "انظر إلى الجهة اليمنى من الهيكل",
+"look_top": "أعلى ¦ Top",
+"mode": "الوضع ¦ Mode",
+"mode_practice": "تعلّم ¦ Learn",
+"mode_study": "استكشاف ¦ Explore",
+"mode_test": "اختبار ¦ Test",
+"name_close": "صحيح. راجع الإملاء ¦ Correct. Check the spelling",
+"name_copy": "جديد: انسخه ¦ New: copy it",
+"name_eyebrow": "سمّه ¦ Name it",
+"name_not": "ليس «{text}». حاول مرة أخرى ¦ Not “{text}”. Try again",
+"name_right": "صحيح ¦ Correct",
+"name_vague": "«{text}» ينطبق على أكثر من عظم. أيّها هذا؟ ¦ “{text}” is more than one of them. Which one is this?",
+"name_verdict": "{name}: {verdict}",
+"name_wrong": "خطأ ¦ Missed",
+"next": "التالي ¦ Next →",
+"no_bones": "لا عظام في هذا الاختيار ¦ No bones in this selection",
+"not_in_quiz": "{area}: هذه المنطقة ليست ضمن هذا الاختبار. ¦ {area}: that area isn’t part of this quiz.",
+"notes_off": "الملاحظات معطّلة ¦ Notes off",
+"notes_on": "الملاحظات مفعّلة ¦ Notes on",
+"notes_title": "الملاحظات",
+"nothing_to_study": "لا شيء لدراسته هنا ¦ Nothing to study here",
+"off": "معطّل ¦ Off",
+"on": "مفعّل ¦ On",
+"one_arm": [
+"الذراع اليسرى ¦ Left arm",
+"الذراع اليمنى ¦ Right arm"
+],
+"one_ear": [
+"الأذن اليسرى ¦ Left ear",
+"الأذن اليمنى ¦ Right ear"
+],
+"one_foot": [
+"القدم اليسرى ¦ Left foot",
+"القدم اليمنى ¦ Right foot"
+],
+"one_hand": [
+"اليد اليسرى ¦ Left hand",
+"اليد اليمنى ¦ Right hand"
+],
+"one_leg": [
+"الساق اليسرى ¦ Left leg",
+"الساق اليمنى ¦ Right leg"
+],
+"one_lowerleg": [
+"أسفل الساق اليسرى ¦ Left lower leg",
+"أسفل الساق اليمنى ¦ Right lower leg"
+],
+"one_shoulder": [
+"الكتف الأيسر ¦ Left shoulder",
+"الكتف الأيمن ¦ Right shoulder"
+],
+"one_thigh": [
+"الفخذ والورك الأيسر ¦ Left hip & thigh",
+"الفخذ والورك الأيمن ¦ Right hip & thigh"
+],
+"panel_aria": "الإعدادات",
+"pct": "{n}%",
+"peel": "وضع التقشير ¦ Peel mode",
+"peel_off": "وضع التقشير معطّل. ¦ Peel mode off.",
+"peel_on": "وضع التقشير مفعّل: النقر على عظم يخفيه. ¦ Peel mode on: clicking a bone hides it.",
+"peel_title": "انقر على عظم لإخفائه ورؤية ما تحته. Shift مع النقر يفعل الشيء نفسه.",
+"practise_misses": "تدرّب على الأخطاء ¦ Practise the misses",
+"prefs": "التفضيلات ¦ Preferences",
+"prev": "السابق ¦ ← Previous",
+"progress": "تعرف {n} من {m} ¦ You know {n} of {m}",
+"quiz": "الأسئلة ¦ Questions",
+"quiz_find": "جِده ¦ Find it",
+"quiz_name": "سمّه ¦ Name it",
+"r_correct": {
+"one": "صحيح ¦ correct",
+"other": "صحيح ¦ correct"
+},
+"r_first": "من المحاولة الأولى ¦ first try",
+"r_help": "احتاج مساعدة ¦ needed help",
+"r_missed": {
+"one": "خطأ ¦ missed",
+"other": "أخطاء ¦ missed"
+},
+"rail_aria": "مناطق الجسم",
+"rail_title": "ادرس منطقة واحدة في كل مرة ¦ Study one region at a time",
+"reset": "إعادة العرض ¦ Reset view",
+"reset_title": "إعادة تأطير التكبير الحالي (R)",
+"restart": "إعادة البدء ¦ Restart",
+"result_best": "أفضل نتيجة جديدة ¦ New best",
+"result_save": "حفظ كصورة ¦ Save as a picture",
+"reveal_eyebrow": "ها هو. انقر على العظم المضيء ¦ Here it is. Click the glowing bone",
+"review_hint": "انقر على أي عظم لترى اسمه. ¦ Click any bone to see its name.",
+"review_meta": "دقة {acc}% · {time} · أفضل {s}/{t} ¦ {acc}% accuracy · {time} · best {s}/{t}",
+"right": "يمين ¦ Right",
+"right_title": "يمين الهيكل نفسه",
+"rp_correct": "صحيح ¦ correct",
+"rp_first": "من المحاولة الأولى ¦ first try",
+"rp_help": "احتاج مساعدة ¦ needed help",
+"rp_missed": "خطأ ¦ missed",
+"search_ph": "مثلًا: hamate، 7th rib، T4",
+"set_all": "الـ206 كلها ¦ All 206",
+"set_hint_all": "العظام الـ206 كلها واحدًا واحدًا: كل ضلع وفقرة وعظم إصبع وحده، يسارًا ويمينًا. ¦ All 206 bones one by one: every rib, vertebra and finger bone on its own, left and right.",
+"set_hint_names": "أسماء العظام الـ60 المختلفة. الاسم الذي تشترك فيه عدة عظام (الأضلاع، الفقرات، عظام الأصابع، الأيسر والأيمن) يُسأل عنه مرة واحدة. ¦ The 60 different bone names. A name that several bones share (ribs, vertebrae, finger bones, a left and a right) is asked once.",
+"set_learned": "تم تعلّم المجموعة ¦ Set learned",
+"set_names": "60 اسمًا ¦ 60 names",
+"settings": "الإعدادات ¦ Settings",
+"show_hidden": {
+"one": "إظهار عظم مخفي واحد ¦ Show {n} hidden bone",
+"two": "إظهار عظمين مخفيين",
+"few": "إظهار {n} عظام مخفية",
+"other": "إظهار العظام المخفية ({n}) ¦ Show {n} hidden bones"
+},
+"show_me": "أرِني ¦ Show me",
+"show_title": "تحت الاسم ¦ Under the name",
+"side": "الجهة ¦ Side",
+"side_view": [
+"{area}، الجهة اليسرى ¦ {area}, left side",
+"{area}، الجهة اليمنى ¦ {area}, right side"
+],
+"skip": "تخطٍّ ¦ Skip",
+"sound_off": "الصوت معطّل ¦ Sound off",
+"sound_on": "الصوت مفعّل ¦ Sound on",
+"sound_title": "الصوت",
+"start_foot": "يمكنك التبديل في أي وقت. ¦ You can switch at any time.",
+"start_q": "ماذا تريد أن تفعل؟ ¦ What would you like to do?",
+"stat_acc": "الدقة ¦ Accuracy",
+"stat_streak": "التتابع ¦ Streak",
+"stat_time": "الوقت ¦ Time",
+"study_eyebrow": "استكشاف · {sec} ¦ Explore · {sec}",
+"study_meta": "{i} من {n} · ← → للتنقل، أو انقر على أي عظم ¦ {i} of {n} · ← → to move, or click any bone",
+"sub": "تعلّم كل عظم في الجسم ¦ Learn every bone in the body",
+"supplies": "يغذّي: ¦ Supplies:",
+"test_complete": "اكتمل الاختبار ¦ Test complete",
+"test_finished": "انتهى الاختبار ¦ Test finished",
+"thats_the": "هذا هو {name}. ¦ That’s the {name}.",
+"thats_the_reveal": "هذا: {name}. انقر على العظم المضيء. ¦ That’s the {name}. Click the glowing bone.",
+"toast_hints_off": "التلميحات معطّلة: الأسماء العلمية وحدها ¦ Hints off: technical names only",
+"toast_hints_on": "التلميحات مفعّلة ¦ Hints on",
+"turn": "أدر 90° ¦ Turn 90°",
+"turn_title": "أدر العرض ربع دورة (Ctrl)",
+"view": "العرض ¦ View",
+"view_hint_narrow": "التكبير يحرّك الكاميرا فقط؛ والأسئلة مستمرة. الأشعة السينية تتيح لمس العظام المخفية داخل غيرها. وضع التقشير يخفي العظم الذي تلمسه. ¦ Zoom only moves the camera; the quiz carries on. X-ray lets you tap bones hidden inside others. Peel mode hides the bone you tap.",
+"voice": "الصوت ¦ Voice",
+"voice_did": "«{text}» ← {view} ¦ “{text}” → {view}",
+"voice_lang": "التعرّف على الكلام لا يدعم لغة هذا المتصفح. ¦ Speech recognition doesn’t support this browser’s language.",
+"voice_listening": "أستمع… قل “left foot” أو “spine” أو “whole body” (بالإنجليزية) ¦ Listening… say “left foot”, “spine”, “whole body”",
+"voice_need": "الأوامر الصوتية تحتاج Chrome أو Edge أو Safari. Firefox لا يدعم التعرّف على الكلام. ¦ Voice commands need Chrome, Edge or Safari. Firefox doesn’t support speech recognition.",
+"voice_network": "تعذّر الوصول إلى خدمة الكلام. إعادة المحاولة… ¦ Can’t reach the speech service. Retrying…",
+"voice_no_mic": "لم يُعثر على ميكروفون. وصّل واحدًا ثم أعد تفعيل الصوت. ¦ No microphone found. Plug one in, then turn Voice on again.",
+"voice_not_allowed": "الميكروفون محجوب. اسمح به من الأيقونة في شريط العنوان. ¦ Microphone blocked. Allow it from the icon in the address bar. On claude.ai links the microphone isn’t available, so run the page from your own site or computer.",
+"voice_not_cmd": "«{text}» ليس أمرًا ¦ “{text}” isn’t a command",
+"voice_not_in_quiz": "«{text}»: {area} ليست ضمن هذا الاختبار ¦ “{text}”: {area} isn’t part of this quiz",
+"voice_partial": "«{text}»… ¦ “{text}”…",
+"voice_service": "التعرّف على الكلام غير مسموح في هذه الصفحة. شغّل الصفحة من موقعك أو جهازك. ¦ Speech recognition isn’t allowed on this page. Run it from your own site or computer.",
+"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “left foot” أو “spine” أو “whole body”.",
+"what_all": "الانتقال إلى العظام الـ206 كلها ¦ Switching to all 206 bones",
+"what_leave": "مغادرة هذه الصفحة ¦ Leaving this page",
+"what_mode": "الانتقال إلى {mode} ¦ Switching to {mode}",
+"what_names": "الانتقال إلى الأسماء الـ60 ¦ Switching to the 60 names",
+"what_restart": "إعادة البدء ¦ Restarting",
+"what_section": "الانتقال إلى {sec} ¦ Switching to {sec}",
+"whole_body": "الجسم كله ¦ Whole body",
+"words_title": "معاني الكلمات ¦ Meanings",
+"x_of_y": "{a} من {b} ¦ {a} of {b}",
+"xray": "الأشعة السينية ¦ X-ray",
+"xray_title": "انظر عبر العظام وانقر على العظام المخفية داخل غيرها (X)",
+"zoom_abdomen": "البطن ¦ Abdomen",
+"zoom_all": "الجسم كله ¦ Whole body",
+"zoom_arm": "الذراع ¦ Arm",
+"zoom_arms": "الذراعان ¦ Arms",
+"zoom_cervical": "العمود الرقبي ¦ Cervical spine",
+"zoom_chest": "الصدر ¦ Chest",
+"zoom_ears": "الأذنان ¦ Ears",
+"zoom_feet": "القدمان ¦ Feet",
+"zoom_foot": "القدم ¦ Foot",
+"zoom_hand": "اليد ¦ Hand",
+"zoom_hands": "اليدان ¦ Hands",
+"zoom_head": "الرأس ¦ Head",
+"zoom_key1_title": "المفتاح 1. Esc يُعيد التصغير أيضًا.",
+"zoom_key_side_title": "المفتاح {k}. اضغطه مرة أخرى للجهتين، ثم اليسرى.",
+"zoom_key_title": "المفتاح {k}. اضغطه مرة أخرى للجهة اليسرى، ثم اليمنى.",
+"zoom_legs": "الساقان ¦ Legs",
+"zoom_lowerleg": "أسفل الساق ¦ Lower leg",
+"zoom_lumbar": "العمود القطني ¦ Lumbar spine",
+"zoom_neck": "الرقبة ¦ Neck",
+"zoom_pelvis": "الحوض ¦ Pelvis",
+"zoom_ribcage": "القفص الصدري ¦ Rib cage",
+"zoom_ribs": "الأضلاع ¦ Ribs",
+"zoom_spine": "العمود الفقري ¦ Spine",
+"zoom_thoracic": "العمود الصدري ¦ Thoracic spine",
+"zoom_to": "التكبير إلى ¦ Zoom to",
+"zoom_toast": "التكبير: {view} ¦ Zoom: {view}"
+},
+"units": {
+"frontal": [
+"العظم الجبهي ¦ Frontal bone",
+"العظم الجبهي"
+],
+"parietal_l": [
+"العظم الجداري الأيسر ¦ Left parietal bone",
+"العظم الجداري الأيسر"
+],
+"parietal_r": [
+"العظم الجداري الأيمن ¦ Right parietal bone",
+"العظم الجداري الأيمن"
+],
+"temporal_l": [
+"العظم الصدغي الأيسر ¦ Left temporal bone",
+"العظم الصدغي الأيسر"
+],
+"temporal_r": [
+"العظم الصدغي الأيمن ¦ Right temporal bone",
+"العظم الصدغي الأيمن"
+],
+"occipital": [
+"العظم القذالي ¦ Occipital bone",
+"العظم القذالي"
+],
+"sphenoid": [
+"العظم الوتدي ¦ Sphenoid bone",
+"العظم الوتدي"
+],
+"ethmoid": [
+"العظم الغربالي ¦ Ethmoid bone",
+"العظم الغربالي"
+],
+"nasal_l": [
+"العظم الأنفي الأيسر ¦ Left nasal bone",
+"العظم الأنفي الأيسر"
+],
+"nasal_r": [
+"العظم الأنفي الأيمن ¦ Right nasal bone",
+"العظم الأنفي الأيمن"
+],
+"lacrimal_l": [
+"العظم الدمعي الأيسر ¦ Left lacrimal bone",
+"العظم الدمعي الأيسر"
+],
+"lacrimal_r": [
+"العظم الدمعي الأيمن ¦ Right lacrimal bone",
+"العظم الدمعي الأيمن"
+],
+"zygomatic_l": [
+"العظم الوجني الأيسر ¦ Left zygomatic bone (cheekbone)",
+"العظم الوجني الأيسر"
+],
+"zygomatic_r": [
+"العظم الوجني الأيمن ¦ Right zygomatic bone (cheekbone)",
+"العظم الوجني الأيمن"
+],
+"maxilla_l": [
+"الفك العلوي الأيسر ¦ Left maxilla (upper jaw)",
+"الفك العلوي الأيسر"
+],
+"maxilla_r": [
+"الفك العلوي الأيمن ¦ Right maxilla (upper jaw)",
+"الفك العلوي الأيمن"
+],
+"palatine_l": [
+"العظم الحنكي الأيسر ¦ Left palatine bone",
+"العظم الحنكي الأيسر"
+],
+"palatine_r": [
+"العظم الحنكي الأيمن ¦ Right palatine bone",
+"العظم الحنكي الأيمن"
+],
+"inf_concha_l": [
+"القرين الأنفي السفلي الأيسر ¦ Left inferior nasal concha",
+"القرين الأنفي السفلي الأيسر"
+],
+"inf_concha_r": [
+"القرين الأنفي السفلي الأيمن ¦ Right inferior nasal concha",
+"القرين الأنفي السفلي الأيمن"
+],
+"vomer": [
+"الميكعة ¦ Vomer",
+"الميكعة"
+],
+"mandible": [
+"الفك السفلي ¦ Mandible (lower jaw)",
+"الفك السفلي"
+],
+"hyoid": [
+"العظم اللامي ¦ Hyoid bone",
+"العظم اللامي"
+],
+"malleus_l": [
+"المطرقة اليسرى ¦ Left malleus (hammer)",
+"المطرقة اليسرى"
+],
+"incus_l": [
+"السندان الأيسر ¦ Left incus (anvil)",
+"السندان الأيسر"
+],
+"stapes_l": [
+"الركاب الأيسر ¦ Left stapes (stirrup)",
+"الركاب الأيسر"
+],
+"malleus_r": [
+"المطرقة اليمنى ¦ Right malleus (hammer)",
+"المطرقة اليمنى"
+],
+"incus_r": [
+"السندان الأيمن ¦ Right incus (anvil)",
+"السندان الأيمن"
+],
+"stapes_r": [
+"الركاب الأيمن ¦ Right stapes (stirrup)",
+"الركاب الأيمن"
+],
+"c1": [
+"الأطلس (الفقرة الرقبية الأولى) ¦ Atlas (C1)",
+"الأطلس (الفقرة الرقبية الأولى)"
+],
+"c2": [
+"المحور (الفقرة الرقبية الثانية) ¦ Axis (C2)",
+"المحور (الفقرة الرقبية الثانية)"
+],
+"c3": [
+"الفقرة الرقبية الثالثة ¦ C3 vertebra",
+"الفقرة الرقبية الثالثة"
+],
+"c4": [
+"الفقرة الرقبية الرابعة ¦ C4 vertebra",
+"الفقرة الرقبية الرابعة"
+],
+"c5": [
+"الفقرة الرقبية الخامسة ¦ C5 vertebra",
+"الفقرة الرقبية الخامسة"
+],
+"c6": [
+"الفقرة الرقبية السادسة ¦ C6 vertebra",
+"الفقرة الرقبية السادسة"
+],
+"c7": [
+"الفقرة الرقبية السابعة ¦ C7 vertebra",
+"الفقرة الرقبية السابعة"
+],
+"t1": [
+"الفقرة الصدرية الأولى ¦ T1 vertebra",
+"الفقرة الصدرية الأولى"
+],
+"t2": [
+"الفقرة الصدرية الثانية ¦ T2 vertebra",
+"الفقرة الصدرية الثانية"
+],
+"t3": [
+"الفقرة الصدرية الثالثة ¦ T3 vertebra",
+"الفقرة الصدرية الثالثة"
+],
+"t4": [
+"الفقرة الصدرية الرابعة ¦ T4 vertebra",
+"الفقرة الصدرية الرابعة"
+],
+"t5": [
+"الفقرة الصدرية الخامسة ¦ T5 vertebra",
+"الفقرة الصدرية الخامسة"
+],
+"t6": [
+"الفقرة الصدرية السادسة ¦ T6 vertebra",
+"الفقرة الصدرية السادسة"
+],
+"t7": [
+"الفقرة الصدرية السابعة ¦ T7 vertebra",
+"الفقرة الصدرية السابعة"
+],
+"t8": [
+"الفقرة الصدرية الثامنة ¦ T8 vertebra",
+"الفقرة الصدرية الثامنة"
+],
+"t9": [
+"الفقرة الصدرية التاسعة ¦ T9 vertebra",
+"الفقرة الصدرية التاسعة"
+],
+"t10": [
+"الفقرة الصدرية العاشرة ¦ T10 vertebra",
+"الفقرة الصدرية العاشرة"
+],
+"t11": [
+"الفقرة الصدرية الحادية عشرة ¦ T11 vertebra",
+"الفقرة الصدرية الحادية عشرة"
+],
+"t12": [
+"الفقرة الصدرية الثانية عشرة ¦ T12 vertebra",
+"الفقرة الصدرية الثانية عشرة"
+],
+"l1": [
+"الفقرة القطنية الأولى ¦ L1 vertebra",
+"الفقرة القطنية الأولى"
+],
+"l2": [
+"الفقرة القطنية الثانية ¦ L2 vertebra",
+"الفقرة القطنية الثانية"
+],
+"l3": [
+"الفقرة القطنية الثالثة ¦ L3 vertebra",
+"الفقرة القطنية الثالثة"
+],
+"l4": [
+"الفقرة القطنية الرابعة ¦ L4 vertebra",
+"الفقرة القطنية الرابعة"
+],
+"l5": [
+"الفقرة القطنية الخامسة ¦ L5 vertebra",
+"الفقرة القطنية الخامسة"
+],
+"sternum": [
+"القص ¦ Sternum (breastbone)",
+"القص"
+],
+"rib1_l": [
+"الضلع الأول الأيسر ¦ Left 1st rib",
+"الضلع الأول الأيسر"
+],
+"rib1_r": [
+"الضلع الأول الأيمن ¦ Right 1st rib",
+"الضلع الأول الأيمن"
+],
+"rib2_l": [
+"الضلع الثاني الأيسر ¦ Left 2nd rib",
+"الضلع الثاني الأيسر"
+],
+"rib2_r": [
+"الضلع الثاني الأيمن ¦ Right 2nd rib",
+"الضلع الثاني الأيمن"
+],
+"rib3_l": [
+"الضلع الثالث الأيسر ¦ Left 3rd rib",
+"الضلع الثالث الأيسر"
+],
+"rib3_r": [
+"الضلع الثالث الأيمن ¦ Right 3rd rib",
+"الضلع الثالث الأيمن"
+],
+"rib4_l": [
+"الضلع الرابع الأيسر ¦ Left 4th rib",
+"الضلع الرابع الأيسر"
+],
+"rib4_r": [
+"الضلع الرابع الأيمن ¦ Right 4th rib",
+"الضلع الرابع الأيمن"
+],
+"rib5_l": [
+"الضلع الخامس الأيسر ¦ Left 5th rib",
+"الضلع الخامس الأيسر"
+],
+"rib5_r": [
+"الضلع الخامس الأيمن ¦ Right 5th rib",
+"الضلع الخامس الأيمن"
+],
+"rib6_l": [
+"الضلع السادس الأيسر ¦ Left 6th rib",
+"الضلع السادس الأيسر"
+],
+"rib6_r": [
+"الضلع السادس الأيمن ¦ Right 6th rib",
+"الضلع السادس الأيمن"
+],
+"rib7_l": [
+"الضلع السابع الأيسر ¦ Left 7th rib",
+"الضلع السابع الأيسر"
+],
+"rib7_r": [
+"الضلع السابع الأيمن ¦ Right 7th rib",
+"الضلع السابع الأيمن"
+],
+"rib8_l": [
+"الضلع الثامن الأيسر ¦ Left 8th rib",
+"الضلع الثامن الأيسر"
+],
+"rib8_r": [
+"الضلع الثامن الأيمن ¦ Right 8th rib",
+"الضلع الثامن الأيمن"
+],
+"rib9_l": [
+"الضلع التاسع الأيسر ¦ Left 9th rib",
+"الضلع التاسع الأيسر"
+],
+"rib9_r": [
+"الضلع التاسع الأيمن ¦ Right 9th rib",
+"الضلع التاسع الأيمن"
+],
+"rib10_l": [
+"الضلع العاشر الأيسر ¦ Left 10th rib",
+"الضلع العاشر الأيسر"
+],
+"rib10_r": [
+"الضلع العاشر الأيمن ¦ Right 10th rib",
+"الضلع العاشر الأيمن"
+],
+"rib11_l": [
+"الضلع الحادي عشر الأيسر ¦ Left 11th rib",
+"الضلع الحادي عشر الأيسر"
+],
+"rib11_r": [
+"الضلع الحادي عشر الأيمن ¦ Right 11th rib",
+"الضلع الحادي عشر الأيمن"
+],
+"rib12_l": [
+"الضلع الثاني عشر الأيسر ¦ Left 12th rib",
+"الضلع الثاني عشر الأيسر"
+],
+"rib12_r": [
+"الضلع الثاني عشر الأيمن ¦ Right 12th rib",
+"الضلع الثاني عشر الأيمن"
+],
+"hip_l": [
+"العظم الوركي الأيسر ¦ Left hip bone (coxal bone)",
+"العظم الوركي الأيسر"
+],
+"hip_r": [
+"العظم الوركي الأيمن ¦ Right hip bone (coxal bone)",
+"العظم الوركي الأيمن"
+],
+"sacrum": [
+"العجز ¦ Sacrum",
+"العجز"
+],
+"coccyx": [
+"العصعص ¦ Coccyx (tailbone)",
+"العصعص"
+],
+"clavicle_l": [
+"الترقوة اليسرى ¦ Left clavicle (collarbone)",
+"الترقوة اليسرى"
+],
+"clavicle_r": [
+"الترقوة اليمنى ¦ Right clavicle (collarbone)",
+"الترقوة اليمنى"
+],
+"scapula_l": [
+"لوح الكتف الأيسر ¦ Left scapula (shoulder blade)",
+"لوح الكتف الأيسر"
+],
+"scapula_r": [
+"لوح الكتف الأيمن ¦ Right scapula (shoulder blade)",
+"لوح الكتف الأيمن"
+],
+"humerus_l": [
+"عظم العضد الأيسر ¦ Left humerus",
+"عظم العضد الأيسر"
+],
+"humerus_r": [
+"عظم العضد الأيمن ¦ Right humerus",
+"عظم العضد الأيمن"
+],
+"radius_l": [
+"الكعبرة اليسرى ¦ Left radius",
+"الكعبرة اليسرى"
+],
+"radius_r": [
+"الكعبرة اليمنى ¦ Right radius",
+"الكعبرة اليمنى"
+],
+"ulna_l": [
+"الزند الأيسر ¦ Left ulna",
+"الزند الأيسر"
+],
+"ulna_r": [
+"الزند الأيمن ¦ Right ulna",
+"الزند الأيمن"
+],
+"scaphoid_l": [
+"العظم الزورقي الأيسر (اليد) ¦ Left scaphoid",
+"العظم الزورقي الأيسر (اليد)"
+],
+"lunate_l": [
+"العظم الهلالي الأيسر ¦ Left lunate",
+"العظم الهلالي الأيسر"
+],
+"triquetrum_l": [
+"العظم المثلثي الأيسر ¦ Left triquetrum",
+"العظم المثلثي الأيسر"
+],
+"pisiform_l": [
+"العظم الحمصي الأيسر ¦ Left pisiform",
+"العظم الحمصي الأيسر"
+],
+"hamate_l": [
+"العظم الكلابي الأيسر ¦ Left hamate",
+"العظم الكلابي الأيسر"
+],
+"capitate_l": [
+"العظم الرأسي الأيسر ¦ Left capitate",
+"العظم الرأسي الأيسر"
+],
+"trapezoid_l": [
+"العظم المنحرف الصغير الأيسر ¦ Left trapezoid",
+"العظم المنحرف الصغير الأيسر"
+],
+"trapezium_l": [
+"العظم المنحرف الكبير الأيسر ¦ Left trapezium",
+"العظم المنحرف الكبير الأيسر"
+],
+"mc1_l": [
+"عظم المشط الأول، الإبهام، اليد اليسرى ¦ Left 1st metacarpal (thumb)",
+"عظم المشط الأول، الإبهام، اليد اليسرى"
+],
+"mc2_l": [
+"عظم المشط الثاني، السبابة، اليد اليسرى ¦ Left 2nd metacarpal (index finger)",
+"عظم المشط الثاني، السبابة، اليد اليسرى"
+],
+"mc3_l": [
+"عظم المشط الثالث، الوسطى، اليد اليسرى ¦ Left 3rd metacarpal (middle finger)",
+"عظم المشط الثالث، الوسطى، اليد اليسرى"
+],
+"mc4_l": [
+"عظم المشط الرابع، البنصر، اليد اليسرى ¦ Left 4th metacarpal (ring finger)",
+"عظم المشط الرابع، البنصر، اليد اليسرى"
+],
+"mc5_l": [
+"عظم المشط الخامس، الخنصر، اليد اليسرى ¦ Left 5th metacarpal (little finger)",
+"عظم المشط الخامس، الخنصر، اليد اليسرى"
+],
+"pph1_hand_l": [
+"السلامى القريبة، الإبهام، اليد اليسرى ¦ Left proximal phalanx — thumb",
+"السلامى القريبة، الإبهام، اليد اليسرى"
+],
+"pph2_hand_l": [
+"السلامى القريبة، السبابة، اليد اليسرى ¦ Left proximal phalanx — index finger",
+"السلامى القريبة، السبابة، اليد اليسرى"
+],
+"pph3_hand_l": [
+"السلامى القريبة، الوسطى، اليد اليسرى ¦ Left proximal phalanx — middle finger",
+"السلامى القريبة، الوسطى، اليد اليسرى"
+],
+"pph4_hand_l": [
+"السلامى القريبة، البنصر، اليد اليسرى ¦ Left proximal phalanx — ring finger",
+"السلامى القريبة، البنصر، اليد اليسرى"
+],
+"pph5_hand_l": [
+"السلامى القريبة، الخنصر، اليد اليسرى ¦ Left proximal phalanx — little finger",
+"السلامى القريبة، الخنصر، اليد اليسرى"
+],
+"mph2_hand_l": [
+"السلامى الوسطى، السبابة، اليد اليسرى ¦ Left middle phalanx — index finger",
+"السلامى الوسطى، السبابة، اليد اليسرى"
+],
+"mph3_hand_l": [
+"السلامى الوسطى، الوسطى، اليد اليسرى ¦ Left middle phalanx — middle finger",
+"السلامى الوسطى، الوسطى، اليد اليسرى"
+],
+"mph4_hand_l": [
+"السلامى الوسطى، البنصر، اليد اليسرى ¦ Left middle phalanx — ring finger",
+"السلامى الوسطى، البنصر، اليد اليسرى"
+],
+"mph5_hand_l": [
+"السلامى الوسطى، الخنصر، اليد اليسرى ¦ Left middle phalanx — little finger",
+"السلامى الوسطى، الخنصر، اليد اليسرى"
+],
+"dph1_hand_l": [
+"السلامى البعيدة، الإبهام، اليد اليسرى ¦ Left distal phalanx — thumb",
+"السلامى البعيدة، الإبهام، اليد اليسرى"
+],
+"dph2_hand_l": [
+"السلامى البعيدة، السبابة، اليد اليسرى ¦ Left distal phalanx — index finger",
+"السلامى البعيدة، السبابة، اليد اليسرى"
+],
+"dph3_hand_l": [
+"السلامى البعيدة، الوسطى، اليد اليسرى ¦ Left distal phalanx — middle finger",
+"السلامى البعيدة، الوسطى، اليد اليسرى"
+],
+"dph4_hand_l": [
+"السلامى البعيدة، البنصر، اليد اليسرى ¦ Left distal phalanx — ring finger",
+"السلامى البعيدة، البنصر، اليد اليسرى"
+],
+"dph5_hand_l": [
+"السلامى البعيدة، الخنصر، اليد اليسرى ¦ Left distal phalanx — little finger",
+"السلامى البعيدة، الخنصر، اليد اليسرى"
+],
+"scaphoid_r": [
+"العظم الزورقي الأيمن (اليد) ¦ Right scaphoid",
+"العظم الزورقي الأيمن (اليد)"
+],
+"lunate_r": [
+"العظم الهلالي الأيمن ¦ Right lunate",
+"العظم الهلالي الأيمن"
+],
+"triquetrum_r": [
+"العظم المثلثي الأيمن ¦ Right triquetrum",
+"العظم المثلثي الأيمن"
+],
+"pisiform_r": [
+"العظم الحمصي الأيمن ¦ Right pisiform",
+"العظم الحمصي الأيمن"
+],
+"hamate_r": [
+"العظم الكلابي الأيمن ¦ Right hamate",
+"العظم الكلابي الأيمن"
+],
+"capitate_r": [
+"العظم الرأسي الأيمن ¦ Right capitate",
+"العظم الرأسي الأيمن"
+],
+"trapezoid_r": [
+"العظم المنحرف الصغير الأيمن ¦ Right trapezoid",
+"العظم المنحرف الصغير الأيمن"
+],
+"trapezium_r": [
+"العظم المنحرف الكبير الأيمن ¦ Right trapezium",
+"العظم المنحرف الكبير الأيمن"
+],
+"mc1_r": [
+"عظم المشط الأول، الإبهام، اليد اليمنى ¦ Right 1st metacarpal (thumb)",
+"عظم المشط الأول، الإبهام، اليد اليمنى"
+],
+"mc2_r": [
+"عظم المشط الثاني، السبابة، اليد اليمنى ¦ Right 2nd metacarpal (index finger)",
+"عظم المشط الثاني، السبابة، اليد اليمنى"
+],
+"mc3_r": [
+"عظم المشط الثالث، الوسطى، اليد اليمنى ¦ Right 3rd metacarpal (middle finger)",
+"عظم المشط الثالث، الوسطى، اليد اليمنى"
+],
+"mc4_r": [
+"عظم المشط الرابع، البنصر، اليد اليمنى ¦ Right 4th metacarpal (ring finger)",
+"عظم المشط الرابع، البنصر، اليد اليمنى"
+],
+"mc5_r": [
+"عظم المشط الخامس، الخنصر، اليد اليمنى ¦ Right 5th metacarpal (little finger)",
+"عظم المشط الخامس، الخنصر، اليد اليمنى"
+],
+"pph1_hand_r": [
+"السلامى القريبة، الإبهام، اليد اليمنى ¦ Right proximal phalanx — thumb",
+"السلامى القريبة، الإبهام، اليد اليمنى"
+],
+"pph2_hand_r": [
+"السلامى القريبة، السبابة، اليد اليمنى ¦ Right proximal phalanx — index finger",
+"السلامى القريبة، السبابة، اليد اليمنى"
+],
+"pph3_hand_r": [
+"السلامى القريبة، الوسطى، اليد اليمنى ¦ Right proximal phalanx — middle finger",
+"السلامى القريبة، الوسطى، اليد اليمنى"
+],
+"pph4_hand_r": [
+"السلامى القريبة، البنصر، اليد اليمنى ¦ Right proximal phalanx — ring finger",
+"السلامى القريبة، البنصر، اليد اليمنى"
+],
+"pph5_hand_r": [
+"السلامى القريبة، الخنصر، اليد اليمنى ¦ Right proximal phalanx — little finger",
+"السلامى القريبة، الخنصر، اليد اليمنى"
+],
+"mph2_hand_r": [
+"السلامى الوسطى، السبابة، اليد اليمنى ¦ Right middle phalanx — index finger",
+"السلامى الوسطى، السبابة، اليد اليمنى"
+],
+"mph3_hand_r": [
+"السلامى الوسطى، الوسطى، اليد اليمنى ¦ Right middle phalanx — middle finger",
+"السلامى الوسطى، الوسطى، اليد اليمنى"
+],
+"mph4_hand_r": [
+"السلامى الوسطى، البنصر، اليد اليمنى ¦ Right middle phalanx — ring finger",
+"السلامى الوسطى، البنصر، اليد اليمنى"
+],
+"mph5_hand_r": [
+"السلامى الوسطى، الخنصر، اليد اليمنى ¦ Right middle phalanx — little finger",
+"السلامى الوسطى، الخنصر، اليد اليمنى"
+],
+"dph1_hand_r": [
+"السلامى البعيدة، الإبهام، اليد اليمنى ¦ Right distal phalanx — thumb",
+"السلامى البعيدة، الإبهام، اليد اليمنى"
+],
+"dph2_hand_r": [
+"السلامى البعيدة، السبابة، اليد اليمنى ¦ Right distal phalanx — index finger",
+"السلامى البعيدة، السبابة، اليد اليمنى"
+],
+"dph3_hand_r": [
+"السلامى البعيدة، الوسطى، اليد اليمنى ¦ Right distal phalanx — middle finger",
+"السلامى البعيدة، الوسطى، اليد اليمنى"
+],
+"dph4_hand_r": [
+"السلامى البعيدة، البنصر، اليد اليمنى ¦ Right distal phalanx — ring finger",
+"السلامى البعيدة، البنصر، اليد اليمنى"
+],
+"dph5_hand_r": [
+"السلامى البعيدة، الخنصر، اليد اليمنى ¦ Right distal phalanx — little finger",
+"السلامى البعيدة، الخنصر، اليد اليمنى"
+],
+"femur_l": [
+"عظم الفخذ الأيسر ¦ Left femur (thigh bone)",
+"عظم الفخذ الأيسر"
+],
+"femur_r": [
+"عظم الفخذ الأيمن ¦ Right femur (thigh bone)",
+"عظم الفخذ الأيمن"
+],
+"patella_l": [
+"الرضفة اليسرى ¦ Left patella (kneecap)",
+"الرضفة اليسرى"
+],
+"patella_r": [
+"الرضفة اليمنى ¦ Right patella (kneecap)",
+"الرضفة اليمنى"
+],
+"tibia_l": [
+"الظنبوب الأيسر ¦ Left tibia (shin bone)",
+"الظنبوب الأيسر"
+],
+"tibia_r": [
+"الظنبوب الأيمن ¦ Right tibia (shin bone)",
+"الظنبوب الأيمن"
+],
+"fibula_l": [
+"الشظية اليسرى ¦ Left fibula",
+"الشظية اليسرى"
+],
+"fibula_r": [
+"الشظية اليمنى ¦ Right fibula",
+"الشظية اليمنى"
+],
+"talus_l": [
+"عظم الكاحل الأيسر ¦ Left talus",
+"عظم الكاحل الأيسر"
+],
+"calcaneus_l": [
+"العظم العقبي الأيسر ¦ Left calcaneus (heel bone)",
+"العظم العقبي الأيسر"
+],
+"navicular_l": [
+"العظم الزورقي الأيسر (القدم) ¦ Left navicular",
+"العظم الزورقي الأيسر (القدم)"
+],
+"med_cuneiform_l": [
+"العظم الإسفيني الإنسي الأيسر ¦ Left medial cuneiform",
+"العظم الإسفيني الإنسي الأيسر"
+],
+"int_cuneiform_l": [
+"العظم الإسفيني الأوسط الأيسر ¦ Left intermediate cuneiform",
+"العظم الإسفيني الأوسط الأيسر"
+],
+"lat_cuneiform_l": [
+"العظم الإسفيني الوحشي الأيسر ¦ Left lateral cuneiform",
+"العظم الإسفيني الوحشي الأيسر"
+],
+"cuboid_l": [
+"العظم النردي الأيسر ¦ Left cuboid",
+"العظم النردي الأيسر"
+],
+"mt1_l": [
+"عظم المشط الأول، إبهام القدم، القدم اليسرى ¦ Left 1st metatarsal (big toe)",
+"عظم المشط الأول، إبهام القدم، القدم اليسرى"
+],
+"mt2_l": [
+"عظم المشط الثاني، الإصبع الثاني، القدم اليسرى ¦ Left 2nd metatarsal (2nd toe)",
+"عظم المشط الثاني، الإصبع الثاني، القدم اليسرى"
+],
+"mt3_l": [
+"عظم المشط الثالث، الإصبع الثالث، القدم اليسرى ¦ Left 3rd metatarsal (3rd toe)",
+"عظم المشط الثالث، الإصبع الثالث، القدم اليسرى"
+],
+"mt4_l": [
+"عظم المشط الرابع، الإصبع الرابع، القدم اليسرى ¦ Left 4th metatarsal (4th toe)",
+"عظم المشط الرابع، الإصبع الرابع، القدم اليسرى"
+],
+"mt5_l": [
+"عظم المشط الخامس، الخنصر، القدم اليسرى ¦ Left 5th metatarsal (little toe)",
+"عظم المشط الخامس، الخنصر، القدم اليسرى"
+],
+"pph1_foot_l": [
+"السلامى القريبة، إبهام القدم، القدم اليسرى ¦ Left proximal phalanx — big toe",
+"السلامى القريبة، إبهام القدم، القدم اليسرى"
+],
+"pph2_foot_l": [
+"السلامى القريبة، الإصبع الثاني، القدم اليسرى ¦ Left proximal phalanx — 2nd toe",
+"السلامى القريبة، الإصبع الثاني، القدم اليسرى"
+],
+"pph3_foot_l": [
+"السلامى القريبة، الإصبع الثالث، القدم اليسرى ¦ Left proximal phalanx — 3rd toe",
+"السلامى القريبة، الإصبع الثالث، القدم اليسرى"
+],
+"pph4_foot_l": [
+"السلامى القريبة، الإصبع الرابع، القدم اليسرى ¦ Left proximal phalanx — 4th toe",
+"السلامى القريبة، الإصبع الرابع، القدم اليسرى"
+],
+"pph5_foot_l": [
+"السلامى القريبة، الخنصر، القدم اليسرى ¦ Left proximal phalanx — little toe",
+"السلامى القريبة، الخنصر، القدم اليسرى"
+],
+"mph2_foot_l": [
+"السلامى الوسطى، الإصبع الثاني، القدم اليسرى ¦ Left middle phalanx — 2nd toe",
+"السلامى الوسطى، الإصبع الثاني، القدم اليسرى"
+],
+"mph3_foot_l": [
+"السلامى الوسطى، الإصبع الثالث، القدم اليسرى ¦ Left middle phalanx — 3rd toe",
+"السلامى الوسطى، الإصبع الثالث، القدم اليسرى"
+],
+"mph4_foot_l": [
+"السلامى الوسطى، الإصبع الرابع، القدم اليسرى ¦ Left middle phalanx — 4th toe",
+"السلامى الوسطى، الإصبع الرابع، القدم اليسرى"
+],
+"mph5_foot_l": [
+"السلامى الوسطى، الخنصر، القدم اليسرى ¦ Left middle phalanx — little toe",
+"السلامى الوسطى، الخنصر، القدم اليسرى"
+],
+"dph1_foot_l": [
+"السلامى البعيدة، إبهام القدم، القدم اليسرى ¦ Left distal phalanx — big toe",
+"السلامى البعيدة، إبهام القدم، القدم اليسرى"
+],
+"dph2_foot_l": [
+"السلامى البعيدة، الإصبع الثاني، القدم اليسرى ¦ Left distal phalanx — 2nd toe",
+"السلامى البعيدة، الإصبع الثاني، القدم اليسرى"
+],
+"dph3_foot_l": [
+"السلامى البعيدة، الإصبع الثالث، القدم اليسرى ¦ Left distal phalanx — 3rd toe",
+"السلامى البعيدة، الإصبع الثالث، القدم اليسرى"
+],
+"dph4_foot_l": [
+"السلامى البعيدة، الإصبع الرابع، القدم اليسرى ¦ Left distal phalanx — 4th toe",
+"السلامى البعيدة، الإصبع الرابع، القدم اليسرى"
+],
+"dph5_foot_l": [
+"السلامى البعيدة، الخنصر، القدم اليسرى ¦ Left distal phalanx — little toe",
+"السلامى البعيدة، الخنصر، القدم اليسرى"
+],
+"talus_r": [
+"عظم الكاحل الأيمن ¦ Right talus",
+"عظم الكاحل الأيمن"
+],
+"calcaneus_r": [
+"العظم العقبي الأيمن ¦ Right calcaneus (heel bone)",
+"العظم العقبي الأيمن"
+],
+"navicular_r": [
+"العظم الزورقي الأيمن (القدم) ¦ Right navicular",
+"العظم الزورقي الأيمن (القدم)"
+],
+"med_cuneiform_r": [
+"العظم الإسفيني الإنسي الأيمن ¦ Right medial cuneiform",
+"العظم الإسفيني الإنسي الأيمن"
+],
+"int_cuneiform_r": [
+"العظم الإسفيني الأوسط الأيمن ¦ Right intermediate cuneiform",
+"العظم الإسفيني الأوسط الأيمن"
+],
+"lat_cuneiform_r": [
+"العظم الإسفيني الوحشي الأيمن ¦ Right lateral cuneiform",
+"العظم الإسفيني الوحشي الأيمن"
+],
+"cuboid_r": [
+"العظم النردي الأيمن ¦ Right cuboid",
+"العظم النردي الأيمن"
+],
+"mt1_r": [
+"عظم المشط الأول، إبهام القدم، القدم اليمنى ¦ Right 1st metatarsal (big toe)",
+"عظم المشط الأول، إبهام القدم، القدم اليمنى"
+],
+"mt2_r": [
+"عظم المشط الثاني، الإصبع الثاني، القدم اليمنى ¦ Right 2nd metatarsal (2nd toe)",
+"عظم المشط الثاني، الإصبع الثاني، القدم اليمنى"
+],
+"mt3_r": [
+"عظم المشط الثالث، الإصبع الثالث، القدم اليمنى ¦ Right 3rd metatarsal (3rd toe)",
+"عظم المشط الثالث، الإصبع الثالث، القدم اليمنى"
+],
+"mt4_r": [
+"عظم المشط الرابع، الإصبع الرابع، القدم اليمنى ¦ Right 4th metatarsal (4th toe)",
+"عظم المشط الرابع، الإصبع الرابع، القدم اليمنى"
+],
+"mt5_r": [
+"عظم المشط الخامس، الخنصر، القدم اليمنى ¦ Right 5th metatarsal (little toe)",
+"عظم المشط الخامس، الخنصر، القدم اليمنى"
+],
+"pph1_foot_r": [
+"السلامى القريبة، إبهام القدم، القدم اليمنى ¦ Right proximal phalanx — big toe",
+"السلامى القريبة، إبهام القدم، القدم اليمنى"
+],
+"pph2_foot_r": [
+"السلامى القريبة، الإصبع الثاني، القدم اليمنى ¦ Right proximal phalanx — 2nd toe",
+"السلامى القريبة، الإصبع الثاني، القدم اليمنى"
+],
+"pph3_foot_r": [
+"السلامى القريبة، الإصبع الثالث، القدم اليمنى ¦ Right proximal phalanx — 3rd toe",
+"السلامى القريبة، الإصبع الثالث، القدم اليمنى"
+],
+"pph4_foot_r": [
+"السلامى القريبة، الإصبع الرابع، القدم اليمنى ¦ Right proximal phalanx — 4th toe",
+"السلامى القريبة، الإصبع الرابع، القدم اليمنى"
+],
+"pph5_foot_r": [
+"السلامى القريبة، الخنصر، القدم اليمنى ¦ Right proximal phalanx — little toe",
+"السلامى القريبة، الخنصر، القدم اليمنى"
+],
+"mph2_foot_r": [
+"السلامى الوسطى، الإصبع الثاني، القدم اليمنى ¦ Right middle phalanx — 2nd toe",
+"السلامى الوسطى، الإصبع الثاني، القدم اليمنى"
+],
+"mph3_foot_r": [
+"السلامى الوسطى، الإصبع الثالث، القدم اليمنى ¦ Right middle phalanx — 3rd toe",
+"السلامى الوسطى، الإصبع الثالث، القدم اليمنى"
+],
+"mph4_foot_r": [
+"السلامى الوسطى، الإصبع الرابع، القدم اليمنى ¦ Right middle phalanx — 4th toe",
+"السلامى الوسطى، الإصبع الرابع، القدم اليمنى"
+],
+"mph5_foot_r": [
+"السلامى الوسطى، الخنصر، القدم اليمنى ¦ Right middle phalanx — little toe",
+"السلامى الوسطى، الخنصر، القدم اليمنى"
+],
+"dph1_foot_r": [
+"السلامى البعيدة، إبهام القدم، القدم اليمنى ¦ Right distal phalanx — big toe",
+"السلامى البعيدة، إبهام القدم، القدم اليمنى"
+],
+"dph2_foot_r": [
+"السلامى البعيدة، الإصبع الثاني، القدم اليمنى ¦ Right distal phalanx — 2nd toe",
+"السلامى البعيدة، الإصبع الثاني، القدم اليمنى"
+],
+"dph3_foot_r": [
+"السلامى البعيدة، الإصبع الثالث، القدم اليمنى ¦ Right distal phalanx — 3rd toe",
+"السلامى البعيدة، الإصبع الثالث، القدم اليمنى"
+],
+"dph4_foot_r": [
+"السلامى البعيدة، الإصبع الرابع، القدم اليمنى ¦ Right distal phalanx — 4th toe",
+"السلامى البعيدة، الإصبع الرابع، القدم اليمنى"
+],
+"dph5_foot_r": [
+"السلامى البعيدة، الخنصر، القدم اليمنى ¦ Right distal phalanx — little toe",
+"السلامى البعيدة، الخنصر، القدم اليمنى"
+]
+},
+"groups": {
+"frontal": [
+"العظم الجبهي ¦ Frontal bone",
+"العظم الجبهي"
+],
+"parietal": [
+"العظم الجداري ¦ Parietal bone",
+"العظم الجداري"
+],
+"temporal": [
+"العظم الصدغي ¦ Temporal bone",
+"العظم الصدغي"
+],
+"occipital": [
+"العظم القذالي ¦ Occipital bone",
+"العظم القذالي"
+],
+"sphenoid": [
+"العظم الوتدي ¦ Sphenoid bone",
+"العظم الوتدي"
+],
+"ethmoid": [
+"العظم الغربالي ¦ Ethmoid bone",
+"العظم الغربالي"
+],
+"nasal": [
+"العظم الأنفي ¦ Nasal bone",
+"العظم الأنفي"
+],
+"lacrimal": [
+"العظم الدمعي ¦ Lacrimal bone",
+"العظم الدمعي"
+],
+"zygomatic": [
+"العظم الوجني ¦ Zygomatic bone (cheekbone)",
+"العظم الوجني"
+],
+"maxilla": [
+"الفك العلوي ¦ Maxilla (upper jaw)",
+"الفك العلوي"
+],
+"palatine": [
+"العظم الحنكي ¦ Palatine bone",
+"العظم الحنكي"
+],
+"inf_concha": [
+"القرين الأنفي السفلي ¦ Inferior nasal concha",
+"القرين الأنفي السفلي"
+],
+"vomer": [
+"الميكعة ¦ Vomer",
+"الميكعة"
+],
+"mandible": [
+"الفك السفلي ¦ Mandible (lower jaw)",
+"الفك السفلي"
+],
+"hyoid": [
+"العظم اللامي ¦ Hyoid bone",
+"العظم اللامي"
+],
+"malleus": [
+"المطرقة ¦ Malleus (hammer)",
+"المطرقة"
+],
+"incus": [
+"السندان ¦ Incus (anvil)",
+"السندان"
+],
+"stapes": [
+"الركاب ¦ Stapes (stirrup)",
+"الركاب"
+],
+"atlas": [
+"الأطلس (الفقرة الرقبية الأولى) ¦ Atlas (C1)",
+"الأطلس (الفقرة الرقبية الأولى)"
+],
+"axis": [
+"المحور (الفقرة الرقبية الثانية) ¦ Axis (C2)",
+"المحور (الفقرة الرقبية الثانية)"
+],
+"cervical": [
+"الفقرة الرقبية ¦ Cervical vertebra (C3–C7)",
+"الفقرة الرقبية"
+],
+"thoracic": [
+"الفقرة الصدرية ¦ Thoracic vertebra (T1–T12)",
+"الفقرة الصدرية"
+],
+"lumbar": [
+"الفقرة القطنية ¦ Lumbar vertebra (L1–L5)",
+"الفقرة القطنية"
+],
+"sternum": [
+"القص ¦ Sternum (breastbone)",
+"القص"
+],
+"rib": [
+"الضلع ¦ Rib",
+"الضلع"
+],
+"hip": [
+"العظم الوركي ¦ Hip bone (coxal bone)",
+"العظم الوركي"
+],
+"sacrum": [
+"العجز ¦ Sacrum",
+"العجز"
+],
+"coccyx": [
+"العصعص ¦ Coccyx (tailbone)",
+"العصعص"
+],
+"clavicle": [
+"الترقوة ¦ Clavicle (collarbone)",
+"الترقوة"
+],
+"scapula": [
+"لوح الكتف ¦ Scapula (shoulder blade)",
+"لوح الكتف"
+],
+"humerus": [
+"عظم العضد ¦ Humerus",
+"عظم العضد"
+],
+"radius": [
+"الكعبرة ¦ Radius",
+"الكعبرة"
+],
+"ulna": [
+"الزند ¦ Ulna",
+"الزند"
+],
+"scaphoid": [
+"العظم الزورقي (اليد) ¦ Scaphoid",
+"العظم الزورقي (اليد)"
+],
+"lunate": [
+"العظم الهلالي ¦ Lunate",
+"العظم الهلالي"
+],
+"triquetrum": [
+"العظم المثلثي ¦ Triquetrum",
+"العظم المثلثي"
+],
+"pisiform": [
+"العظم الحمصي ¦ Pisiform",
+"العظم الحمصي"
+],
+"hamate": [
+"العظم الكلابي ¦ Hamate",
+"العظم الكلابي"
+],
+"capitate": [
+"العظم الرأسي ¦ Capitate",
+"العظم الرأسي"
+],
+"trapezoid": [
+"العظم المنحرف الصغير ¦ Trapezoid",
+"العظم المنحرف الصغير"
+],
+"trapezium": [
+"العظم المنحرف الكبير ¦ Trapezium",
+"العظم المنحرف الكبير"
+],
+"metacarpal": [
+"عظم المشط ¦ Metacarpal",
+"عظم المشط"
+],
+"proximal_ph_hand": [
+"السلامى القريبة ¦ Proximal phalanx (hand)",
+"السلامى القريبة"
+],
+"middle_ph_hand": [
+"السلامى الوسطى ¦ Middle phalanx (hand)",
+"السلامى الوسطى"
+],
+"distal_ph_hand": [
+"السلامى البعيدة ¦ Distal phalanx (hand)",
+"السلامى البعيدة"
+],
+"femur": [
+"عظم الفخذ ¦ Femur (thigh bone)",
+"عظم الفخذ"
+],
+"patella": [
+"الرضفة ¦ Patella (kneecap)",
+"الرضفة"
+],
+"tibia": [
+"الظنبوب ¦ Tibia (shin bone)",
+"الظنبوب"
+],
+"fibula": [
+"الشظية ¦ Fibula",
+"الشظية"
+],
+"talus": [
+"عظم الكاحل ¦ Talus",
+"عظم الكاحل"
+],
+"calcaneus": [
+"العظم العقبي ¦ Calcaneus (heel bone)",
+"العظم العقبي"
+],
+"navicular": [
+"العظم الزورقي (القدم) ¦ Navicular",
+"العظم الزورقي (القدم)"
+],
+"med_cuneiform": [
+"العظم الإسفيني الإنسي ¦ Medial cuneiform",
+"العظم الإسفيني الإنسي"
+],
+"int_cuneiform": [
+"العظم الإسفيني الأوسط ¦ Intermediate cuneiform",
+"العظم الإسفيني الأوسط"
+],
+"lat_cuneiform": [
+"العظم الإسفيني الوحشي ¦ Lateral cuneiform",
+"العظم الإسفيني الوحشي"
+],
+"cuboid": [
+"العظم النردي ¦ Cuboid",
+"العظم النردي"
+],
+"metatarsal": [
+"عظم المشط ¦ Metatarsal",
+"عظم المشط"
+],
+"proximal_ph_foot": [
+"السلامى القريبة ¦ Proximal phalanx (foot)",
+"السلامى القريبة"
+],
+"middle_ph_foot": [
+"السلامى الوسطى ¦ Middle phalanx (foot)",
+"السلامى الوسطى"
+],
+"distal_ph_foot": [
+"السلامى البعيدة ¦ Distal phalanx (foot)",
+"السلامى البعيدة"
+]
+},
+"regions": {
+"head": "الرأس ¦ Head",
+"torso": "الجذع ¦ Torso",
+"arm": "الذراع ¦ Arm",
+"hand": "اليد ¦ Hand",
+"leg": "الساق ¦ Leg",
+"foot": "القدم ¦ Foot"
+},
+"subs": {
+"cranium": "الجمجمة ¦ Cranium",
+"face": "الوجه والفك ¦ Face & jaw",
+"ear": "الأذن ¦ Ear",
+"spine": "العمود الفقري ¦ Spine",
+"ribcage": "القفص الصدري ¦ Rib cage",
+"pelvis": "الحوض ¦ Pelvis",
+"shoulder": "الكتف ¦ Shoulder",
+"armbones": "العضد والساعد ¦ Arm & forearm",
+"carpals": "الرسغ ¦ Carpals (wrist)",
+"metacarpals": "عظام المشط ¦ Metacarpals (palm)",
+"fingers": "الأصابع ¦ Fingers",
+"thigh": "الفخذ والركبة ¦ Thigh & knee",
+"lowerleg": "أسفل الساق ¦ Lower leg",
+"tarsals": "الرصغ ¦ Tarsals (ankle)",
+"metatarsals": "عظام المشط ¦ Metatarsals",
+"toes": "أصابع القدم ¦ Toes"
+},
+"tips": {
+"all": "في الهيكل العظمي للبالغ عادةً 206 عظام.",
+"head": "29 عظمًا: 22 في الجمجمة، و6 في الأذنين، إضافةً إلى hyoid.",
+"cranium": "طريقة التذكر PEST OF 6: ‏Parietal وEthmoid وSphenoid وTemporal وOccipital وFrontal. وparietal وtemporal تأتيان أزواجًا، لذا في cranium ‏8 عظام.",
+"face": "“Virgil Can Not Make My Pet Zebra Laugh”: ‏Vomer وConchae وNasal وMaxilla وMandible وPalatine وZygomatic وLacrimal. وhyoid تقع تحت الفك ولا تلامس أي عظم آخر.",
+"ear": "Malleus وincus وstapes (المطرقة والسندان والركاب) تنقل الصوت من طبلة الأذن إلى الداخل. وstapes أصغر عظم في الجسم.",
+"torso": "53 عظمًا: 24 فقرة، و24 ضلعًا، وsternum، والحوض (2 hip bones وsacrum وcoccyx).",
+"spine": "فطور في 7، وغداء في 12، وعشاء في 5: ‏7 رقبية، و12 صدرية، و5 قطنية. C1 ‏(atlas) تحمل الرأس؛ وC2 ‏(axis) تتيح له الدوران.",
+"ribcage": "الأضلاع 1–7 أضلاع حقيقية (تتصل بـsternum مباشرة)، و8–10 أضلاع كاذبة (تتصل بالغضروف)، و11–12 أضلاع عائمة.",
+"pelvis": "كل hip bone ثلاث عظام ملتحمة: ilium وischium وpubis. وsacrum خمس فقرات ملتحمة؛ وcoccyx عادةً 4.",
+"arm": "10 عظام: clavicle وscapula وhumerus وradius وulna في كل جانب.",
+"shoulder": "clavicle وscapula تشكّلان حزام الكتف. وclavicle هي الصلة العظمية الوحيدة بين الذراع والجذع.",
+"armbones": "radius في جهة الإبهام من الساعد. وulna تشكّل رأس المرفق.",
+"hand": "27 عظمًا في كل يد: 8 carpals، و5 metacarpals، و14 phalanges.",
+"carpals": "“So Long To Pinky, Here Comes The Thumb”: ‏Scaphoid وLunate وTriquetrum وPisiform (الصف الأقرب إلى الساعد، من جهة الإبهام)، ثم Hamate وCapitate وTrapezoid وTrapezium (الصف الأقرب إلى الأصابع، عودةً إلى الإبهام).",
+"metacarpals": "تُرقَّم metacarpals من 1 إلى 5، بدءًا من الإبهام.",
+"fingers": "لكل إصبع phalanx ‏proximal وmiddle وdistal. وليس للإبهام middle phalanx، لذا في كل يد 14.",
+"leg": "8 عظام: femur وpatella وtibia وfibula في كل جانب.",
+"thigh": "femur أطول عظم في الجسم وأقواه. وpatella (الرضفة) أكبر عظم سمسماني، أي عظم ينمو داخل وتر.",
+"lowerleg": "tibia (عظم الساق) يحمل الوزن. وfibula العظم الرفيع في الجهة الخارجية من الساق.",
+"foot": "26 عظمًا في كل قدم: 7 tarsals، و5 metatarsals، و14 phalanges.",
+"tarsals": "“Tiger Cubs Need MILC”: ‏Talus وCalcaneus وNavicular وMedial وIntermediate وLateral cuneiforms وCuboid.",
+"metatarsals": "تُرقَّم metatarsals من 1 إلى 5، بدءًا من إبهام القدم.",
+"toes": "مثل الأصابع: phalanges ‏proximal وmiddle وdistal، بلا middle phalanx في إبهام القدم. 14 في كل قدم."
+}
+}
